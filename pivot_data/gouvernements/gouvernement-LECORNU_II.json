@@ -404,6 +404,64 @@
   ],
   "textes": [
     {
+      "dossier_id": "DLR5L17N55318",
+      "titre": "Projet de loi portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique, financière, énergétique, de consommation, de santé et de travail",
+      "statut": "navette_en_cours",
+      "chambre_depot_initial": "Senat",
+      "date_depot": "2026-11-25",
+      "date_dernier_evenement": "2026-11-25",
+      "sort_49_3": null,
+      "initiateurs": [
+        {
+          "acteur_ref": "PA643210",
+          "membre_id": "sebastien-lecornu",
+          "portefeuille": "Premier ministre",
+          "releve_dans": "dossier"
+        },
+        {
+          "acteur_ref": "PA721134",
+          "membre_id": "roland-lescure",
+          "portefeuille": "Ministère de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+          "releve_dans": "document_depot"
+        }
+      ],
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55318",
+      "commission_saisie_au_fond": null,
+      "commission_non_resolue": {
+        "motif": "depot_senat"
+      },
+      "promulgation": null
+    },
+    {
+      "dossier_id": "DLR5L17N55285",
+      "titre": "Projet de loi visant à renforcer l’investissement publicitaire dans les services de presse en ligne d’information politique et générale",
+      "statut": "navette_en_cours",
+      "chambre_depot_initial": "Senat",
+      "date_depot": "2026-11-10",
+      "date_dernier_evenement": "2026-11-10",
+      "sort_49_3": null,
+      "initiateurs": [
+        {
+          "acteur_ref": "PA643210",
+          "membre_id": "sebastien-lecornu",
+          "portefeuille": "Premier ministre",
+          "releve_dans": "dossier"
+        },
+        {
+          "acteur_ref": "PA879402",
+          "membre_id": "catherine-pegard",
+          "portefeuille": "Ministère de la culture",
+          "releve_dans": "document_depot"
+        }
+      ],
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55285",
+      "commission_saisie_au_fond": null,
+      "commission_non_resolue": {
+        "motif": "depot_senat"
+      },
+      "promulgation": null
+    },
+    {
       "dossier_id": "DLR5L17N55254",
       "titre": "Projet de loi portant diverses dispositions relatives à l'intégrité publique",
       "statut": "navette_en_cours",
@@ -452,10 +510,10 @@
     {
       "dossier_id": "DLR5L17N55223",
       "titre": "Projet de loi de finances de fin de gestion pour 2026",
-      "statut": "navette_en_cours",
+      "statut": "adopte_cmp",
       "chambre_depot_initial": "AN",
       "date_depot": "2026-11-04",
-      "date_dernier_evenement": "2026-11-20",
+      "date_dernier_evenement": "2026-11-24",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -645,7 +703,7 @@
       "statut": "navette_en_cours",
       "chambre_depot_initial": "AN",
       "date_depot": "2026-10-01",
-      "date_dernier_evenement": "2026-11-20",
+      "date_dernier_evenement": "2026-12-08",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -760,7 +818,7 @@
       "statut": "adopte",
       "chambre_depot_initial": "Senat",
       "date_depot": "2026-09-16",
-      "date_dernier_evenement": "2026-12-07",
+      "date_dernier_evenement": "2026-11-25",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -857,7 +915,7 @@
       "statut": "adopte",
       "chambre_depot_initial": "Senat",
       "date_depot": "2026-07-27",
-      "date_dernier_evenement": "2026-12-07",
+      "date_dernier_evenement": "2026-11-25",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -888,7 +946,7 @@
       "statut": "adopte",
       "chambre_depot_initial": "Senat",
       "date_depot": "2026-07-22",
-      "date_dernier_evenement": "2026-12-11",
+      "date_dernier_evenement": "2026-12-02",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -1026,10 +1084,10 @@
     {
       "dossier_id": "DLR5L17N54608",
       "titre": "La relance et la décentralisation du logement",
-      "statut": "adopte",
+      "statut": "navette_en_cours",
       "chambre_depot_initial": "Senat",
       "date_depot": "2026-06-25",
-      "date_dernier_evenement": "2026-11-20",
+      "date_dernier_evenement": "2026-11-24",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -1517,7 +1575,7 @@
       "statut": "adopte",
       "chambre_depot_initial": "Senat",
       "date_depot": "2026-04-15",
-      "date_dernier_evenement": "2026-11-20",
+      "date_dernier_evenement": "2026-11-26",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -1540,7 +1598,10 @@
         "nom": "Commission des affaires étrangères",
         "type": "COMPER"
       },
-      "promulgation": null
+      "promulgation": {
+        "date": "2026-11-27",
+        "numero_loi": "2026-1085"
+      }
     },
     {
       "dossier_id": "DLR5L17N54168",
@@ -2123,7 +2184,7 @@
       "statut": "adopte",
       "chambre_depot_initial": "Senat",
       "date_depot": "2026-01-28",
-      "date_dernier_evenement": "2026-11-18",
+      "date_dernier_evenement": "2026-12-18",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -2154,7 +2215,7 @@
       "statut": "adopte",
       "chambre_depot_initial": "Senat",
       "date_depot": "2026-01-28",
-      "date_dernier_evenement": "2026-06-03",
+      "date_dernier_evenement": "2026-12-16",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -2352,7 +2413,7 @@
       "statut": "adopte",
       "chambre_depot_initial": "Senat",
       "date_depot": "2025-12-17",
-      "date_dernier_evenement": "2026-04-29",
+      "date_dernier_evenement": "2026-12-16",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -2509,7 +2570,7 @@
       "statut": "adopte",
       "chambre_depot_initial": "Senat",
       "date_depot": "2025-11-10",
-      "date_dernier_evenement": "2026-12-15",
+      "date_dernier_evenement": "2026-12-16",
       "sort_49_3": false,
       "initiateurs": [
         {
@@ -8673,13 +8734,13 @@
     "membres_recenses": 40,
     "membres_distincts": 40,
     "membres_avec_interventions": 40,
-    "promulgues": 19,
+    "promulgues": 20,
     "par_statut": {
-      "adopte": 30,
+      "adopte": 29,
       "adopte_49_3": 1,
-      "adopte_cmp": 7,
+      "adopte_cmp": 8,
       "depose": 13,
-      "navette_en_cours": 20,
+      "navette_en_cours": 22,
       "promulgue": 1,
       "rejete": 3,
       "rejete_49_3": 0,
@@ -8690,7 +8751,7 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA873629",
-      "synchro_le": "2026-11-28T17:56:35+0000"
+      "synchro_le": "2026-11-30T18:06:25+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8700,7 +8761,7 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794426",
-      "synchro_le": "2026-11-28T17:55:45+0000"
+      "synchro_le": "2026-11-30T18:05:05+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8710,7 +8771,7 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA709315",
-      "synchro_le": "2026-11-28T18:04:06+0000"
+      "synchro_le": "2026-11-30T18:14:18+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8725,12 +8786,12 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719736",
-      "synchro_le": "2026-11-28T17:54:45+0000"
+      "synchro_le": "2026-11-30T18:03:23+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA873630",
-      "synchro_le": "2026-11-28T18:05:01+0000"
+      "synchro_le": "2026-11-30T18:14:45+0000"
     },
     {
       "type": "europarl",
@@ -8740,7 +8801,7 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA879402",
-      "synchro_le": "2026-11-28T18:04:45+0000"
+      "synchro_le": "2026-11-30T18:16:29+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8755,17 +8816,17 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795950",
-      "synchro_le": "2026-11-28T17:54:10+0000"
+      "synchro_le": "2026-11-30T18:03:44+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA873627",
-      "synchro_le": "2026-11-28T18:06:32+0000"
+      "synchro_le": "2026-11-30T18:18:43+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795330",
-      "synchro_le": "2026-11-28T18:02:45+0000"
+      "synchro_le": "2026-11-30T18:14:27+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8780,7 +8841,7 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA408578",
-      "synchro_le": "2026-11-28T18:03:47+0000"
+      "synchro_le": "2026-11-30T18:14:04+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8790,7 +8851,7 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA873624",
-      "synchro_le": "2026-11-28T17:56:50+0000"
+      "synchro_le": "2026-11-30T18:06:11+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8800,17 +8861,17 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793210",
-      "synchro_le": "2026-11-28T17:55:42+0000"
+      "synchro_le": "2026-11-30T18:04:06+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA873628",
-      "synchro_le": "2026-11-28T17:56:50+0000"
+      "synchro_le": "2026-11-30T18:06:12+0000"
     },
     {
       "type": "europarl",
       "url": "https://www.europarl.europa.eu/meps/fr/197502",
-      "synchro_le": "2026-11-26T17:58:57+0000"
+      "synchro_le": "2026-11-30T18:07:10+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8830,12 +8891,12 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA873631",
-      "synchro_le": "2026-11-28T18:05:04+0000"
+      "synchro_le": "2026-11-30T18:14:47+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA873625",
-      "synchro_le": "2026-11-28T17:56:40+0000"
+      "synchro_le": "2026-11-30T18:06:30+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8845,7 +8906,7 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA1327",
-      "synchro_le": "2026-11-28T17:55:00+0000"
+      "synchro_le": "2026-11-30T18:04:15+0000"
     },
     {
       "type": "assemblee_nationale",
@@ -8885,27 +8946,27 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA870010",
-      "synchro_le": "2026-11-28T17:55:20+0000"
+      "synchro_le": "2026-11-30T18:04:37+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA873626",
-      "synchro_le": "2026-11-28T18:05:09+0000"
+      "synchro_le": "2026-11-30T18:16:49+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720066",
-      "synchro_le": "2026-11-28T17:54:05+0000"
+      "synchro_le": "2026-11-30T18:03:40+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA842117",
-      "synchro_le": "2026-11-28T18:03:50+0000"
+      "synchro_le": "2026-11-30T18:14:04+0000"
     }
   ],
   "meta": {
     "schema_version": "1",
-    "genere_le": "2026-11-28T18:49:00+0000",
+    "genere_le": "2026-11-30T19:02:05+0000",
     "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr + CC BY 4.0 (Parlement européen, Open Data Portal - data.europarl.europa.eu)",
     "warnings": [
       "gouvernement_profile: tags_thematiques_agreges — 92261 intervention(s) écartée(s) : hors de la fenêtre de passage du membre dans ce gouvernement.",

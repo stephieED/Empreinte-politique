@@ -1,6 +1,6 @@
 {
   "schema_version": "scrutins-dossiers-v1",
-  "genere_le": "2026-11-23T18:44:04+0000",
+  "genere_le": "2026-11-30T18:55:26+0000",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "scrutins": {
     "an:15:4352": "DLR5L15N42350",
@@ -867,6 +867,13 @@
     "an:17:10062": "DLR5L17N53069",
     "an:17:10033": "DLR5L17N51962",
     "an:17:9905": "DLR5L17N53699",
+    "an:17:10117": "DLR5L17N55033",
+    "an:17:10116": "DLR5L17N54277",
+    "an:17:10107": "DLR5L17N54254",
+    "an:17:10168": "DLR5L17N55074",
+    "an:17:10102": "DLR5L17N54608",
+    "an:17:10106": "DLR5L17N55223",
+    "an:17:10109": "DLR5L17N54288",
     "an:14:1042": "DLR5L14N33612",
     "an:14:1211": "DLR5L14N34487",
     "an:14:1238": "DLR5L14N34683",
@@ -4237,7 +4244,7 @@
       "sort_49_3": false
     },
     "DLR5L17N55223": {
-      "statut": "navette_en_cours",
+      "statut": "adopte_cmp",
       "sort_49_3": false
     },
     "DLR5L17N51095": {
@@ -4250,6 +4257,30 @@
     },
     "DLR5L17N50731": {
       "statut": "navette_en_cours",
+      "sort_49_3": false
+    },
+    "DLR5L17N55033": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N54277": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N54254": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N55074": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N54608": {
+      "statut": "navette_en_cours",
+      "sort_49_3": false
+    },
+    "DLR5L17N54288": {
+      "statut": "adopte",
       "sort_49_3": false
     }
   },

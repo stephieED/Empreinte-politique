@@ -1,6 +1,6 @@
 {
   "schema_version": "textes-promulgues-v1",
-  "genere_le": "2026-11-23T18:43:41+0000",
+  "genere_le": "2026-11-30T18:55:03+0000",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "textes": {
     "DLR5L14N29639": {
@@ -31463,6 +31463,100 @@
       "senat_statue_apres": false,
       "senat_statue_apres_non_resolu": null,
       "date_derniere_decision_senat": "2026-10-21"
+    },
+    "DLR5L17N54169": {
+      "date_promulgation": "2026-11-27",
+      "numero_loi": "2026-1085",
+      "nor": "EAEJ2508686L",
+      "titre": "Projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement d’Antigua-et-Barbuda relatif aux services aériens",
+      "nature_procedure": "Projet de ratification des traités et conventions",
+      "commission": {
+        "organe_ref": "PO59047",
+        "sigle": "Affaires étrangères",
+        "nom": "Commission des affaires étrangères",
+        "type": "COMPER"
+      },
+      "chambre_premiere_lecture": "senat",
+      "jorftext": null,
+      "jorftext_autres": null,
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54169",
+      "derniere_adoption_an": {
+        "date": "2026-11-20",
+        "mode": "sans_scrutin_public",
+        "mode_non_resolu": null,
+        "scrutin_ids": null,
+        "acte_uid": "L17-VD235060DEC",
+        "code_acte": "AN1-DEBATS-DEC",
+        "libelle_statut": "adopté sans modification"
+      },
+      "derniere_adoption_an_non_resolue": null,
+      "senat_statue_apres": false,
+      "senat_statue_apres_non_resolu": null,
+      "date_derniere_decision_senat": "2026-06-24"
+    },
+    "DLR5L17N51095": {
+      "date_promulgation": "2026-11-28",
+      "numero_loi": "2026-1097",
+      "nor": "MOMX2508280L",
+      "titre": "Proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer",
+      "nature_procedure": "Proposition de loi ordinaire",
+      "commission": {
+        "organe_ref": "PO419610",
+        "sigle": "Affaires économiques",
+        "nom": "Commission des affaires économiques",
+        "type": "COMPER"
+      },
+      "chambre_premiere_lecture": "senat",
+      "jorftext": null,
+      "jorftext_autres": null,
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51095",
+      "derniere_adoption_an": {
+        "date": "2026-11-19",
+        "mode": "scrutin_public",
+        "mode_non_resolu": null,
+        "scrutin_ids": [
+          "an:17:10080"
+        ],
+        "acte_uid": "L17-VD235058DEC",
+        "code_acte": "AN1-DEBATS-DEC",
+        "libelle_statut": "adoptée sans modification"
+      },
+      "derniere_adoption_an_non_resolue": null,
+      "senat_statue_apres": false,
+      "senat_statue_apres_non_resolu": null,
+      "date_derniere_decision_senat": "2025-03-05"
+    },
+    "DLR5L17N51330": {
+      "date_promulgation": "2026-11-27",
+      "numero_loi": "2026-1086",
+      "nor": "MICX2608446L",
+      "titre": "Renforcer l’effectivité des droits voisins de la presse",
+      "nature_procedure": "Proposition de loi ordinaire",
+      "commission": {
+        "organe_ref": "PO419604",
+        "sigle": "Affaires culturelles et éducation",
+        "nom": "Commission des affaires culturelles et de l'éducation",
+        "type": "COMPER"
+      },
+      "chambre_premiere_lecture": "assemblee_nationale",
+      "jorftext": null,
+      "jorftext_autres": null,
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/effectivite_droits_voisins_presse",
+      "derniere_adoption_an": {
+        "date": "2026-11-12",
+        "mode": "scrutin_public",
+        "mode_non_resolu": null,
+        "scrutin_ids": [
+          "an:17:9807"
+        ],
+        "acte_uid": "L17-VD234880DEC",
+        "code_acte": "CMP-DEBATS-AN-DEC",
+        "libelle_statut": "adoptée, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution"
+      },
+      "derniere_adoption_an_non_resolue": null,
+      "senat_statue_apres": true,
+      "senat_statue_apres_non_resolu": null,
+      "date_derniere_decision_senat": "2026-11-19"
     }
   }
 }
