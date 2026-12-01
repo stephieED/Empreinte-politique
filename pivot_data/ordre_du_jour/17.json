@@ -1,7 +1,7 @@
 {
   "schema_version": "ordre-du-jour-v1",
   "legislature": 17,
-  "genere_le": "2026-11-28",
+  "genere_le": "2026-12-01",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "source_url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
   "seances": [
@@ -61655,7 +61655,7 @@
       "uid": "RUANR5L17S2027IDS31099",
       "date": "2026-11-30",
       "debut": "2026-11-30T16:00:00.000+01:00",
-      "fin": null,
+      "fin": "2026-11-30T20:00:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
       "compte_rendu_ref": "CRSANR5L17S2027O1N080",
@@ -61718,10 +61718,10 @@
       "uid": "RUANR5L17S2027IDS31100",
       "date": "2026-11-30",
       "debut": "2026-11-30T21:30:00.000+01:00",
-      "fin": null,
+      "fin": "2026-12-01T00:00:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": null,
+      "compte_rendu_ref": "CRSANR5L17S2027O1N081",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31100PT53615",
@@ -61784,7 +61784,7 @@
       "fin": null,
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": null,
+      "compte_rendu_ref": "CRSANR5L17S2027O1N082",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31104PT53652",
@@ -61813,21 +61813,6 @@
           }
         },
         {
-          "uid": "RUANR5L17S2027IDS31104PT53794",
-          "objet": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi de financement de la sécurité sociale pour 2027",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53720"
-          },
-          "dossier_non_resolu": null
-        },
-        {
           "uid": "RUANR5L17S2027IDS31104PT53669",
           "objet": "Discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
           "type": "Discussion",
@@ -61838,6 +61823,21 @@
             "DLR5L17N53276"
           ],
           "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31104PT53794",
+          "objet": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi de financement de la sécurité sociale pour 2027",
+          "type": "Discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31113PT53720"
+          },
           "dossier_non_resolu": null
         },
         {
@@ -62223,14 +62223,27 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31101PT53626",
-          "objet": "Discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+          "uid": "RUANR5L17S2027IDS31101PT53637",
+          "objet": "Discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
           "type": "Discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N55142"
+            "DLR5L17N54448"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31101PT53643",
+          "objet": "Discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L16N47217"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -62262,6 +62275,19 @@
           "dossier_non_resolu": null
         },
         {
+          "uid": "RUANR5L17S2027IDS31101PT53626",
+          "objet": "Discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55142"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31101PT53634",
           "objet": "Discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases",
           "type": "Discussion",
@@ -62275,19 +62301,6 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31101PT53637",
-          "objet": "Discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54448"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
           "uid": "RUANR5L17S2027IDS31101PT53640",
           "objet": "Discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré",
           "type": "Discussion",
@@ -62296,19 +62309,6 @@
           "nature": "ODJPR",
           "dossiers": [
             "DLR5L17N55144"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31101PT53643",
-          "objet": "Discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L16N47217"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -62364,14 +62364,27 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31102PT53627",
-          "objet": "Suite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+          "uid": "RUANR5L17S2027IDS31102PT53638",
+          "objet": "Suite de la discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N55142"
+            "DLR5L17N54448"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31102PT53644",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L16N47217"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -62403,6 +62416,19 @@
           "dossier_non_resolu": null
         },
         {
+          "uid": "RUANR5L17S2027IDS31102PT53627",
+          "objet": "Suite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55142"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31102PT53635",
           "objet": "Suite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases",
           "type": "Suite de la discussion",
@@ -62416,19 +62442,6 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31102PT53638",
-          "objet": "Suite de la discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
-          "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54448"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
           "uid": "RUANR5L17S2027IDS31102PT53641",
           "objet": "Suite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré",
           "type": "Suite de la discussion",
@@ -62437,19 +62450,6 @@
           "nature": "ODJPR",
           "dossiers": [
             "DLR5L17N55144"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31102PT53644",
-          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
-          "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L16N47217"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -62505,14 +62505,27 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31103PT53625",
-          "objet": "Suite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+          "uid": "RUANR5L17S2027IDS31103PT53639",
+          "objet": "Suite de la discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N55142"
+            "DLR5L17N54448"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31103PT53645",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L16N47217"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -62544,6 +62557,19 @@
           "dossier_non_resolu": null
         },
         {
+          "uid": "RUANR5L17S2027IDS31103PT53625",
+          "objet": "Suite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55142"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31103PT53636",
           "objet": "Suite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases",
           "type": "Suite de la discussion",
@@ -62557,19 +62583,6 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31103PT53639",
-          "objet": "Suite de la discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
-          "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54448"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
           "uid": "RUANR5L17S2027IDS31103PT53642",
           "objet": "Suite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré",
           "type": "Suite de la discussion",
@@ -62578,19 +62591,6 @@
           "nature": "ODJPR",
           "dossiers": [
             "DLR5L17N55144"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31103PT53645",
-          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
-          "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L16N47217"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null

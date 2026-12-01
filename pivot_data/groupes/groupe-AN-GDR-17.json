@@ -285,7 +285,7 @@
     }
   ],
   "date_reference": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "origine": "generation"
   },
   "effectif": {
@@ -300,6 +300,141 @@
     }
   },
   "cohesion_votes": [
+    {
+      "scrutin_id": "an:17:10176",
+      "membres_eligibles": 17,
+      "position_majoritaire": "pour",
+      "pour": 2,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 15,
+      "excuses": 0,
+      "taux_participation": 0.1176,
+      "taux_coherence": 0.1176,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10177",
+      "membres_eligibles": 17,
+      "position_majoritaire": "abstention",
+      "pour": 0,
+      "contre": 0,
+      "abstention": 2,
+      "non_votant": 0,
+      "absents": 15,
+      "excuses": 0,
+      "taux_participation": 0.1176,
+      "taux_coherence": 0.1176,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10178",
+      "membres_eligibles": 17,
+      "position_majoritaire": "pour",
+      "pour": 2,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 15,
+      "excuses": 0,
+      "taux_participation": 0.1176,
+      "taux_coherence": 0.1176,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10179",
+      "membres_eligibles": 17,
+      "position_majoritaire": "abstention",
+      "pour": 0,
+      "contre": 0,
+      "abstention": 2,
+      "non_votant": 0,
+      "absents": 15,
+      "excuses": 0,
+      "taux_participation": 0.1176,
+      "taux_coherence": 0.1176,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10180",
+      "membres_eligibles": 17,
+      "position_majoritaire": "pour",
+      "pour": 2,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 15,
+      "excuses": 0,
+      "taux_participation": 0.1176,
+      "taux_coherence": 0.1176,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10181",
+      "membres_eligibles": 17,
+      "position_majoritaire": "abstention",
+      "pour": 0,
+      "contre": 0,
+      "abstention": 4,
+      "non_votant": 0,
+      "absents": 13,
+      "excuses": 0,
+      "taux_participation": 0.2353,
+      "taux_coherence": 0.2353,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10203",
+      "membres_eligibles": 17,
+      "position_majoritaire": "pour",
+      "pour": 2,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 15,
+      "excuses": 0,
+      "taux_participation": 0.1176,
+      "taux_coherence": 0.1176,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10204",
+      "membres_eligibles": 17,
+      "position_majoritaire": "pour",
+      "pour": 2,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 15,
+      "excuses": 0,
+      "taux_participation": 0.1176,
+      "taux_coherence": 0.1176,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10205",
+      "membres_eligibles": 17,
+      "position_majoritaire": "pour",
+      "pour": 2,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 15,
+      "excuses": 0,
+      "taux_participation": 0.1176,
+      "taux_coherence": 0.1176,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
     {
       "scrutin_id": "an:17:10117",
       "membres_eligibles": 17,
@@ -125793,6 +125928,15 @@
       }
     },
     {
+      "tag": "maintien des pharmacies existantes dans les communes rurales",
+      "nb_membres_porteurs": 2,
+      "poids_relatif": 0.1111,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 2,
+        "6_mois": 2
+      }
+    },
+    {
       "tag": "maîtrise de la dépense publique",
       "nb_membres_porteurs": 2,
       "poids_relatif": 0.1111,
@@ -128376,24 +128520,6 @@
       }
     },
     {
-      "tag": "maintenir les pharmacies existantes dans les communes rurales",
-      "nb_membres_porteurs": 1,
-      "poids_relatif": 0.0556,
-      "nb_membres_porteurs_par_fenetre": {
-        "12_mois": 1,
-        "6_mois": 1
-      }
-    },
-    {
-      "tag": "maintien des pharmacies existantes dans les communes rurales",
-      "nb_membres_porteurs": 1,
-      "poids_relatif": 0.0556,
-      "nb_membres_porteurs_par_fenetre": {
-        "12_mois": 1,
-        "6_mois": 1
-      }
-    },
-    {
       "tag": "maladies liées à l’amiante",
       "nb_membres_porteurs": 1,
       "poids_relatif": 0.0556,
@@ -130239,6 +130365,15 @@
       }
     },
     {
+      "tag": "équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0556,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
+      }
+    },
+    {
       "tag": "érosion côtière dans les outre-mer",
       "nb_membres_porteurs": 1,
       "poids_relatif": 0.0556,
@@ -130948,8 +131083,8 @@
           "nom": "Nicolas Sansu",
           "fonction": "Membre",
           "debut": "2026-10-27",
-          "fin": null,
-          "actif": true
+          "fin": "2026-11-30",
+          "actif": false
         },
         {
           "membre_id": "soumya-bourouaha",
@@ -130971,9 +131106,9 @@
           "membre_id": "elsa-faucillon",
           "nom": "Elsa Faucillon",
           "fonction": "Membre",
-          "debut": "2026-07-21",
-          "fin": "2026-07-22",
-          "actif": false
+          "debut": "2026-12-01",
+          "fin": null,
+          "actif": true
         },
         {
           "membre_id": "karine-lebon",
@@ -131539,9 +131674,9 @@
           "membre_id": "nicolas-sansu",
           "nom": "Nicolas Sansu",
           "fonction": "Membre",
-          "debut": "2026-10-22",
-          "fin": "2026-10-22",
-          "actif": false
+          "debut": "2026-12-01",
+          "fin": null,
+          "actif": true
         },
         {
           "membre_id": "stephane-peu",
@@ -131556,8 +131691,8 @@
           "nom": "Elsa Faucillon",
           "fonction": "Membre",
           "debut": "2026-07-23",
-          "fin": null,
-          "actif": true
+          "fin": "2026-11-30",
+          "actif": false
         },
         {
           "membre_id": "karine-lebon",
@@ -136106,92 +136241,92 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA267306",
-      "synchro_le": "2026-11-30T18:04:48+0000"
+      "synchro_le": "2026-12-01T18:03:07+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA335612",
-      "synchro_le": "2026-11-30T18:04:40+0000"
+      "synchro_le": "2026-12-01T18:04:17+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA605745",
-      "synchro_le": "2026-11-30T18:03:41+0000"
+      "synchro_le": "2026-12-01T18:03:30+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720838",
-      "synchro_le": "2026-11-30T18:14:06+0000"
+      "synchro_le": "2026-12-01T18:14:28+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA721270",
-      "synchro_le": "2026-11-30T18:16:35+0000"
+      "synchro_le": "2026-12-01T18:14:22+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA721896",
-      "synchro_le": "2026-11-30T18:04:49+0000"
+      "synchro_le": "2026-12-01T18:03:07+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA774962",
-      "synchro_le": "2026-11-30T18:03:59+0000"
+      "synchro_le": "2026-12-01T18:03:16+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793174",
-      "synchro_le": "2026-11-30T18:13:22+0000"
+      "synchro_le": "2026-12-01T18:13:22+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794710",
-      "synchro_le": "2026-11-30T18:04:23+0000"
+      "synchro_le": "2026-12-01T18:03:43+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795240",
-      "synchro_le": "2026-11-30T18:04:51+0000"
+      "synchro_le": "2026-12-01T18:03:09+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795820",
-      "synchro_le": "2026-11-30T18:04:41+0000"
+      "synchro_le": "2026-12-01T18:04:21+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795868",
-      "synchro_le": "2026-11-30T18:03:42+0000"
+      "synchro_le": "2026-12-01T18:03:31+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795876",
-      "synchro_le": "2026-11-30T18:04:00+0000"
+      "synchro_le": "2026-12-01T18:03:16+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795998",
-      "synchro_le": "2026-11-30T18:13:22+0000"
+      "synchro_le": "2026-12-01T18:13:22+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA796010",
-      "synchro_le": "2026-11-30T18:14:07+0000"
+      "synchro_le": "2026-12-01T18:14:29+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA796106",
-      "synchro_le": "2026-11-30T18:15:28+0000"
+      "synchro_le": "2026-12-01T18:14:29+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA842271",
-      "synchro_le": "2026-11-30T18:13:37+0000"
+      "synchro_le": "2026-12-01T18:13:40+0000"
     },
     {
       "type": "europarl",
       "url": "https://www.europarl.europa.eu/meps/fr/24505",
-      "synchro_le": "2026-11-30T18:13:53+0000"
+      "synchro_le": "2026-12-01T18:13:52+0000"
     },
     {
       "type": "parltrack",
@@ -136201,12 +136336,12 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA842299",
-      "synchro_le": "2026-11-30T18:14:21+0000"
+      "synchro_le": "2026-12-01T18:14:44+0000"
     }
   ],
   "meta": {
     "schema_version": "1",
-    "genere_le": "2026-11-30T18:59:02+0000",
+    "genere_le": "2026-12-01T18:50:24+0000",
     "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr + CC BY 4.0 (Parlement européen, Open Data Portal - data.europarl.europa.eu) + ODbL v1.0 (ParlTrack — https://parltrack.org/dumps)",
     "profils_sources": [
       "andre-chassaigne",
@@ -136230,8 +136365,8 @@
     ],
     "seuil_quorum": 0.5,
     "warnings": [
-      "date_reference : tous les comptes de cette fiche se rapportent au 2026-11-30, date de génération — au moins une appartenance au groupe est encore ouverte, la législature court. La valeur bougera au prochain run (#653).",
-      "effectif_sur_la_periode : entre 2024-07-19 et 2026-11-30, le groupe a compté au minimum 17 membres (2024-07-19) et au maximum 17 (2024-07-19) — première date à laquelle chaque borne est atteinte. L'effectif est réévalué à chaque entrée et à chaque lendemain de sortie, jamais hors de cette fenêtre. `membres[]` ne porte qu'un intervalle par membre (périodes recollées, #526) : un départ suivi d'un retour n'y apparaît pas, et aucune de ces deux bornes ne le voit (#702).",
+      "date_reference : tous les comptes de cette fiche se rapportent au 2026-12-01, date de génération — au moins une appartenance au groupe est encore ouverte, la législature court. La valeur bougera au prochain run (#653).",
+      "effectif_sur_la_periode : entre 2024-07-19 et 2026-12-01, le groupe a compté au minimum 17 membres (2024-07-19) et au maximum 17 (2024-07-19) — première date à laquelle chaque borne est atteinte. L'effectif est réévalué à chaque entrée et à chaque lendemain de sortie, jamais hors de cette fenêtre. `membres[]` ne porte qu'un intervalle par membre (périodes recollées, #526) : un départ suivi d'un retour n'y apparaît pas, et aucune de ces deux bornes ne le voit (#702).",
       "cohesion_votes : 3454 vote(s) sans scrutin_id écarté(s) — aucun rattachement de législature possible, donc aucun scrutin identifiable (#432). Le dénominateur publié ne les compte pas.",
       "tags_thematiques_agreges : 845 intervention(s) tenue(s) hors des périodes d'appartenance de leur auteur au groupe n'ont pas nourri l'empreinte thématique — la parole d'un membre parti, ou pas encore arrivé, n'est pas celle du groupe (#1073).",
       "tags_thematiques_agreges : 18976 intervention(s) tenue(s) sous une autre législature que la 17e n'ont pas nourri l'empreinte thématique — elles appartiennent à la carrière de leurs auteurs, pas à l'activité de ce groupe (#825, même règle que les votes depuis #403 et que les amendements depuis #821).",
@@ -136249,13 +136384,13 @@
   },
   "fenetres_parole": {
     "12_mois": {
-      "debut": "2025-11-30",
-      "fin": "2026-11-30",
+      "debut": "2025-12-01",
+      "fin": "2026-12-01",
       "nb_membres": 17
     },
     "6_mois": {
-      "debut": "2026-05-30",
-      "fin": "2026-11-30",
+      "debut": "2026-06-01",
+      "fin": "2026-12-01",
       "nb_membres": 17
     }
   }

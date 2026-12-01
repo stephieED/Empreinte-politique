@@ -38,14 +38,14 @@
       "membre_id": "philippe-vigier",
       "nom": "Philippe Vigier",
       "debut_dans_groupe": "2024-07-19",
-      "fin_dans_groupe": null,
+      "fin_dans_groupe": "2026-11-30",
       "periodes": [
         {
           "debut": "2024-07-19",
-          "fin": null
+          "fin": "2026-11-30"
         }
       ],
-      "present_a_la_date_de_reference": true
+      "present_a_la_date_de_reference": false
     },
     {
       "membre_id": "olivier-falorni",
@@ -609,11 +609,11 @@
     }
   ],
   "date_reference": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "origine": "generation"
   },
   "effectif": {
-    "a_la_date_de_reference": 37,
+    "a_la_date_de_reference": 36,
     "min_historique": {
       "valeur": 33,
       "date": "2024-10-22"
@@ -624,6 +624,606 @@
     }
   },
   "cohesion_votes": [
+    {
+      "scrutin_id": "an:17:10180",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 9,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 28,
+      "excuses": 0,
+      "taux_participation": 0.2432,
+      "taux_coherence": 0.2432,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10181",
+      "membres_eligibles": 37,
+      "position_majoritaire": "pour",
+      "pour": 9,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 28,
+      "excuses": 0,
+      "taux_participation": 0.2432,
+      "taux_coherence": 0.2432,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10177",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 8,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 29,
+      "excuses": 0,
+      "taux_participation": 0.2162,
+      "taux_coherence": 0.2162,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10178",
+      "membres_eligibles": 37,
+      "position_majoritaire": "pour",
+      "pour": 8,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 29,
+      "excuses": 0,
+      "taux_participation": 0.2162,
+      "taux_coherence": 0.2162,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10179",
+      "membres_eligibles": 37,
+      "position_majoritaire": "pour",
+      "pour": 8,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 29,
+      "excuses": 0,
+      "taux_participation": 0.2162,
+      "taux_coherence": 0.2162,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10203",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 11,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 26,
+      "excuses": 0,
+      "taux_participation": 0.2973,
+      "taux_coherence": 0.2973,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10204",
+      "membres_eligibles": 37,
+      "position_majoritaire": "pour",
+      "pour": 9,
+      "contre": 1,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 27,
+      "excuses": 0,
+      "taux_participation": 0.2703,
+      "taux_coherence": 0.2432,
+      "taux_coherence_hors_absents": 0.9,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10205",
+      "membres_eligibles": 37,
+      "position_majoritaire": "pour",
+      "pour": 11,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 26,
+      "excuses": 0,
+      "taux_participation": 0.2973,
+      "taux_coherence": 0.2973,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10176",
+      "membres_eligibles": 37,
+      "position_majoritaire": "pour",
+      "pour": 7,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 30,
+      "excuses": 0,
+      "taux_participation": 0.1892,
+      "taux_coherence": 0.1892,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10183",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10184",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 6,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 31,
+      "excuses": 0,
+      "taux_participation": 0.1622,
+      "taux_coherence": 0.1622,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10185",
+      "membres_eligibles": 37,
+      "position_majoritaire": "pour",
+      "pour": 3,
+      "contre": 2,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.0811,
+      "taux_coherence_hors_absents": 0.6,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10186",
+      "membres_eligibles": 37,
+      "position_majoritaire": "pour",
+      "pour": 3,
+      "contre": 3,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 31,
+      "excuses": 0,
+      "taux_participation": 0.1622,
+      "taux_coherence": 0.0811,
+      "taux_coherence_hors_absents": 0.5,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10187",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 6,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 31,
+      "excuses": 0,
+      "taux_participation": 0.1622,
+      "taux_coherence": 0.1622,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10188",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 6,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 31,
+      "excuses": 0,
+      "taux_participation": 0.1622,
+      "taux_coherence": 0.1622,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10189",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 4,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 33,
+      "excuses": 0,
+      "taux_participation": 0.1081,
+      "taux_coherence": 0.1081,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10190",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 4,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 33,
+      "excuses": 0,
+      "taux_participation": 0.1081,
+      "taux_coherence": 0.1081,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10191",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 4,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 33,
+      "excuses": 0,
+      "taux_participation": 0.1081,
+      "taux_coherence": 0.1081,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10192",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 6,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 31,
+      "excuses": 0,
+      "taux_participation": 0.1622,
+      "taux_coherence": 0.1622,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10193",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10194",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 6,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 31,
+      "excuses": 0,
+      "taux_participation": 0.1622,
+      "taux_coherence": 0.1622,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10195",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10196",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10197",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10198",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10199",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 2,
+      "contre": 3,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.0811,
+      "taux_coherence_hors_absents": 0.6,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10200",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10201",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10202",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 1,
+      "contre": 4,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1081,
+      "taux_coherence_hors_absents": 0.8,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10206",
+      "membres_eligibles": 37,
+      "position_majoritaire": "pour",
+      "pour": 7,
+      "contre": 0,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 30,
+      "excuses": 0,
+      "taux_participation": 0.1892,
+      "taux_coherence": 0.1892,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10207",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 7,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 30,
+      "excuses": 0,
+      "taux_participation": 0.1892,
+      "taux_coherence": 0.1892,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10208",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10209",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10210",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 3,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 34,
+      "excuses": 0,
+      "taux_participation": 0.0811,
+      "taux_coherence": 0.0811,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10211",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 2,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 35,
+      "excuses": 0,
+      "taux_participation": 0.0541,
+      "taux_coherence": 0.0541,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10212",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 3,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 34,
+      "excuses": 0,
+      "taux_participation": 0.0811,
+      "taux_coherence": 0.0811,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10213",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 5,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 32,
+      "excuses": 0,
+      "taux_participation": 0.1351,
+      "taux_coherence": 0.1351,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10214",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 4,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 33,
+      "excuses": 0,
+      "taux_participation": 0.1081,
+      "taux_coherence": 0.1081,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10215",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 7,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 30,
+      "excuses": 0,
+      "taux_participation": 0.1892,
+      "taux_coherence": 0.1892,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
+    {
+      "scrutin_id": "an:17:10182",
+      "membres_eligibles": 37,
+      "position_majoritaire": "contre",
+      "pour": 0,
+      "contre": 3,
+      "abstention": 0,
+      "non_votant": 0,
+      "absents": 34,
+      "excuses": 0,
+      "taux_participation": 0.0811,
+      "taux_coherence": 0.0811,
+      "taux_coherence_hors_absents": 1.0,
+      "quorum_atteint": false
+    },
     {
       "scrutin_id": "an:17:10122",
       "membres_eligibles": 37,
@@ -150584,7 +151184,7 @@
       "poids_relatif": 0.4048,
       "nb_membres_porteurs_par_fenetre": {
         "12_mois": 17,
-        "6_mois": 7
+        "6_mois": 6
       }
     },
     {
@@ -157626,6 +158226,15 @@
       }
     },
     {
+      "tag": "équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0238,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
+      }
+    },
+    {
       "tag": "érosion du littoral dans la manche",
       "nb_membres_porteurs": 1,
       "poids_relatif": 0.0238,
@@ -157666,7 +158275,7 @@
     {
       "categorie": "extra_parlementaire",
       "label": "Commission régionale du fonds pour le développement de la vie associative",
-      "nb_membres_a_la_date_de_reference": 20,
+      "nb_membres_a_la_date_de_reference": 19,
       "nb_membres_cumul_historique": 24,
       "effectif_reference": 42,
       "par_fonction": {
@@ -157679,8 +158288,8 @@
           "nom": "Philippe Vigier",
           "fonction": "Membre suppléant",
           "debut": "2024-12-06",
-          "fin": null,
-          "actif": true
+          "fin": "2026-11-30",
+          "actif": false
         },
         {
           "membre_id": "olivier-falorni",
@@ -157871,7 +158480,7 @@
     {
       "categorie": "extra_parlementaire",
       "label": "Commission départementale de coopération intercommunale",
-      "nb_membres_a_la_date_de_reference": 13,
+      "nb_membres_a_la_date_de_reference": 12,
       "nb_membres_cumul_historique": 14,
       "effectif_reference": 42,
       "par_fonction": {
@@ -157891,8 +158500,8 @@
           "nom": "Philippe Vigier",
           "fonction": "Membre titulaire",
           "debut": "2024-12-06",
-          "fin": null,
-          "actif": true
+          "fin": "2026-11-30",
+          "actif": false
         },
         {
           "membre_id": "olivier-falorni",
@@ -157995,7 +158604,7 @@
     {
       "categorie": "extra_parlementaire",
       "label": "Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales",
-      "nb_membres_a_la_date_de_reference": 11,
+      "nb_membres_a_la_date_de_reference": 10,
       "nb_membres_cumul_historique": 12,
       "effectif_reference": 42,
       "par_fonction": {
@@ -158007,8 +158616,8 @@
           "nom": "Philippe Vigier",
           "fonction": "Membre titulaire",
           "debut": "2024-12-06",
-          "fin": null,
-          "actif": true
+          "fin": "2026-11-30",
+          "actif": false
         },
         {
           "membre_id": "sabine-thillaye",
@@ -159971,202 +160580,6 @@
     },
     {
       "categorie": "commission",
-      "label": "Commission des affaires sociales",
-      "nb_membres_a_la_date_de_reference": 5,
-      "nb_membres_cumul_historique": 23,
-      "effectif_reference": 42,
-      "par_fonction": {
-        "membre": 23
-      },
-      "membres": [
-        {
-          "membre_id": "jean-carles-grelier",
-          "nom": "Jean-Carles Grelier",
-          "fonction": "Membre",
-          "debut": "2026-06-12",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "philippe-vigier",
-          "nom": "Philippe Vigier",
-          "fonction": "Membre",
-          "debut": "2026-11-19",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "olivier-falorni",
-          "nom": "Olivier Falorni",
-          "fonction": "Membre",
-          "debut": "2026-01-06",
-          "fin": "2026-04-26",
-          "actif": false
-        },
-        {
-          "membre_id": "sophie-mette",
-          "nom": "Sophie Mette",
-          "fonction": "Membre",
-          "debut": "2025-07-03",
-          "fin": "2025-07-03",
-          "actif": false
-        },
-        {
-          "membre_id": "sandrine-josso",
-          "nom": "Sandrine Josso",
-          "fonction": "Membre",
-          "debut": "2025-10-22",
-          "fin": "2025-10-22",
-          "actif": false
-        },
-        {
-          "membre_id": "richard-ramos",
-          "nom": "Richard Ramos",
-          "fonction": "Membre",
-          "debut": "2026-11-04",
-          "fin": "2026-11-04",
-          "actif": false
-        },
-        {
-          "membre_id": "philippe-bolo",
-          "nom": "Philippe Bolo",
-          "fonction": "Membre",
-          "debut": "2025-10-21",
-          "fin": "2025-10-21",
-          "actif": false
-        },
-        {
-          "membre_id": "geraldine-bannier",
-          "nom": "Géraldine Bannier",
-          "fonction": "Membre",
-          "debut": "2026-06-02",
-          "fin": "2026-06-02",
-          "actif": false
-        },
-        {
-          "membre_id": "perrine-goulet",
-          "nom": "Perrine Goulet",
-          "fonction": "Membre",
-          "debut": "2026-05-20",
-          "fin": "2026-05-20",
-          "actif": false
-        },
-        {
-          "membre_id": "maud-petit",
-          "nom": "Maud Petit",
-          "fonction": "Membre",
-          "debut": "2026-06-02",
-          "fin": "2026-06-03",
-          "actif": false
-        },
-        {
-          "membre_id": "blandine-brocard",
-          "nom": "Blandine Brocard",
-          "fonction": "Membre",
-          "debut": "2026-03-24",
-          "fin": "2026-03-27",
-          "actif": false
-        },
-        {
-          "membre_id": "philippe-latombe",
-          "nom": "Philippe Latombe",
-          "fonction": "Membre",
-          "debut": "2026-04-29",
-          "fin": "2026-04-29",
-          "actif": false
-        },
-        {
-          "membre_id": "nicolas-turquois",
-          "nom": "Nicolas Turquois",
-          "fonction": "Membre",
-          "debut": "2026-11-19",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "cyrille-isaac-sibille",
-          "nom": "Cyrille Isaac-Sibille",
-          "fonction": "Membre",
-          "debut": "2026-11-26",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "romain-daubie",
-          "nom": "Romain Daubié",
-          "fonction": "Membre",
-          "debut": "2026-05-02",
-          "fin": "2026-05-07",
-          "actif": false
-        },
-        {
-          "membre_id": "sabine-gervais",
-          "nom": "Sabine Gervais",
-          "fonction": "Membre",
-          "debut": "2026-04-28",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "laurent-croizier",
-          "nom": "Laurent Croizier",
-          "fonction": "Membre",
-          "debut": "2025-01-22",
-          "fin": "2025-01-22",
-          "actif": false
-        },
-        {
-          "membre_id": "delphine-lingemann",
-          "nom": "Delphine Lingemann",
-          "fonction": "Membre",
-          "debut": "2026-11-18",
-          "fin": "2026-11-18",
-          "actif": false
-        },
-        {
-          "membre_id": "louise-morel",
-          "nom": "Louise Morel",
-          "fonction": "Membre",
-          "debut": "2026-11-18",
-          "fin": "2026-11-18",
-          "actif": false
-        },
-        {
-          "membre_id": "hubert-ott",
-          "nom": "Hubert Ott",
-          "fonction": "Membre",
-          "debut": "2025-10-22",
-          "fin": "2025-10-22",
-          "actif": false
-        },
-        {
-          "membre_id": "eric-martineau",
-          "nom": "Éric Martineau",
-          "fonction": "Membre",
-          "debut": "2026-05-19",
-          "fin": "2026-05-19",
-          "actif": false
-        },
-        {
-          "membre_id": "pascal-lecamp",
-          "nom": "Pascal Lecamp",
-          "fonction": "Membre",
-          "debut": "2026-06-10",
-          "fin": "2026-06-11",
-          "actif": false
-        },
-        {
-          "membre_id": "anne-bergantz",
-          "nom": "Anne Bergantz",
-          "fonction": "Membre",
-          "debut": "2026-11-25",
-          "fin": "2026-11-25",
-          "actif": false
-        }
-      ]
-    },
-    {
-      "categorie": "commission",
       "label": "Commission des affaires culturelles et de l'éducation",
       "nb_membres_a_la_date_de_reference": 5,
       "nb_membres_cumul_historique": 22,
@@ -161352,9 +161765,9 @@
           "membre_id": "christophe-blanchet",
           "nom": "Christophe Blanchet",
           "fonction": "Membre",
-          "debut": "2026-11-18",
-          "fin": "2026-11-18",
-          "actif": false
+          "debut": "2026-12-01",
+          "fin": null,
+          "actif": true
         },
         {
           "membre_id": "erwan-balanant",
@@ -161481,8 +161894,8 @@
           "nom": "Philippe Latombe",
           "fonction": "Membre",
           "debut": "2026-11-19",
-          "fin": null,
-          "actif": true
+          "fin": "2026-11-30",
+          "actif": false
         },
         {
           "membre_id": "nicolas-turquois",
@@ -161804,6 +162217,202 @@
     },
     {
       "categorie": "commission",
+      "label": "Commission des affaires sociales",
+      "nb_membres_a_la_date_de_reference": 4,
+      "nb_membres_cumul_historique": 23,
+      "effectif_reference": 42,
+      "par_fonction": {
+        "membre": 23
+      },
+      "membres": [
+        {
+          "membre_id": "jean-carles-grelier",
+          "nom": "Jean-Carles Grelier",
+          "fonction": "Membre",
+          "debut": "2026-06-12",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "philippe-vigier",
+          "nom": "Philippe Vigier",
+          "fonction": "Membre",
+          "debut": "2026-11-19",
+          "fin": "2026-11-30",
+          "actif": false
+        },
+        {
+          "membre_id": "olivier-falorni",
+          "nom": "Olivier Falorni",
+          "fonction": "Membre",
+          "debut": "2026-01-06",
+          "fin": "2026-04-26",
+          "actif": false
+        },
+        {
+          "membre_id": "sophie-mette",
+          "nom": "Sophie Mette",
+          "fonction": "Membre",
+          "debut": "2025-07-03",
+          "fin": "2025-07-03",
+          "actif": false
+        },
+        {
+          "membre_id": "sandrine-josso",
+          "nom": "Sandrine Josso",
+          "fonction": "Membre",
+          "debut": "2025-10-22",
+          "fin": "2025-10-22",
+          "actif": false
+        },
+        {
+          "membre_id": "richard-ramos",
+          "nom": "Richard Ramos",
+          "fonction": "Membre",
+          "debut": "2026-11-04",
+          "fin": "2026-11-04",
+          "actif": false
+        },
+        {
+          "membre_id": "philippe-bolo",
+          "nom": "Philippe Bolo",
+          "fonction": "Membre",
+          "debut": "2025-10-21",
+          "fin": "2025-10-21",
+          "actif": false
+        },
+        {
+          "membre_id": "geraldine-bannier",
+          "nom": "Géraldine Bannier",
+          "fonction": "Membre",
+          "debut": "2026-06-02",
+          "fin": "2026-06-02",
+          "actif": false
+        },
+        {
+          "membre_id": "perrine-goulet",
+          "nom": "Perrine Goulet",
+          "fonction": "Membre",
+          "debut": "2026-05-20",
+          "fin": "2026-05-20",
+          "actif": false
+        },
+        {
+          "membre_id": "maud-petit",
+          "nom": "Maud Petit",
+          "fonction": "Membre",
+          "debut": "2026-06-02",
+          "fin": "2026-06-03",
+          "actif": false
+        },
+        {
+          "membre_id": "blandine-brocard",
+          "nom": "Blandine Brocard",
+          "fonction": "Membre",
+          "debut": "2026-03-24",
+          "fin": "2026-03-27",
+          "actif": false
+        },
+        {
+          "membre_id": "philippe-latombe",
+          "nom": "Philippe Latombe",
+          "fonction": "Membre",
+          "debut": "2026-04-29",
+          "fin": "2026-04-29",
+          "actif": false
+        },
+        {
+          "membre_id": "nicolas-turquois",
+          "nom": "Nicolas Turquois",
+          "fonction": "Membre",
+          "debut": "2026-11-19",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "cyrille-isaac-sibille",
+          "nom": "Cyrille Isaac-Sibille",
+          "fonction": "Membre",
+          "debut": "2026-11-26",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "romain-daubie",
+          "nom": "Romain Daubié",
+          "fonction": "Membre",
+          "debut": "2026-05-02",
+          "fin": "2026-05-07",
+          "actif": false
+        },
+        {
+          "membre_id": "sabine-gervais",
+          "nom": "Sabine Gervais",
+          "fonction": "Membre",
+          "debut": "2026-04-28",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "laurent-croizier",
+          "nom": "Laurent Croizier",
+          "fonction": "Membre",
+          "debut": "2025-01-22",
+          "fin": "2025-01-22",
+          "actif": false
+        },
+        {
+          "membre_id": "delphine-lingemann",
+          "nom": "Delphine Lingemann",
+          "fonction": "Membre",
+          "debut": "2026-11-18",
+          "fin": "2026-11-18",
+          "actif": false
+        },
+        {
+          "membre_id": "louise-morel",
+          "nom": "Louise Morel",
+          "fonction": "Membre",
+          "debut": "2026-11-18",
+          "fin": "2026-11-18",
+          "actif": false
+        },
+        {
+          "membre_id": "hubert-ott",
+          "nom": "Hubert Ott",
+          "fonction": "Membre",
+          "debut": "2025-10-22",
+          "fin": "2025-10-22",
+          "actif": false
+        },
+        {
+          "membre_id": "eric-martineau",
+          "nom": "Éric Martineau",
+          "fonction": "Membre",
+          "debut": "2026-05-19",
+          "fin": "2026-05-19",
+          "actif": false
+        },
+        {
+          "membre_id": "pascal-lecamp",
+          "nom": "Pascal Lecamp",
+          "fonction": "Membre",
+          "debut": "2026-06-10",
+          "fin": "2026-06-11",
+          "actif": false
+        },
+        {
+          "membre_id": "anne-bergantz",
+          "nom": "Anne Bergantz",
+          "fonction": "Membre",
+          "debut": "2026-11-25",
+          "fin": "2026-11-25",
+          "actif": false
+        }
+      ]
+    },
+    {
+      "categorie": "commission",
       "label": "Commission de la défense nationale et des forces armées",
       "nb_membres_a_la_date_de_reference": 4,
       "nb_membres_cumul_historique": 19,
@@ -161817,8 +162426,8 @@
           "nom": "Christophe Blanchet",
           "fonction": "Membre",
           "debut": "2026-11-19",
-          "fin": null,
-          "actif": true
+          "fin": "2026-11-30",
+          "actif": false
         },
         {
           "membre_id": "sophie-mette",
@@ -161912,9 +162521,9 @@
           "membre_id": "philippe-latombe",
           "nom": "Philippe Latombe",
           "fonction": "Membre",
-          "debut": "2026-11-18",
-          "fin": "2026-11-18",
-          "actif": false
+          "debut": "2026-12-01",
+          "fin": null,
+          "actif": true
         },
         {
           "membre_id": "mickael-cosson",
@@ -162737,51 +163346,6 @@
           "debut": "2025-03-18",
           "fin": "2025-11-12",
           "actif": false
-        }
-      ]
-    },
-    {
-      "categorie": "delegation",
-      "label": "Délégation aux outre-mer",
-      "nb_membres_a_la_date_de_reference": 3,
-      "nb_membres_cumul_historique": 4,
-      "effectif_reference": 42,
-      "par_fonction": {
-        "membre": 3,
-        "membre de droit": 1
-      },
-      "membres": [
-        {
-          "membre_id": "philippe-vigier",
-          "nom": "Philippe Vigier",
-          "fonction": "Membre",
-          "debut": "2024-10-03",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "maud-petit",
-          "nom": "Maud Petit",
-          "fonction": "Membre",
-          "debut": "2024-09-20",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "eric-martineau",
-          "nom": "Éric Martineau",
-          "fonction": "Membre",
-          "debut": "2024-10-02",
-          "fin": "2024-10-02",
-          "actif": false
-        },
-        {
-          "membre_id": "frantz-gumbs",
-          "nom": "Frantz Gumbs",
-          "fonction": "Membre de droit",
-          "debut": "2024-09-20",
-          "fin": null,
-          "actif": true
         }
       ]
     },
@@ -163672,6 +164236,51 @@
           "debut": "2024-10-03",
           "fin": "2024-10-03",
           "actif": false
+        }
+      ]
+    },
+    {
+      "categorie": "delegation",
+      "label": "Délégation aux outre-mer",
+      "nb_membres_a_la_date_de_reference": 2,
+      "nb_membres_cumul_historique": 4,
+      "effectif_reference": 42,
+      "par_fonction": {
+        "membre": 3,
+        "membre de droit": 1
+      },
+      "membres": [
+        {
+          "membre_id": "philippe-vigier",
+          "nom": "Philippe Vigier",
+          "fonction": "Membre",
+          "debut": "2024-10-03",
+          "fin": "2026-11-30",
+          "actif": false
+        },
+        {
+          "membre_id": "maud-petit",
+          "nom": "Maud Petit",
+          "fonction": "Membre",
+          "debut": "2024-09-20",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "eric-martineau",
+          "nom": "Éric Martineau",
+          "fonction": "Membre",
+          "debut": "2024-10-02",
+          "fin": "2024-10-02",
+          "actif": false
+        },
+        {
+          "membre_id": "frantz-gumbs",
+          "nom": "Frantz Gumbs",
+          "fonction": "Membre de droit",
+          "debut": "2024-09-20",
+          "fin": null,
+          "actif": true
         }
       ]
     },
@@ -168356,217 +168965,217 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA267318",
-      "synchro_le": "2026-11-30T18:02:43+0000"
+      "synchro_le": "2026-12-01T18:02:07+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA331582",
-      "synchro_le": "2026-11-30T18:15:46+0000"
+      "synchro_le": "2026-12-01T18:14:48+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA605694",
-      "synchro_le": "2026-11-30T18:13:59+0000"
+      "synchro_le": "2026-12-01T18:13:59+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719024",
-      "synchro_le": "2026-11-30T18:04:46+0000"
+      "synchro_le": "2026-12-01T18:04:26+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719558",
-      "synchro_le": "2026-11-30T18:17:19+0000"
+      "synchro_le": "2026-12-01T18:14:56+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719640",
-      "synchro_le": "2026-11-30T18:05:31+0000"
+      "synchro_le": "2026-12-01T18:03:45+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719822",
-      "synchro_le": "2026-11-30T18:13:25+0000"
+      "synchro_le": "2026-12-01T18:13:27+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719914",
-      "synchro_le": "2026-11-30T18:04:03+0000"
+      "synchro_le": "2026-12-01T18:04:00+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719918",
-      "synchro_le": "2026-11-30T18:04:27+0000"
+      "synchro_le": "2026-12-01T18:03:45+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719938",
-      "synchro_le": "2026-11-30T18:13:54+0000"
+      "synchro_le": "2026-12-01T18:13:56+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720038",
-      "synchro_le": "2026-11-30T18:14:14+0000"
+      "synchro_le": "2026-12-01T18:14:36+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720092",
-      "synchro_le": "2026-11-30T18:05:32+0000"
+      "synchro_le": "2026-12-01T18:03:46+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720162",
-      "synchro_le": "2026-11-30T18:05:00+0000"
+      "synchro_le": "2026-12-01T18:04:42+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720256",
-      "synchro_le": "2026-11-30T18:13:55+0000"
+      "synchro_le": "2026-12-01T18:13:57+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720334",
-      "synchro_le": "2026-11-30T18:15:47+0000"
+      "synchro_le": "2026-12-01T18:14:49+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720560",
-      "synchro_le": "2026-11-30T18:14:14+0000"
+      "synchro_le": "2026-12-01T18:14:37+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720720",
-      "synchro_le": "2026-11-30T18:04:04+0000"
+      "synchro_le": "2026-12-01T18:04:00+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720728",
-      "synchro_le": "2026-11-30T18:04:27+0000"
+      "synchro_le": "2026-12-01T18:03:45+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA721182",
-      "synchro_le": "2026-11-30T18:04:28+0000"
+      "synchro_le": "2026-12-01T18:03:46+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA721234",
-      "synchro_le": "2026-11-30T18:13:58+0000"
+      "synchro_le": "2026-12-01T18:13:59+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA721336",
-      "synchro_le": "2026-11-30T18:17:10+0000"
+      "synchro_le": "2026-12-01T18:14:49+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA721612",
-      "synchro_le": "2026-11-30T18:05:04+0000"
+      "synchro_le": "2026-12-01T18:04:45+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA721836",
-      "synchro_le": "2026-11-30T18:04:28+0000"
+      "synchro_le": "2026-12-01T18:03:46+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA721984",
-      "synchro_le": "2026-11-30T18:15:48+0000"
+      "synchro_le": "2026-12-01T18:14:50+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA722162",
-      "synchro_le": "2026-11-30T18:05:03+0000"
+      "synchro_le": "2026-12-01T18:04:43+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA722284",
-      "synchro_le": "2026-11-30T18:04:04+0000"
+      "synchro_le": "2026-12-01T18:04:02+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA722374",
-      "synchro_le": "2026-11-30T18:04:28+0000"
+      "synchro_le": "2026-12-01T18:03:46+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793122",
-      "synchro_le": "2026-11-30T18:15:49+0000"
+      "synchro_le": "2026-12-01T18:14:51+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793520",
-      "synchro_le": "2026-11-30T18:18:16+0000"
+      "synchro_le": "2026-12-01T18:15:39+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793556",
-      "synchro_le": "2026-11-30T18:04:05+0000"
+      "synchro_le": "2026-12-01T18:04:03+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793716",
-      "synchro_le": "2026-11-30T18:04:05+0000"
+      "synchro_le": "2026-12-01T18:04:02+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794114",
-      "synchro_le": "2026-11-30T18:14:24+0000"
+      "synchro_le": "2026-12-01T18:14:50+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794262",
-      "synchro_le": "2026-11-30T18:04:30+0000"
+      "synchro_le": "2026-12-01T18:03:47+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794702",
-      "synchro_le": "2026-11-30T18:18:16+0000"
+      "synchro_le": "2026-12-01T18:15:39+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794810",
-      "synchro_le": "2026-11-30T18:05:33+0000"
+      "synchro_le": "2026-12-01T18:03:47+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794830",
-      "synchro_le": "2026-11-30T18:05:04+0000"
+      "synchro_le": "2026-12-01T18:04:44+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795100",
-      "synchro_le": "2026-11-30T18:04:05+0000"
+      "synchro_le": "2026-12-01T18:04:02+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795120",
-      "synchro_le": "2026-11-30T18:04:29+0000"
+      "synchro_le": "2026-12-01T18:03:47+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795124",
-      "synchro_le": "2026-11-30T18:13:59+0000"
+      "synchro_le": "2026-12-01T18:14:00+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795258",
-      "synchro_le": "2026-11-30T18:14:24+0000"
+      "synchro_le": "2026-12-01T18:14:50+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795374",
-      "synchro_le": "2026-11-30T18:15:49+0000"
+      "synchro_le": "2026-12-01T18:14:51+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA805166",
-      "synchro_le": "2026-11-30T18:05:34+0000"
+      "synchro_le": "2026-12-01T18:03:47+0000"
     }
   ],
   "meta": {
     "schema_version": "1",
-    "genere_le": "2026-11-30T18:59:14+0000",
+    "genere_le": "2026-12-01T18:50:34+0000",
     "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
     "profils_sources": [
       "jean-carles-grelier",
@@ -168614,8 +169223,8 @@
     ],
     "seuil_quorum": 0.5,
     "warnings": [
-      "date_reference : tous les comptes de cette fiche se rapportent au 2026-11-30, date de génération — au moins une appartenance au groupe est encore ouverte, la législature court. La valeur bougera au prochain run (#653).",
-      "effectif_sur_la_periode : entre 2024-07-19 et 2026-11-30, le groupe a compté au minimum 33 membres (2024-10-22) et au maximum 37 (2026-03-28) — première date à laquelle chaque borne est atteinte. L'effectif est réévalué à chaque entrée et à chaque lendemain de sortie, jamais hors de cette fenêtre. `membres[]` ne porte qu'un intervalle par membre (périodes recollées, #526) : un départ suivi d'un retour n'y apparaît pas, et aucune de ces deux bornes ne le voit (#702).",
+      "date_reference : tous les comptes de cette fiche se rapportent au 2026-12-01, date de génération — au moins une appartenance au groupe est encore ouverte, la législature court. La valeur bougera au prochain run (#653).",
+      "effectif_sur_la_periode : entre 2024-07-19 et 2026-12-01, le groupe a compté au minimum 33 membres (2024-10-22) et au maximum 37 (2026-03-28) — première date à laquelle chaque borne est atteinte. L'effectif est réévalué à chaque entrée et à chaque lendemain de sortie, jamais hors de cette fenêtre. `membres[]` ne porte qu'un intervalle par membre (périodes recollées, #526) : un départ suivi d'un retour n'y apparaît pas, et aucune de ces deux bornes ne le voit (#702).",
       "tags_thematiques_agreges : 1088 intervention(s) tenue(s) hors des périodes d'appartenance de leur auteur au groupe n'ont pas nourri l'empreinte thématique — la parole d'un membre parti, ou pas encore arrivé, n'est pas celle du groupe (#1073).",
       "tags_thematiques_agreges : 29503 intervention(s) tenue(s) sous une autre législature que la 17e n'ont pas nourri l'empreinte thématique — elles appartiennent à la carrière de leurs auteurs, pas à l'activité de ce groupe (#825, même règle que les votes depuis #403 et que les amendements depuis #821).",
       "amendements_agreges : 152820 signature(s) portant sur des amendements déposés sous une autre législature que la 17e ont été écartées — ils appartiennent à la carrière de leurs auteurs, pas à l'activité de ce groupe (#821, même règle que les votes depuis #403).",
@@ -168629,13 +169238,13 @@
   },
   "fenetres_parole": {
     "12_mois": {
-      "debut": "2025-11-30",
-      "fin": "2026-11-30",
+      "debut": "2025-12-01",
+      "fin": "2026-12-01",
       "nb_membres": 39
     },
     "6_mois": {
-      "debut": "2026-05-30",
-      "fin": "2026-11-30",
+      "debut": "2026-06-01",
+      "fin": "2026-12-01",
       "nb_membres": 37
     }
   }
