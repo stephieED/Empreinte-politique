@@ -1,7 +1,7 @@
 {
   "schema_version": "ordre-du-jour-v1",
   "legislature": 17,
-  "genere_le": "2026-12-01",
+  "genere_le": "2026-12-02",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "source_url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
   "seances": [
@@ -8517,10 +8517,12 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": {
-            "motif": "intitule_sans_dossier"
-          }
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L16N46821",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53686"
+          },
+          "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2025IDS28900PT48645",
@@ -13121,10 +13123,12 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": {
-            "motif": "intitule_sans_dossier"
-          }
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L16N46821",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53686"
+          },
+          "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2025IDS29159PT49061",
@@ -42784,12 +42788,10 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N53456",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31110PT53713"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
         }
       ]
     },
@@ -49900,14 +49902,12 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": {
-            "motif": "intitule_a_plusieurs_dossiers",
-            "dossiers": [
-              "DLR5L17N53159",
-              "DLR5L17N53456"
-            ]
-          }
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
+          "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2026IDS30660PT52676",
@@ -50046,14 +50046,12 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": {
-            "motif": "intitule_a_plusieurs_dossiers",
-            "dossiers": [
-              "DLR5L17N53159",
-              "DLR5L17N53456"
-            ]
-          }
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
+          "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2026IDS30661PT52684",
@@ -50349,14 +50347,12 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": {
-            "motif": "intitule_a_plusieurs_dossiers",
-            "dossiers": [
-              "DLR5L17N53159",
-              "DLR5L17N53456"
-            ]
-          }
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
+          "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2026IDS30663PT52702",
@@ -50510,14 +50506,12 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": {
-            "motif": "intitule_a_plusieurs_dossiers",
-            "dossiers": [
-              "DLR5L17N53159",
-              "DLR5L17N53456"
-            ]
-          }
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
+          "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2026IDS30664PT52711",
@@ -50639,14 +50633,12 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": {
-            "motif": "intitule_a_plusieurs_dossiers",
-            "dossiers": [
-              "DLR5L17N53159",
-              "DLR5L17N53456"
-            ]
-          }
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
+          "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2026IDS30665PT52719",
@@ -50768,14 +50760,12 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": {
-            "motif": "intitule_a_plusieurs_dossiers",
-            "dossiers": [
-              "DLR5L17N53159",
-              "DLR5L17N53456"
-            ]
-          }
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
+          "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2026IDS30666PT52727",
@@ -61781,7 +61771,7 @@
       "uid": "RUANR5L17S2027IDS31104",
       "date": "2026-12-01",
       "debut": "2026-12-01T15:00:00.000+01:00",
-      "fin": null,
+      "fin": "2026-12-01T20:05:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
       "compte_rendu_ref": "CRSANR5L17S2027O1N082",
@@ -61814,7 +61804,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31104PT53669",
-          "objet": "Discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+          "objet": "Discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
           "type": "Discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -61836,7 +61826,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N54951",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53720"
+            "point_source": "RUANR5L17S2027IDS31113PT53892"
           },
           "dossier_non_resolu": null
         },
@@ -61855,54 +61845,62 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31104PT53672",
-          "objet": "Discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
+          "objet": "Discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N51549"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N51549",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53685"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31104PT53673",
           "objet": "Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N55079"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N55079",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53684"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31104PT53674",
-          "objet": "Discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
+          "objet": "Discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L16N46821"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L16N46821",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53686"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31104PT53675",
-          "objet": "Discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
+          "objet": "Discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53067"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53067",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53687"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -61911,22 +61909,24 @@
       "uid": "RUANR5L17S2027IDS31105",
       "date": "2026-12-01",
       "debut": "2026-12-01T21:30:00.000+01:00",
-      "fin": null,
+      "fin": "2026-12-01T23:50:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": null,
+      "compte_rendu_ref": "CRSANR5L17S2027O1N083",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31105PT53676",
-          "objet": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
+          "etat": "Supprimé",
+          "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53276"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53276",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31104PT53669"
+          },
           "dossier_non_resolu": null
         },
         {
@@ -61944,54 +61944,62 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31105PT53678",
-          "objet": "Suite de la discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
+          "objet": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N51549"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N51549",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53685"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31105PT53679",
           "objet": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N55079"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N55079",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53684"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31105PT53680",
-          "objet": "Suite de la discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L16N46821"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L16N46821",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53686"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31105PT53681",
-          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53067"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53067",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53687"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -62003,7 +62011,7 @@
       "fin": null,
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": null,
+      "compte_rendu_ref": "CRSANR5L17S2027O1N084",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31106PT53654",
@@ -62033,33 +62041,37 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31106PT53682",
-          "objet": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
+          "etat": "Supprimé",
+          "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53276"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53276",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31104PT53669"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31106PT53683",
           "objet": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N50645"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N50645",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31105PT53677"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31106PT53685",
-          "objet": "Suite de la discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
+          "objet": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62085,7 +62097,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31106PT53686",
-          "objet": "Suite de la discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62098,7 +62110,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31106PT53687",
-          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62122,33 +62134,37 @@
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31107PT53688",
-          "objet": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
+          "etat": "Supprimé",
+          "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53276"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53276",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31104PT53669"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31107PT53689",
           "objet": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N50645"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N50645",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31105PT53677"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31107PT53690",
-          "objet": "Suite de la discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
+          "objet": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62174,7 +62190,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31107PT53692",
-          "objet": "Suite de la discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62187,7 +62203,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31107PT53693",
-          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62634,33 +62650,37 @@
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31138PT53802",
-          "objet": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
+          "etat": "Supprimé",
+          "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53276"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53276",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31104PT53669"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31138PT53803",
           "objet": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N50645"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N50645",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31105PT53677"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31138PT53804",
-          "objet": "Suite de la discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
+          "objet": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62686,7 +62706,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31138PT53806",
-          "objet": "Suite de la discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62699,7 +62719,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31138PT53807",
-          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62723,33 +62743,37 @@
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31139PT53808",
-          "objet": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
+          "etat": "Supprimé",
+          "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53276"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53276",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31104PT53669"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31139PT53809",
           "objet": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N50645"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N50645",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31105PT53677"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31139PT53810",
-          "objet": "Suite de la discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
+          "objet": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62775,7 +62799,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31139PT53812",
-          "objet": "Suite de la discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62788,7 +62812,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31139PT53813",
-          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62812,33 +62836,37 @@
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31140PT53814",
-          "objet": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
+          "etat": "Supprimé",
+          "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53276"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53276",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31104PT53669"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31140PT53815",
           "objet": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N50645"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N50645",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31105PT53677"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31140PT53816",
-          "objet": "Suite de la discussion de la proposition de loi visant à la création d’un ordre national des audioprothésistes",
+          "objet": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62864,7 +62892,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31140PT53818",
-          "objet": "Suite de la discussion de la proposition de loi visant à réformer la loi sur les fraudes en matière artistique",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62877,7 +62905,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31140PT53819",
-          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi, adoptée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et adapter les mécanismes d’assurance",
+          "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
@@ -62903,13 +62931,43 @@
           "uid": "RUANR5L17S2027IDS31110PT53708",
           "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": "procédure d'examen simplifiée-Article 103",
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54923"
-          ],
+          "dossiers": [],
           "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31110PT53862",
+          "objet": "Discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31113PT53892"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31110PT53888",
+          "objet": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
           "dossier_non_resolu": null
         },
         {
@@ -62931,27 +62989,42 @@
           "uid": "RUANR5L17S2027IDS31110PT53710",
           "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": "procédure d'examen simplifiée-Article 103",
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54762"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54762",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31115PT53870"
+          },
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31110PT53711",
-          "objet": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
+          "uid": "RUANR5L17S2027IDS31110PT53889",
+          "objet": "Discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles",
           "type": "Discussion",
           "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31110PT53711",
+          "objet": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
+          "type": "Discussion",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N53279",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53864"
+            "point_source": "RUANR5L17S2027IDS31115PT53895"
           },
           "dossier_non_resolu": null
         },
@@ -62959,27 +63032,29 @@
           "uid": "RUANR5L17S2027IDS31110PT53712",
           "objet": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53159"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31110PT53713",
           "objet": "Discussion de la proposition de loi, adoptée par le Sénat, visant à faciliter la création et le fonctionnement des communes nouvelles",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53456"
-          ],
+          "dossiers": [],
           "dossier_retrouve": null,
-          "dossier_non_resolu": null
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
         }
       ]
     },
@@ -62996,14 +63071,44 @@
           "uid": "RUANR5L17S2027IDS31111PT53714",
           "objet": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N53279",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53864"
+            "point_source": "RUANR5L17S2027IDS31115PT53895"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31111PT53863",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31113PT53892"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31111PT53890",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
           },
           "dossier_non_resolu": null
         },
@@ -63011,27 +63116,42 @@
           "uid": "RUANR5L17S2027IDS31111PT53715",
           "objet": "suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31111PT53891",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53159"
-          ],
+          "dossiers": [],
           "dossier_retrouve": null,
-          "dossier_non_resolu": null
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS31111PT53716",
           "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à faciliter la création et le fonctionnement des communes nouvelles",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53456"
-          ],
+          "dossiers": [],
           "dossier_retrouve": null,
-          "dossier_non_resolu": null
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
         }
       ]
     },
@@ -63046,7 +63166,7 @@
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31112PT53717",
-          "objet": "Questions orales sans débat (salle Larmartine)",
+          "objet": "Questions orales sans débat (salle Lamartine)",
           "type": "Questions orales sans débat",
           "etat": "Confirmé",
           "procedure": null,
@@ -63085,7 +63205,7 @@
           "uid": "RUANR5L17S2027IDS31113PT53768",
           "objet": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
@@ -63097,35 +63217,9 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31113PT53864",
-          "objet": "Discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
+          "uid": "RUANR5L17S2027IDS31113PT53892",
+          "objet": "Discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
           "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53279"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31113PT53719",
-          "objet": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53456"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31113PT53720",
-          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
@@ -63133,6 +63227,51 @@
             "DLR5L17N54951"
           ],
           "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31113PT53864",
+          "objet": "Discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
+          "type": "Discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53279",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31115PT53895"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31113PT53719",
+          "objet": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
+          "type": "Discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31113PT53720",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31113PT53892"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -63150,11 +63289,54 @@
           "uid": "RUANR5L17S2027IDS31114PT53721",
           "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à faciliter la création et le fonctionnement des communes nouvelles",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31114PT53865",
+          "objet": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54372",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30880PT53134"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31114PT53868",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31114PT53893"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31114PT53893",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N53456"
+            "DLR5L17N54951"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63163,13 +63345,43 @@
           "uid": "RUANR5L17S2027IDS31114PT53722",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54703"
-          ],
+          "dossiers": [],
           "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31114PT53866",
+          "objet": "Éventuellement, suite de la discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53279",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31115PT53895"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31114PT53867",
+          "objet": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30662PT52693"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -63197,6 +63409,19 @@
           }
         },
         {
+          "uid": "RUANR5L17S2027IDS31115PT53869",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": "procédure d'examen simplifiée-Article 103",
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54923"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31115PT53769",
           "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
           "type": "Discussion",
@@ -63205,6 +63430,19 @@
           "nature": "ODJPR",
           "dossiers": [
             "DLR5L17N54767"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31115PT53870",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": "procédure d'examen simplifiée-Article 103",
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54762"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63223,14 +63461,55 @@
           "dossier_non_resolu": null
         },
         {
+          "uid": "RUANR5L17S2027IDS31115PT53894",
+          "objet": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54372",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30880PT53134"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31115PT53895",
+          "objet": "Discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53279"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31115PT53725",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31115PT53871",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54703"
+            "DLR5L17N54951"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63247,14 +63526,55 @@
       "compte_rendu_ref": null,
       "points": [
         {
-          "uid": "RUANR5L17S2027IDS31116PT53726",
-          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "uid": "RUANR5L17S2027IDS31116PT53896",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54372",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2026IDS30880PT53134"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31116PT53897",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54703"
+            "DLR5L17N53279"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31116PT53726",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31116PT53872",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54951"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63658,11 +63978,24 @@
           "uid": "RUANR5L17S2027IDS31120PT53727",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31120PT53873",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54703"
+            "DLR5L17N54951"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63682,11 +64015,24 @@
           "uid": "RUANR5L17S2027IDS31121PT53728",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31121PT53874",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54703"
+            "DLR5L17N54951"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63706,11 +64052,24 @@
           "uid": "RUANR5L17S2027IDS31122PT53729",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31122PT53875",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54703"
+            "DLR5L17N54951"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64199,6 +64558,577 @@
           "nature": "ODJPR",
           "dossiers": [
             "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31142",
+      "date": "2027-01-05",
+      "debut": "2027-01-05T15:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31142PT53828",
+          "objet": "Questions au Gouvernement",
+          "type": "Questions au Gouvernement",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31142PT53829",
+          "objet": "Débat sur le thème : « Le coût de l’immigration en France » (salle Lamartine)",
+          "type": "Débat d'initiative parlementaire",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31142PT53830",
+          "objet": "Débat sur le thème : « Pour un emprunt citoyen national afin de desserrer l’étau de la dette » (salle Lamartine)",
+          "type": "Débat d'initiative parlementaire",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31143",
+      "date": "2027-01-05",
+      "debut": "2027-01-05T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31143PT53827",
+          "objet": "Débat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine)",
+          "type": "Débat d'initiative parlementaire",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31144",
+      "date": "2027-01-06",
+      "debut": "2027-01-06T14:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31144PT53824",
+          "objet": "Questions au Gouvernement",
+          "type": "Questions au Gouvernement",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31144PT53825",
+          "objet": "Débat sur le thème : « Cybersécurité et ingérences étrangères : protéger les Français dans un monde sous tension » (salle Lamartine)",
+          "type": "Débat d'initiative parlementaire",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31144PT53826",
+          "objet": "Débat sur le thème : « Gestion de crise et sécurité civile face au changement climatique : prévenir, protéger, anticiper et s’adapter après l’été 2026 » (salle Lamartine)",
+          "type": "Débat d'initiative parlementaire",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31145",
+      "date": "2027-01-06",
+      "debut": "2027-01-06T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31145PT53831",
+          "objet": "Débat sur la liberté d’expression, le pluralisme et la régulation des médias",
+          "type": "Débat d'initiative parlementaire",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31146",
+      "date": "2027-01-07",
+      "debut": "2027-01-07T09:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53832",
+          "objet": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53771"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53833",
+          "objet": "Discussion de la proposition de loi visant à améliorer l’accueil des gens du voyage au sein des collectivités locales et à renforcer l’encadrement juridique des occupations illicites",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53267"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53834",
+          "objet": "Discussion de la proposition de loi constitutionnelle visant l’instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N51430"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53835",
+          "objet": "Discussion de la proposition de loi visant à créer une amende de responsabilisation scolaire",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55305"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53836",
+          "objet": "Discussion de la proposition de loi visant à simplifier le régime des nullités en procédure pénale",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54979"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53837",
+          "objet": "Discussion de la proposition de loi relative à l’autonomie des collèges et des lycées",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55308"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53838",
+          "objet": "Discussion de la proposition de résolution, déposée en application de l’article 34 1 de la Constitution, visant à renforcer la protection de la santé publique par la surveillance, la prévention et la transparence en matière de polluants émergents dans l’eau destinée à la consommation humaine",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55282"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53839",
+          "objet": "Discussion de la proposition de loi visant à ce que toute amende soit payée",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55307"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53840",
+          "objet": "Discussion de la proposition de loi visant à reconnaître l’approche « Une seule santé »",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55309"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31146PT53841",
+          "objet": "Discussion de la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55306"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31147",
+      "date": "2027-01-07",
+      "debut": "2027-01-07T15:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53842",
+          "objet": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53771"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53843",
+          "objet": "Suite de la discussion de la proposition de loi visant à améliorer l’accueil des gens du voyage au sein des collectivités locales et à renforcer l’encadrement juridique des occupations illicites",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53267"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53844",
+          "objet": "Suite de la discussion de la proposition de loi constitutionnelle visant l’instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N51430"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53845",
+          "objet": "Suite de la discussion de la proposition de loi visant à créer une amende de responsabilisation scolaire",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55305"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53846",
+          "objet": "Suite de la discussion de la proposition de loi visant à simplifier le régime des nullités en procédure pénale",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54979"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53847",
+          "objet": "Suite de la discussion de la proposition de loi relative à l’autonomie des collèges et des lycées",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55308"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53848",
+          "objet": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34 1 de la Constitution, visant à renforcer la protection de la santé publique par la surveillance, la prévention et la transparence en matière de polluants émergents dans l’eau destinée à la consommation humaine",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55282"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53849",
+          "objet": "Suite de la discussion de la proposition de loi visant à ce que toute amende soit payée",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55307"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53850",
+          "objet": "Suite de la discussion de la proposition de loi visant à reconnaître l’approche « Une seule santé »",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55309"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31147PT53851",
+          "objet": "Suite de la discussion de la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55306"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31148",
+      "date": "2027-01-07",
+      "debut": "2027-01-07T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53852",
+          "objet": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53771"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53853",
+          "objet": "Suite de la discussion de la proposition de loi visant à améliorer l’accueil des gens du voyage au sein des collectivités locales et à renforcer l’encadrement juridique des occupations illicites",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53267"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53854",
+          "objet": "Suite de la discussion de la proposition de loi constitutionnelle visant l’instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N51430"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53855",
+          "objet": "Suite de la discussion de la proposition de loi visant à créer une amende de responsabilisation scolaire",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55305"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53856",
+          "objet": "Suite de la discussion de la proposition de loi visant à simplifier le régime des nullités en procédure pénale",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54979"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53857",
+          "objet": "Suite de la discussion de la proposition de loi relative à l’autonomie des collèges et des lycées",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55308"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53858",
+          "objet": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34 1 de la Constitution, visant à renforcer la protection de la santé publique par la surveillance, la prévention et la transparence en matière de polluants émergents dans l’eau destinée à la consommation humaine",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55282"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53859",
+          "objet": "Suite de la discussion de la proposition de loi visant à ce que toute amende soit payée",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55307"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53860",
+          "objet": "Suite de la discussion de la proposition de loi visant à reconnaître l’approche « Une seule santé »",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55309"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31148PT53861",
+          "objet": "Suite de la discussion de la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55306"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
