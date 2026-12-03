@@ -1,7 +1,7 @@
 {
   "schema_version": "ordre-du-jour-v1",
   "legislature": 17,
-  "genere_le": "2026-12-02",
+  "genere_le": "2026-12-03",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "source_url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
   "seances": [
@@ -8520,7 +8520,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L16N46821",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31106PT53686"
+            "point_source": "RUANR5L17S2027IDS31107PT53692"
           },
           "dossier_non_resolu": null
         },
@@ -13126,7 +13126,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L16N46821",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31106PT53686"
+            "point_source": "RUANR5L17S2027IDS31107PT53692"
           },
           "dossier_non_resolu": null
         },
@@ -61884,7 +61884,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L16N46821",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31106PT53686"
+            "point_source": "RUANR5L17S2027IDS31107PT53692"
           },
           "dossier_non_resolu": null
         },
@@ -61899,7 +61899,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N53067",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31106PT53687"
+            "point_source": "RUANR5L17S2027IDS31138PT53807"
           },
           "dossier_non_resolu": null
         }
@@ -61983,7 +61983,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L16N46821",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31106PT53686"
+            "point_source": "RUANR5L17S2027IDS31107PT53692"
           },
           "dossier_non_resolu": null
         },
@@ -61998,7 +61998,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N53067",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31106PT53687"
+            "point_source": "RUANR5L17S2027IDS31138PT53807"
           },
           "dossier_non_resolu": null
         }
@@ -62008,7 +62008,7 @@
       "uid": "RUANR5L17S2027IDS31106",
       "date": "2026-12-02",
       "debut": "2026-12-02T14:00:00.000+01:00",
-      "fin": null,
+      "fin": "2026-12-02T20:00:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
       "compte_rendu_ref": "CRSANR5L17S2027O1N084",
@@ -62099,26 +62099,30 @@
           "uid": "RUANR5L17S2027IDS31106PT53686",
           "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L16N46821"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L16N46821",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31107PT53692"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31106PT53687",
           "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53067"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53067",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31138PT53807"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -62127,10 +62131,10 @@
       "uid": "RUANR5L17S2027IDS31107",
       "date": "2026-12-02",
       "debut": "2026-12-02T21:30:00.000+01:00",
-      "fin": null,
+      "fin": "2026-12-03T00:00:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": null,
+      "compte_rendu_ref": "CRSANR5L17S2027O1N085",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31107PT53688",
@@ -62166,13 +62170,15 @@
           "uid": "RUANR5L17S2027IDS31107PT53690",
           "objet": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N51549"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N51549",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31106PT53685"
+          },
           "dossier_non_resolu": null
         },
         {
@@ -62205,13 +62211,15 @@
           "uid": "RUANR5L17S2027IDS31107PT53693",
           "objet": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53067"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53067",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31138PT53807"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -62223,7 +62231,7 @@
       "fin": null,
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": "CRSANR5L17S2027O1N001",
+      "compte_rendu_ref": "CRSANR5L17S2027O1N086",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31101PT53622",
@@ -62364,7 +62372,7 @@
       "fin": null,
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": "CRSANR5L17S2027O1N002",
+      "compte_rendu_ref": null,
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31102PT53623",
