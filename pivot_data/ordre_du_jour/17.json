@@ -1,7 +1,7 @@
 {
   "schema_version": "ordre-du-jour-v1",
   "legislature": 17,
-  "genere_le": "2026-12-05",
+  "genere_le": "2026-12-07",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "source_url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
   "seances": [
@@ -63463,58 +63463,6 @@
           }
         },
         {
-          "uid": "RUANR5L17S2027IDS31115PT53869",
-          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure d'examen simplifiée-Article 103",
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54923"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31115PT53769",
-          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54767"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31115PT53870",
-          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure d'examen simplifiée-Article 103",
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54762"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31115PT53724",
-          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure d'examen simplifiée-Article 103",
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54567"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
           "uid": "RUANR5L17S2027IDS31115PT53894",
           "objet": "Discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
           "type": "Discussion",
@@ -63538,6 +63486,58 @@
           "nature": "ODJPR",
           "dossiers": [
             "DLR5L17N53279"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31115PT53724",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54567"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31115PT53870",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": "procédure d'examen simplifiée-Article 103",
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54762"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31115PT53869",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": "procédure d'examen simplifiée-Article 103",
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54923"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31115PT53769",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54767"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64090,6 +64090,21 @@
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31121PT53908",
+          "objet": "Éventuellement, discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54629",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30980PT53575"
+          },
+          "dossier_non_resolu": null
         }
       ]
     },
@@ -64126,6 +64141,36 @@
             "DLR5L17N54951"
           ],
           "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31122PT53909",
+          "objet": "Suite de la discussion Éventuellement, CMP ou nouvelle lecture du projet de loi de finances pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54629",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30980PT53575"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31122PT53910",
+          "objet": "Suite de la discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54629",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30980PT53575"
+          },
           "dossier_non_resolu": null
         }
       ]

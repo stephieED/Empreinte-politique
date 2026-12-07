@@ -976,7 +976,7 @@
     }
   ],
   "date_reference": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "origine": "generation"
   },
   "effectif": {
@@ -169718,6 +169718,74 @@
       ]
     },
     {
+      "categorie": "groupe_amitie",
+      "label": "France-Ukraine",
+      "nb_membres_a_la_date_de_reference": 7,
+      "nb_membres_cumul_historique": 7,
+      "effectif_reference": 71,
+      "par_fonction": {
+        "membre": 7
+      },
+      "membres": [
+        {
+          "membre_id": "guillaume-garot",
+          "nom": "Guillaume Garot",
+          "fonction": "Membre",
+          "debut": "2025-01-30",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "belkhir-belhaddad",
+          "nom": "Belkhir Belhaddad",
+          "fonction": "Membre",
+          "debut": "2025-03-24",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "valerie-rossi",
+          "nom": "Valérie Rossi",
+          "fonction": "Membre",
+          "debut": "2025-02-19",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "paul-christophle",
+          "nom": "Paul Christophle",
+          "fonction": "Membre",
+          "debut": "2026-12-06",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "karim-benbrahim",
+          "nom": "Karim Benbrahim",
+          "fonction": "Membre",
+          "debut": "2025-02-02",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "estelle-mercier",
+          "nom": "Estelle Mercier",
+          "fonction": "Membre",
+          "debut": "2025-01-30",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "thierry-sother",
+          "nom": "Thierry Sother",
+          "fonction": "Membre",
+          "debut": "2025-01-23",
+          "fin": null,
+          "actif": true
+        }
+      ]
+    },
+    {
       "categorie": "commission",
       "label": "Commission des affaires européennes",
       "nb_membres_a_la_date_de_reference": 6,
@@ -170486,66 +170554,6 @@
           "nom": "Stéphane Hablot",
           "fonction": "Membre",
           "debut": "2025-02-14",
-          "fin": null,
-          "actif": true
-        }
-      ]
-    },
-    {
-      "categorie": "groupe_amitie",
-      "label": "France-Ukraine",
-      "nb_membres_a_la_date_de_reference": 6,
-      "nb_membres_cumul_historique": 6,
-      "effectif_reference": 71,
-      "par_fonction": {
-        "membre": 6
-      },
-      "membres": [
-        {
-          "membre_id": "guillaume-garot",
-          "nom": "Guillaume Garot",
-          "fonction": "Membre",
-          "debut": "2025-01-30",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "belkhir-belhaddad",
-          "nom": "Belkhir Belhaddad",
-          "fonction": "Membre",
-          "debut": "2025-03-24",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "valerie-rossi",
-          "nom": "Valérie Rossi",
-          "fonction": "Membre",
-          "debut": "2025-02-19",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "karim-benbrahim",
-          "nom": "Karim Benbrahim",
-          "fonction": "Membre",
-          "debut": "2025-02-02",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "estelle-mercier",
-          "nom": "Estelle Mercier",
-          "fonction": "Membre",
-          "debut": "2025-01-30",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "thierry-sother",
-          "nom": "Thierry Sother",
-          "fonction": "Membre",
-          "debut": "2025-01-23",
           "fin": null,
           "actif": true
         }
@@ -171336,6 +171344,59 @@
     },
     {
       "categorie": "groupe_amitie",
+      "label": "France-Estonie",
+      "nb_membres_a_la_date_de_reference": 5,
+      "nb_membres_cumul_historique": 5,
+      "effectif_reference": 71,
+      "par_fonction": {
+        "membre": 4,
+        "président": 1
+      },
+      "membres": [
+        {
+          "membre_id": "mickael-bouloux",
+          "nom": "Mickaël Bouloux",
+          "fonction": "Membre",
+          "debut": "2025-01-31",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "marie-jose-allemand",
+          "nom": "Marie-José Allemand",
+          "fonction": "Membre",
+          "debut": "2025-02-13",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "paul-christophle",
+          "nom": "Paul Christophle",
+          "fonction": "Membre",
+          "debut": "2026-12-06",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "sebastien-saint-pasteur",
+          "nom": "Sébastien Saint-Pasteur",
+          "fonction": "Président",
+          "debut": "2025-01-30",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "sophie-pantel",
+          "nom": "Sophie Pantel",
+          "fonction": "Membre",
+          "debut": "2025-02-10",
+          "fin": null,
+          "actif": true
+        }
+      ]
+    },
+    {
+      "categorie": "groupe_amitie",
       "label": "France-Vietnam",
       "nb_membres_a_la_date_de_reference": 5,
       "nb_membres_cumul_historique": 5,
@@ -171434,6 +171495,58 @@
           "nom": "Denis Fégné",
           "fonction": "Membre",
           "debut": "2025-01-23",
+          "fin": null,
+          "actif": true
+        }
+      ]
+    },
+    {
+      "categorie": "groupe_etudes",
+      "label": "Gens du voyage",
+      "nb_membres_a_la_date_de_reference": 5,
+      "nb_membres_cumul_historique": 5,
+      "effectif_reference": 71,
+      "par_fonction": {
+        "membre": 5
+      },
+      "membres": [
+        {
+          "membre_id": "laurent-baumel",
+          "nom": "Laurent Baumel",
+          "fonction": "Membre",
+          "debut": "2025-02-04",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "belkhir-belhaddad",
+          "nom": "Belkhir Belhaddad",
+          "fonction": "Membre",
+          "debut": "2025-01-08",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "anna-pic",
+          "nom": "Anna Pic",
+          "fonction": "Membre",
+          "debut": "2025-01-30",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "paul-christophle",
+          "nom": "Paul Christophle",
+          "fonction": "Membre",
+          "debut": "2026-12-06",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "karim-benbrahim",
+          "nom": "Karim Benbrahim",
+          "fonction": "Membre",
+          "debut": "2024-12-27",
           "fin": null,
           "actif": true
         }
@@ -172806,51 +172919,6 @@
     },
     {
       "categorie": "groupe_amitie",
-      "label": "France-Estonie",
-      "nb_membres_a_la_date_de_reference": 4,
-      "nb_membres_cumul_historique": 4,
-      "effectif_reference": 71,
-      "par_fonction": {
-        "membre": 3,
-        "président": 1
-      },
-      "membres": [
-        {
-          "membre_id": "mickael-bouloux",
-          "nom": "Mickaël Bouloux",
-          "fonction": "Membre",
-          "debut": "2025-01-31",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "marie-jose-allemand",
-          "nom": "Marie-José Allemand",
-          "fonction": "Membre",
-          "debut": "2025-02-13",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "sebastien-saint-pasteur",
-          "nom": "Sébastien Saint-Pasteur",
-          "fonction": "Président",
-          "debut": "2025-01-30",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "sophie-pantel",
-          "nom": "Sophie Pantel",
-          "fonction": "Membre",
-          "debut": "2025-02-10",
-          "fin": null,
-          "actif": true
-        }
-      ]
-    },
-    {
-      "categorie": "groupe_amitie",
       "label": "France-Irlande",
       "nb_membres_a_la_date_de_reference": 4,
       "nb_membres_cumul_historique": 4,
@@ -173198,50 +173266,6 @@
           "nom": "Dieynaba Diop",
           "fonction": "Membre",
           "debut": "2025-01-30",
-          "fin": null,
-          "actif": true
-        }
-      ]
-    },
-    {
-      "categorie": "groupe_etudes",
-      "label": "Gens du voyage",
-      "nb_membres_a_la_date_de_reference": 4,
-      "nb_membres_cumul_historique": 4,
-      "effectif_reference": 71,
-      "par_fonction": {
-        "membre": 4
-      },
-      "membres": [
-        {
-          "membre_id": "laurent-baumel",
-          "nom": "Laurent Baumel",
-          "fonction": "Membre",
-          "debut": "2025-02-04",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "belkhir-belhaddad",
-          "nom": "Belkhir Belhaddad",
-          "fonction": "Membre",
-          "debut": "2025-01-08",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "anna-pic",
-          "nom": "Anna Pic",
-          "fonction": "Membre",
-          "debut": "2025-01-30",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "karim-benbrahim",
-          "nom": "Karim Benbrahim",
-          "fonction": "Membre",
-          "debut": "2024-12-27",
           "fin": null,
           "actif": true
         }
@@ -173875,6 +173899,42 @@
           "nom": "Mickaël Bouloux",
           "fonction": "Membre",
           "debut": "2026-04-15",
+          "fin": null,
+          "actif": true
+        }
+      ]
+    },
+    {
+      "categorie": "groupe_amitie",
+      "label": "France-Géorgie",
+      "nb_membres_a_la_date_de_reference": 3,
+      "nb_membres_cumul_historique": 3,
+      "effectif_reference": 71,
+      "par_fonction": {
+        "membre": 3
+      },
+      "membres": [
+        {
+          "membre_id": "marietta-karamanli",
+          "nom": "Marietta Karamanli",
+          "fonction": "Membre",
+          "debut": "2025-01-29",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "paul-christophle",
+          "nom": "Paul Christophle",
+          "fonction": "Membre",
+          "debut": "2026-12-06",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "stephane-hablot",
+          "nom": "Stéphane Hablot",
+          "fonction": "Membre",
+          "debut": "2025-02-06",
           "fin": null,
           "actif": true
         }
@@ -175103,34 +175163,6 @@
           "nom": "Pierre Pribetich",
           "fonction": "Président",
           "debut": "2025-01-30",
-          "fin": null,
-          "actif": true
-        }
-      ]
-    },
-    {
-      "categorie": "groupe_amitie",
-      "label": "France-Géorgie",
-      "nb_membres_a_la_date_de_reference": 2,
-      "nb_membres_cumul_historique": 2,
-      "effectif_reference": 71,
-      "par_fonction": {
-        "membre": 2
-      },
-      "membres": [
-        {
-          "membre_id": "marietta-karamanli",
-          "nom": "Marietta Karamanli",
-          "fonction": "Membre",
-          "debut": "2025-01-29",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "stephane-hablot",
-          "nom": "Stéphane Hablot",
-          "fonction": "Membre",
-          "debut": "2025-02-06",
           "fin": null,
           "actif": true
         }
@@ -176931,6 +176963,26 @@
     },
     {
       "categorie": "groupe_amitie",
+      "label": "France-Finlande",
+      "nb_membres_a_la_date_de_reference": 1,
+      "nb_membres_cumul_historique": 1,
+      "effectif_reference": 71,
+      "par_fonction": {
+        "membre": 1
+      },
+      "membres": [
+        {
+          "membre_id": "paul-christophle",
+          "nom": "Paul Christophle",
+          "fonction": "Membre",
+          "debut": "2026-12-06",
+          "fin": null,
+          "actif": true
+        }
+      ]
+    },
+    {
+      "categorie": "groupe_amitie",
       "label": "France-Guinée",
       "nb_membres_a_la_date_de_reference": 1,
       "nb_membres_cumul_historique": 1,
@@ -177004,6 +177056,46 @@
           "nom": "Stéphane Hablot",
           "fonction": "Membre",
           "debut": "2025-02-14",
+          "fin": null,
+          "actif": true
+        }
+      ]
+    },
+    {
+      "categorie": "groupe_amitie",
+      "label": "France-Lettonie",
+      "nb_membres_a_la_date_de_reference": 1,
+      "nb_membres_cumul_historique": 1,
+      "effectif_reference": 71,
+      "par_fonction": {
+        "membre": 1
+      },
+      "membres": [
+        {
+          "membre_id": "paul-christophle",
+          "nom": "Paul Christophle",
+          "fonction": "Membre",
+          "debut": "2026-12-06",
+          "fin": null,
+          "actif": true
+        }
+      ]
+    },
+    {
+      "categorie": "groupe_amitie",
+      "label": "France-Lituanie",
+      "nb_membres_a_la_date_de_reference": 1,
+      "nb_membres_cumul_historique": 1,
+      "effectif_reference": 71,
+      "par_fonction": {
+        "membre": 1
+      },
+      "membres": [
+        {
+          "membre_id": "paul-christophle",
+          "nom": "Paul Christophle",
+          "fonction": "Membre",
+          "debut": "2026-12-06",
           "fin": null,
           "actif": true
         }
@@ -179270,35 +179362,35 @@
     }
   ],
   "amendements_agreges": {
-    "nb_amendements": 19171,
-    "nb_adoptes": 3740,
-    "nb_rejetes": 4346,
-    "nb_irrecevables": 2697,
-    "nb_retires_ou_tombes": 4695,
-    "nb_sort_non_renseigne": 3693,
+    "nb_amendements": 19467,
+    "nb_adoptes": 3783,
+    "nb_rejetes": 4395,
+    "nb_irrecevables": 2724,
+    "nb_retires_ou_tombes": 4747,
+    "nb_sort_non_renseigne": 3818,
     "nb_sort_non_reconnu": 0,
-    "taux_adoption": 0.1951,
+    "taux_adoption": 0.1943,
     "nb_sans_identifiant": 0,
     "par_type_deposant": {
       "commission_rapporteur": {
-        "nb_amendements": 1930,
-        "nb_adoptes": 1104,
+        "nb_amendements": 1932,
+        "nb_adoptes": 1106,
         "nb_rejetes": 170,
         "nb_irrecevables": 32,
         "nb_retires_ou_tombes": 358,
         "nb_sort_non_renseigne": 266,
         "nb_sort_non_reconnu": 0,
-        "taux_adoption": 0.572
+        "taux_adoption": 0.5725
       },
       "depute": {
-        "nb_amendements": 17241,
-        "nb_adoptes": 2636,
-        "nb_rejetes": 4176,
-        "nb_irrecevables": 2665,
-        "nb_retires_ou_tombes": 4337,
-        "nb_sort_non_renseigne": 3427,
+        "nb_amendements": 17535,
+        "nb_adoptes": 2677,
+        "nb_rejetes": 4225,
+        "nb_irrecevables": 2692,
+        "nb_retires_ou_tombes": 4389,
+        "nb_sort_non_renseigne": 3552,
         "nb_sort_non_reconnu": 0,
-        "taux_adoption": 0.1529
+        "taux_adoption": 0.1527
       },
       "gouvernement": {
         "nb_amendements": 0,
@@ -179322,13 +179414,13 @@
       }
     },
     "signatures": {
-      "nb_signatures": 420082,
+      "nb_signatures": 428283,
       "par_type_deposant": {
         "commission_rapporteur": {
-          "nb_signatures": 10779
+          "nb_signatures": 10781
         },
         "depute": {
-          "nb_signatures": 409303
+          "nb_signatures": 417502
         },
         "gouvernement": {
           "nb_signatures": 0
@@ -179340,384 +179432,384 @@
     },
     "nb_signatures_hors_periode_ecartees": 441578,
     "nb_signatures_sans_legislature_retenues": 0,
-    "nb_signatures_hors_appartenance_ecartees": 1692,
+    "nb_signatures_hors_appartenance_ecartees": 1897,
     "nb_signatures_sans_date_retenues": 1
   },
   "sources": [
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA1008",
-      "synchro_le": "2026-12-06T18:01:41+0000"
+      "synchro_le": "2026-12-07T18:04:44+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA1567",
-      "synchro_le": "2026-12-06T18:03:19+0000"
+      "synchro_le": "2026-12-07T18:05:20+0000"
     },
     {
       "type": "rne",
       "url": "https://www.data.gouv.fr/datasets/repertoire-national-des-elus-1",
-      "synchro_le": "2026-12-06T17:22:37+0000"
+      "synchro_le": "2026-12-07T17:22:26+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA1654",
-      "synchro_le": "2026-12-06T17:53:29+0000"
+      "synchro_le": "2026-12-07T17:57:16+0000"
     },
     {
       "type": "europarl",
       "url": "https://www.europarl.europa.eu/meps/fr/4285",
-      "synchro_le": "2026-12-06T17:53:31+0000"
+      "synchro_le": "2026-12-07T17:57:18+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA331973",
-      "synchro_le": "2026-12-06T17:54:08+0000"
+      "synchro_le": "2026-12-07T17:57:28+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA333285",
-      "synchro_le": "2026-12-06T18:03:01+0000"
+      "synchro_le": "2026-12-07T18:05:37+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA335054",
-      "synchro_le": "2026-12-06T18:04:13+0000"
+      "synchro_le": "2026-12-07T18:06:48+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA340343",
-      "synchro_le": "2026-12-06T17:52:38+0000"
+      "synchro_le": "2026-12-07T17:56:31+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA341981",
-      "synchro_le": "2026-12-06T17:53:21+0000"
+      "synchro_le": "2026-12-07T17:57:02+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA342196",
-      "synchro_le": "2026-12-06T17:53:19+0000"
+      "synchro_le": "2026-12-07T17:56:41+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA342415",
-      "synchro_le": "2026-12-06T17:52:44+0000"
+      "synchro_le": "2026-12-07T17:56:24+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA606573",
-      "synchro_le": "2026-12-06T17:54:19+0000"
+      "synchro_le": "2026-12-07T17:56:59+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA606793",
-      "synchro_le": "2026-12-06T18:02:05+0000"
+      "synchro_le": "2026-12-07T18:05:12+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA607553",
-      "synchro_le": "2026-12-06T18:01:41+0000"
+      "synchro_le": "2026-12-07T18:04:45+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA608172",
-      "synchro_le": "2026-12-06T18:03:20+0000"
+      "synchro_le": "2026-12-07T18:05:20+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA608264",
-      "synchro_le": "2026-12-06T18:03:53+0000"
+      "synchro_le": "2026-12-07T18:05:50+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA609332",
-      "synchro_le": "2026-12-06T18:04:14+0000"
+      "synchro_le": "2026-12-07T18:06:48+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA642764",
-      "synchro_le": "2026-12-06T17:53:20+0000"
+      "synchro_le": "2026-12-07T17:56:42+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA643143",
-      "synchro_le": "2026-12-06T17:52:44+0000"
+      "synchro_le": "2026-12-07T17:56:24+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA643157",
-      "synchro_le": "2026-12-06T17:53:35+0000"
+      "synchro_le": "2026-12-07T17:56:21+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA643192",
-      "synchro_le": "2026-12-06T18:01:42+0000"
+      "synchro_le": "2026-12-07T18:04:45+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719930",
-      "synchro_le": "2026-12-06T18:03:21+0000"
+      "synchro_le": "2026-12-07T18:05:21+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720362",
-      "synchro_le": "2026-12-06T17:53:30+0000"
+      "synchro_le": "2026-12-07T17:56:18+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720992",
-      "synchro_le": "2026-12-06T18:03:50+0000"
+      "synchro_le": "2026-12-07T18:06:32+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA722150",
-      "synchro_le": "2026-12-06T17:52:35+0000"
+      "synchro_le": "2026-12-07T17:56:28+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA774958",
-      "synchro_le": "2026-12-06T18:03:03+0000"
+      "synchro_le": "2026-12-07T18:05:39+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA774960",
-      "synchro_le": "2026-12-06T18:04:14+0000"
+      "synchro_le": "2026-12-07T18:06:49+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793394",
-      "synchro_le": "2026-12-06T17:52:39+0000"
+      "synchro_le": "2026-12-07T17:56:33+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793624",
-      "synchro_le": "2026-12-06T17:53:21+0000"
+      "synchro_le": "2026-12-07T17:56:43+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793816",
-      "synchro_le": "2026-12-06T17:52:45+0000"
+      "synchro_le": "2026-12-07T17:56:25+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794094",
-      "synchro_le": "2026-12-06T17:53:35+0000"
+      "synchro_le": "2026-12-07T17:56:22+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794270",
-      "synchro_le": "2026-12-06T18:01:42+0000"
+      "synchro_le": "2026-12-07T18:04:46+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794494",
-      "synchro_le": "2026-12-06T18:03:22+0000"
+      "synchro_le": "2026-12-07T18:05:22+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794854",
-      "synchro_le": "2026-12-06T18:03:03+0000"
+      "synchro_le": "2026-12-07T18:05:39+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794910",
-      "synchro_le": "2026-12-06T18:04:46+0000"
+      "synchro_le": "2026-12-07T18:07:13+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795156",
-      "synchro_le": "2026-12-06T18:04:17+0000"
+      "synchro_le": "2026-12-07T18:06:51+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795430",
-      "synchro_le": "2026-12-06T17:52:40+0000"
+      "synchro_le": "2026-12-07T17:56:33+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795762",
-      "synchro_le": "2026-12-06T17:53:21+0000"
+      "synchro_le": "2026-12-07T17:56:43+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA822617",
-      "synchro_le": "2026-12-06T17:53:32+0000"
+      "synchro_le": "2026-12-07T17:57:18+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA826635",
-      "synchro_le": "2026-12-06T17:54:08+0000"
+      "synchro_le": "2026-12-07T17:57:28+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840171",
-      "synchro_le": "2026-12-06T17:53:22+0000"
+      "synchro_le": "2026-12-07T17:57:03+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840175",
-      "synchro_le": "2026-12-06T17:54:19+0000"
+      "synchro_le": "2026-12-07T17:56:59+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840665",
-      "synchro_le": "2026-12-06T18:02:05+0000"
+      "synchro_le": "2026-12-07T18:05:12+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840673",
-      "synchro_le": "2026-12-06T18:03:53+0000"
+      "synchro_le": "2026-12-07T18:05:50+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840765",
-      "synchro_le": "2026-12-06T18:03:50+0000"
+      "synchro_le": "2026-12-07T18:06:32+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840793",
-      "synchro_le": "2026-12-06T18:04:46+0000"
+      "synchro_le": "2026-12-07T18:07:13+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840829",
-      "synchro_le": "2026-12-06T17:53:32+0000"
+      "synchro_le": "2026-12-07T17:57:19+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840903",
-      "synchro_le": "2026-12-06T17:54:09+0000"
+      "synchro_le": "2026-12-07T17:57:29+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840939",
-      "synchro_le": "2026-12-06T17:53:22+0000"
+      "synchro_le": "2026-12-07T17:57:03+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840955",
-      "synchro_le": "2026-12-06T17:54:20+0000"
+      "synchro_le": "2026-12-07T17:56:59+0000"
     },
     {
       "type": "europarl",
       "url": "https://www.europarl.europa.eu/meps/fr/38845",
-      "synchro_le": "2026-12-06T17:54:25+0000"
+      "synchro_le": "2026-12-07T17:57:04+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841091",
-      "synchro_le": "2026-12-06T18:02:05+0000"
+      "synchro_le": "2026-12-07T18:05:12+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841107",
-      "synchro_le": "2026-12-06T18:03:54+0000"
+      "synchro_le": "2026-12-07T18:05:51+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841243",
-      "synchro_le": "2026-12-06T18:03:51+0000"
+      "synchro_le": "2026-12-07T18:06:33+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841295",
-      "synchro_le": "2026-12-06T18:04:47+0000"
+      "synchro_le": "2026-12-07T18:07:14+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841315",
-      "synchro_le": "2026-12-06T17:53:33+0000"
+      "synchro_le": "2026-12-07T17:57:19+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841327",
-      "synchro_le": "2026-12-06T17:54:09+0000"
+      "synchro_le": "2026-12-07T17:57:31+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841367",
-      "synchro_le": "2026-12-06T17:53:23+0000"
+      "synchro_le": "2026-12-07T17:57:03+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841381",
-      "synchro_le": "2026-12-06T17:54:25+0000"
+      "synchro_le": "2026-12-07T17:57:04+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841463",
-      "synchro_le": "2026-12-06T18:02:06+0000"
+      "synchro_le": "2026-12-07T18:05:13+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841471",
-      "synchro_le": "2026-12-06T18:03:54+0000"
+      "synchro_le": "2026-12-07T18:05:51+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841539",
-      "synchro_le": "2026-12-06T18:03:51+0000"
+      "synchro_le": "2026-12-07T18:06:33+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841633",
-      "synchro_le": "2026-12-06T18:04:47+0000"
+      "synchro_le": "2026-12-07T18:07:14+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841665",
-      "synchro_le": "2026-12-06T17:53:33+0000"
+      "synchro_le": "2026-12-07T17:57:20+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841681",
-      "synchro_le": "2026-12-06T17:54:10+0000"
+      "synchro_le": "2026-12-07T17:57:31+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841717",
-      "synchro_le": "2026-12-06T17:53:23+0000"
+      "synchro_le": "2026-12-07T17:57:04+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841813",
-      "synchro_le": "2026-12-06T17:54:26+0000"
+      "synchro_le": "2026-12-07T17:57:04+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841853",
-      "synchro_le": "2026-12-06T18:02:06+0000"
+      "synchro_le": "2026-12-07T18:05:13+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841893",
-      "synchro_le": "2026-12-06T18:03:55+0000"
+      "synchro_le": "2026-12-07T18:05:52+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841919",
-      "synchro_le": "2026-12-06T18:03:51+0000"
+      "synchro_le": "2026-12-07T18:06:34+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA842195",
-      "synchro_le": "2026-12-06T18:04:47+0000"
+      "synchro_le": "2026-12-07T18:07:15+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA842211",
-      "synchro_le": "2026-12-06T17:53:34+0000"
+      "synchro_le": "2026-12-07T17:57:20+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA842263",
-      "synchro_le": "2026-12-06T17:54:10+0000"
+      "synchro_le": "2026-12-07T17:57:32+0000"
     }
   ],
   "meta": {
     "schema_version": "1",
-    "genere_le": "2026-12-06T18:44:35+0000",
+    "genere_le": "2026-12-07T18:48:09+0000",
     "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr + Licence Ouverte 2.0 (Etalab) — data.gouv.fr (Répertoire national des élus) + CC BY 4.0 (Parlement européen, Open Data Portal - data.europarl.europa.eu)",
     "profils_sources": [
       "alain-david",
@@ -179794,12 +179886,12 @@
     ],
     "seuil_quorum": 0.5,
     "warnings": [
-      "date_reference : tous les comptes de cette fiche se rapportent au 2026-12-06, date de génération — au moins une appartenance au groupe est encore ouverte, la législature court. La valeur bougera au prochain run (#653).",
-      "effectif_sur_la_periode : entre 2024-07-19 et 2026-12-06, le groupe a compté au minimum 66 membres (2024-07-19) et au maximum 69 (2025-10-08) — première date à laquelle chaque borne est atteinte. L'effectif est réévalué à chaque entrée et à chaque lendemain de sortie, jamais hors de cette fenêtre. `membres[]` ne porte qu'un intervalle par membre (périodes recollées, #526) : un départ suivi d'un retour n'y apparaît pas, et aucune de ces deux bornes ne le voit (#702).",
+      "date_reference : tous les comptes de cette fiche se rapportent au 2026-12-07, date de génération — au moins une appartenance au groupe est encore ouverte, la législature court. La valeur bougera au prochain run (#653).",
+      "effectif_sur_la_periode : entre 2024-07-19 et 2026-12-07, le groupe a compté au minimum 66 membres (2024-07-19) et au maximum 69 (2025-10-08) — première date à laquelle chaque borne est atteinte. L'effectif est réévalué à chaque entrée et à chaque lendemain de sortie, jamais hors de cette fenêtre. `membres[]` ne porte qu'un intervalle par membre (périodes recollées, #526) : un départ suivi d'un retour n'y apparaît pas, et aucune de ces deux bornes ne le voit (#702).",
       "tags_thematiques_agreges : 151 intervention(s) tenue(s) hors des périodes d'appartenance de leur auteur au groupe n'ont pas nourri l'empreinte thématique — la parole d'un membre parti, ou pas encore arrivé, n'est pas celle du groupe (#1073).",
       "tags_thematiques_agreges : 29539 intervention(s) tenue(s) sous une autre législature que la 17e n'ont pas nourri l'empreinte thématique — elles appartiennent à la carrière de leurs auteurs, pas à l'activité de ce groupe (#825, même règle que les votes depuis #403 et que les amendements depuis #821).",
       "amendements_agreges : 441578 signature(s) portant sur des amendements déposés sous une autre législature que la 17e ont été écartées — ils appartiennent à la carrière de leurs auteurs, pas à l'activité de ce groupe (#821, même règle que les votes depuis #403).",
-      "amendements_agreges : 1692 signature(s) posées un jour où leur auteur n'appartenait pas à ce groupe ont été écartées — avant son entrée, après son départ, ou hors de l'existence du groupe (#1175, même règle que la cohésion et la parole).",
+      "amendements_agreges : 1897 signature(s) posées un jour où leur auteur n'appartenait pas à ce groupe ont été écartées — avant son entrée, après son départ, ou hors de l'existence du groupe (#1175, même règle que la cohésion et la parole).",
       "amendements_agreges : 1 signature(s) sur des amendements sans date de dépôt sont CONSERVÉES — on n'écarte personne sur une date qu'on n'a pas (§2 règle 5).",
       "fraicheur_donnees : composition dérivée du référentiel AMO30 de l'Assemblée nationale (data.assemblee-nationale.fr, Licence Ouverte), et non plus de www.nosdeputes.fr depuis #527. Une législature close y est complète : les mandats terminés en cours de législature y figurent, alors que la dernière composition connue d'un miroir les perd. La fiche reflète donc l'appartenance au groupe telle que l'Assemblée la publie à la date de meta.genere_le ; un membre sans profil publié n'y apparaît pas (voir meta.couverture_roster)."
     ],
@@ -179811,13 +179903,13 @@
   },
   "fenetres_parole": {
     "12_mois": {
-      "debut": "2025-12-06",
-      "fin": "2026-12-06",
+      "debut": "2025-12-07",
+      "fin": "2026-12-07",
       "nb_membres": 71
     },
     "6_mois": {
-      "debut": "2026-06-06",
-      "fin": "2026-12-06",
+      "debut": "2026-06-07",
+      "fin": "2026-12-07",
       "nb_membres": 69
     }
   }

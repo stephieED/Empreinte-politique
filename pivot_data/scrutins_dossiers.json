@@ -1,6 +1,6 @@
 {
   "schema_version": "scrutins-dossiers-v1",
-  "genere_le": "2026-11-30T18:55:26+0000",
+  "genere_le": "2026-12-07T18:45:42+0000",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "scrutins": {
     "an:15:4352": "DLR5L15N42350",
@@ -874,6 +874,16 @@
     "an:17:10102": "DLR5L17N54608",
     "an:17:10106": "DLR5L17N55223",
     "an:17:10109": "DLR5L17N54288",
+    "an:17:10258": "DLR5L17N50645",
+    "an:17:10227": "DLR5L17N53276",
+    "an:17:10287": "DLR5L17N54448",
+    "an:17:10271": "DLR5L17N51549",
+    "an:17:10286": "DLR5L17N55118",
+    "an:17:10181": "DLR5L17N54904",
+    "an:17:10315": "DLR5L17N55142",
+    "an:17:10288": "DLR5L16N47217",
+    "an:17:10205": "DLR5L17N55071",
+    "an:17:10285": "DLR5L17N55079",
     "an:14:1042": "DLR5L14N33612",
     "an:14:1211": "DLR5L14N34487",
     "an:14:1238": "DLR5L14N34683",
@@ -1080,6 +1090,8 @@
     "an:16:623": "DLR5L16N46269",
     "an:16:654": "DLR5L16N46472",
     "an:16:671": "DLR5L16N46269",
+    "an:17:10349": "DLR5L16N46821",
+    "an:17:10362": "DLR5L17N53067",
     "an:17:1194": "DLR5L17N50169",
     "an:17:1195": "DLR5L17N51078",
     "an:17:1202": "DLR5L17N51349",
@@ -3196,7 +3208,7 @@
       "sort_49_3": false
     },
     "DLR5L17N53067": {
-      "statut": "navette_en_cours",
+      "statut": "adopte",
       "sort_49_3": false
     },
     "DLR5L17N51581": {
@@ -3252,7 +3264,7 @@
       "sort_49_3": false
     },
     "DLR5L16N47217": {
-      "statut": "rejete",
+      "statut": "adopte",
       "sort_49_3": false
     },
     "DLR5L17N52104": {
@@ -4180,7 +4192,7 @@
       "sort_49_3": false
     },
     "DLR5L17N53276": {
-      "statut": "navette_en_cours",
+      "statut": "adopte",
       "sort_49_3": false
     },
     "DLR5L17N53171": {
@@ -4281,6 +4293,42 @@
     },
     "DLR5L17N54288": {
       "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N50645": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N54448": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N51549": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N55118": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N54904": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N55142": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N55071": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L17N55079": {
+      "statut": "adopte",
+      "sort_49_3": false
+    },
+    "DLR5L16N46821": {
+      "statut": "navette_en_cours",
       "sort_49_3": false
     }
   },
@@ -4491,6 +4539,8 @@
     "an:16:623": "deduit_date_et_titre",
     "an:16:654": "deduit_date_et_titre",
     "an:16:671": "deduit_date_et_titre",
+    "an:17:10349": "deduit_date_et_titre",
+    "an:17:10362": "deduit_date_et_titre",
     "an:17:1194": "deduit_date_et_titre",
     "an:17:1195": "deduit_date_et_titre",
     "an:17:1202": "deduit_date_et_titre",

@@ -1,6 +1,6 @@
 {
   "schema_version": "commissions-dossiers-v1",
-  "genere_le": "2026-11-30T18:55:00+0000",
+  "genere_le": "2026-12-07T18:45:13+0000",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "commissions": {
     "DLR5L15N42264": {
@@ -50947,6 +50947,12 @@
       "organe_ref": "PO59051",
       "sigle": "Lois",
       "nom": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
+      "type": "COMPER"
+    },
+    "DLR5L17N55336": {
+      "organe_ref": "PO59047",
+      "sigle": "Affaires étrangères",
+      "nom": "Commission des affaires étrangères",
       "type": "COMPER"
     }
   }

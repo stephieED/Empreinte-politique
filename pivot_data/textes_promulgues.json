@@ -1,6 +1,6 @@
 {
   "schema_version": "textes-promulgues-v1",
-  "genere_le": "2026-11-30T18:55:03+0000",
+  "genere_le": "2026-12-07T18:45:15+0000",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "textes": {
     "DLR5L14N29639": {
@@ -31557,6 +31557,102 @@
       "senat_statue_apres": true,
       "senat_statue_apres_non_resolu": null,
       "date_derniere_decision_senat": "2026-11-19"
+    },
+    "DLR5L17N54168": {
+      "date_promulgation": "2026-12-01",
+      "numero_loi": "2026-1103",
+      "nor": "EAEJ2511297L",
+      "titre": "Projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République unie de Tanzanie relatif aux services aériens",
+      "nature_procedure": "Projet de ratification des traités et conventions",
+      "commission": {
+        "organe_ref": "PO59047",
+        "sigle": "Affaires étrangères",
+        "nom": "Commission des affaires étrangères",
+        "type": "COMPER"
+      },
+      "chambre_premiere_lecture": "senat",
+      "jorftext": null,
+      "jorftext_autres": null,
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54168",
+      "derniere_adoption_an": {
+        "date": "2026-11-20",
+        "mode": "sans_scrutin_public",
+        "mode_non_resolu": null,
+        "scrutin_ids": null,
+        "acte_uid": "L17-VD235059DEC",
+        "code_acte": "AN1-DEBATS-DEC",
+        "libelle_statut": "adopté sans modification"
+      },
+      "derniere_adoption_an_non_resolue": null,
+      "senat_statue_apres": false,
+      "senat_statue_apres_non_resolu": null,
+      "date_derniere_decision_senat": "2026-06-24"
+    },
+    "DLR5L17N55223": {
+      "date_promulgation": "2026-12-04",
+      "numero_loi": "2026-1112",
+      "nor": "CPPX2626636L",
+      "titre": "Projet de loi de finances de fin de gestion pour 2026",
+      "nature_procedure": "Projet de loi de finances rectificative",
+      "commission": {
+        "organe_ref": "PO59048",
+        "sigle": "Finances",
+        "nom": "Commission des finances, de l'économie générale et du contrôle budgétaire",
+        "type": "COMPER"
+      },
+      "chambre_premiere_lecture": "assemblee_nationale",
+      "jorftext": null,
+      "jorftext_autres": null,
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFFG_2026",
+      "derniere_adoption_an": {
+        "date": "2026-11-24",
+        "mode": "scrutin_public",
+        "mode_non_resolu": null,
+        "scrutin_ids": [
+          "an:17:10106"
+        ],
+        "acte_uid": "L17-VD235159DEC",
+        "code_acte": "CMP-DEBATS-AN-DEC",
+        "libelle_statut": "adopté, dans les conditions prévues à l'article 45, alinéa 3, de la Constitution"
+      },
+      "derniere_adoption_an_non_resolue": null,
+      "senat_statue_apres": null,
+      "senat_statue_apres_non_resolu": {
+        "motif": "decisions_le_meme_jour"
+      },
+      "date_derniere_decision_senat": "2026-11-24"
+    },
+    "DLR5L17N51962": {
+      "date_promulgation": "2026-12-01",
+      "numero_loi": "2026-1104",
+      "nor": "TRSX2603235L",
+      "titre": "Exercer l’accès à l’emploi, pérenniser et étendre progressivement l’expérimentation Territoires zéro chômeur longue durée comme solution de retour à l’emploi pour les personnes privées durablement d’emploi",
+      "nature_procedure": "Proposition de loi ordinaire",
+      "commission": {
+        "organe_ref": "PO420120",
+        "sigle": "Affaires sociales",
+        "nom": "Commission des affaires sociales",
+        "type": "COMPER"
+      },
+      "chambre_premiere_lecture": "assemblee_nationale",
+      "jorftext": null,
+      "jorftext_autres": null,
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/acces_emploi_experimentation_tzcld_17",
+      "derniere_adoption_an": {
+        "date": "2026-11-19",
+        "mode": "scrutin_public",
+        "mode_non_resolu": null,
+        "scrutin_ids": [
+          "an:17:10033"
+        ],
+        "acte_uid": "L17-VD234990DEC",
+        "code_acte": "AN2-DEBATS-DEC",
+        "libelle_statut": "adoptée sans modification"
+      },
+      "derniere_adoption_an_non_resolue": null,
+      "senat_statue_apres": false,
+      "senat_statue_apres_non_resolu": null,
+      "date_derniere_decision_senat": "2026-06-09"
     }
   }
 }
