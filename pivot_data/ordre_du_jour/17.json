@@ -1,7 +1,7 @@
 {
   "schema_version": "ordre-du-jour-v1",
   "legislature": 17,
-  "genere_le": "2026-12-07",
+  "genere_le": "2026-12-08",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "source_url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
   "seances": [
@@ -62980,7 +62980,7 @@
       "uid": "RUANR5L17S2027IDS31110",
       "date": "2026-12-07",
       "debut": "2026-12-07T16:00:00.000+01:00",
-      "fin": null,
+      "fin": "2026-12-07T19:35:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
       "compte_rendu_ref": "CRSANR5L17S2027O1N090",
@@ -63119,7 +63119,7 @@
       "date": "2026-12-07",
       "debut": "2026-12-07T21:30:00.000+01:00",
       "fin": null,
-      "etat": "Confirmé",
+      "etat": "Supprimé",
       "session_ref": "SCR5A2027O1",
       "compte_rendu_ref": null,
       "points": [
@@ -63157,13 +63157,30 @@
           "uid": "RUANR5L17S2027IDS31111PT53890",
           "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53159"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53159",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31110PT53888"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31111PT53891",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53456",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31110PT53889"
+          },
           "dossier_non_resolu": null
         },
         {
@@ -63177,21 +63194,8 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N53159",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31111PT53890"
+            "point_source": "RUANR5L17S2027IDS31110PT53888"
           },
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31111PT53891",
-          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles",
-          "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53456"
-          ],
-          "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
@@ -63266,7 +63270,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N54372",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2026IDS30880PT53134"
+            "point_source": "RUANR5L17S2027IDS31115PT53894"
           },
           "dossier_non_resolu": null
         },
@@ -63309,7 +63313,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N53159",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31111PT53890"
+            "point_source": "RUANR5L17S2027IDS31110PT53888"
           },
           "dossier_non_resolu": null
         },
@@ -63363,7 +63367,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N54372",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2026IDS30880PT53134"
+            "point_source": "RUANR5L17S2027IDS31115PT53894"
           },
           "dossier_non_resolu": null
         },
@@ -63434,7 +63438,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N53159",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31111PT53890"
+            "point_source": "RUANR5L17S2027IDS31110PT53888"
           },
           "dossier_non_resolu": null
         }
@@ -63469,12 +63473,10 @@
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54372",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2026IDS30880PT53134"
-          },
+          "dossiers": [
+            "DLR5L17N54372"
+          ],
+          "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
@@ -63504,6 +63506,19 @@
           "dossier_non_resolu": null
         },
         {
+          "uid": "RUANR5L17S2027IDS31115PT53769",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54767"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31115PT53870",
           "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
           "type": "Discussion",
@@ -63525,19 +63540,6 @@
           "nature": "ODJPR",
           "dossiers": [
             "DLR5L17N54923"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31115PT53769",
-          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": null,
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54767"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63586,12 +63588,10 @@
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54372",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2026IDS30880PT53134"
-          },
+          "dossiers": [
+            "DLR5L17N54372"
+          ],
+          "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
@@ -63603,6 +63603,58 @@
           "nature": "ODJPR",
           "dossiers": [
             "DLR5L17N53279"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31116PT53964",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54567"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31116PT53965",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54767"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31116PT53966",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": "procédure d'examen simplifiée-Article 103",
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54762"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31116PT53967",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": "procédure d'examen simplifiée-Article 103",
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54923"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63645,27 +63697,27 @@
       "compte_rendu_ref": null,
       "points": [
         {
-          "uid": "RUANR5L17S2027IDS31117PT53730",
-          "objet": "Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+          "uid": "RUANR5L17S2027IDS31117PT53737",
+          "objet": "Discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
           "type": "Discussion",
           "etat": "Confirmé",
-          "procedure": null,
+          "procedure": "procédure de législation en commission-Article 107-1",
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N55151"
+            "DLR5L17N54778"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31117PT53731",
-          "objet": "Discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
+          "uid": "RUANR5L17S2027IDS31117PT53738",
+          "objet": "Discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
           "type": "Discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N55186"
+            "DLR5L16N48687"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63697,14 +63749,27 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31117PT53734",
-          "objet": "Discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
+          "uid": "RUANR5L17S2027IDS31117PT53730",
+          "objet": "Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
           "type": "Discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N52900"
+            "DLR5L17N55151"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31117PT53731",
+          "objet": "Discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55186"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63736,27 +63801,14 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31117PT53737",
-          "objet": "Discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-          "type": "Discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54778"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31117PT53738",
-          "objet": "Discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
+          "uid": "RUANR5L17S2027IDS31117PT53734",
+          "objet": "Discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
           "type": "Discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L16N48687"
+            "DLR5L17N52900"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63773,27 +63825,27 @@
       "compte_rendu_ref": null,
       "points": [
         {
-          "uid": "RUANR5L17S2027IDS31118PT53739",
-          "objet": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+          "uid": "RUANR5L17S2027IDS31118PT53746",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
-          "procedure": null,
+          "procedure": "procédure de législation en commission-Article 107-1",
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N55151"
+            "DLR5L17N54778"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31118PT53740",
-          "objet": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
+          "uid": "RUANR5L17S2027IDS31118PT53747",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N55186"
+            "DLR5L16N48687"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63825,14 +63877,27 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31118PT53743",
-          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
+          "uid": "RUANR5L17S2027IDS31118PT53739",
+          "objet": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N52900"
+            "DLR5L17N55151"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31118PT53740",
+          "objet": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55186"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63864,27 +63929,14 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31118PT53746",
-          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
+          "uid": "RUANR5L17S2027IDS31118PT53743",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
+          "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54778"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31118PT53747",
-          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
-          "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L16N48687"
+            "DLR5L17N52900"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63901,27 +63953,27 @@
       "compte_rendu_ref": null,
       "points": [
         {
-          "uid": "RUANR5L17S2027IDS31119PT53748",
-          "objet": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+          "uid": "RUANR5L17S2027IDS31119PT53755",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
-          "procedure": null,
+          "procedure": "procédure de législation en commission-Article 107-1",
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N55151"
+            "DLR5L17N54778"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31119PT53749",
-          "objet": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
+          "uid": "RUANR5L17S2027IDS31119PT53756",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N55186"
+            "DLR5L16N48687"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63953,14 +64005,27 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31119PT53752",
-          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
+          "uid": "RUANR5L17S2027IDS31119PT53748",
+          "objet": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N52900"
+            "DLR5L17N55151"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31119PT53749",
+          "objet": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55186"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -63992,27 +64057,14 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31119PT53755",
-          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
+          "uid": "RUANR5L17S2027IDS31119PT53752",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
+          "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54778"
-          ],
-          "dossier_retrouve": null,
-          "dossier_non_resolu": null
-        },
-        {
-          "uid": "RUANR5L17S2027IDS31119PT53756",
-          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
-          "type": "Suite de la discussion",
-          "etat": "Confirmé",
-          "procedure": "procédure de législation en commission-Article 107-1",
-          "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L16N48687"
+            "DLR5L17N52900"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
