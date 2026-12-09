@@ -1,7 +1,7 @@
 {
   "schema_version": "ordre-du-jour-v1",
   "legislature": 17,
-  "genere_le": "2026-12-08",
+  "genere_le": "2026-12-09",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "source_url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
   "seances": [
@@ -63217,10 +63217,10 @@
       "uid": "RUANR5L17S2027IDS31112",
       "date": "2026-12-08",
       "debut": "2026-12-08T09:00:00.000+01:00",
-      "fin": null,
+      "fin": "2026-12-08T12:30:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": null,
+      "compte_rendu_ref": "CRSANR5L17S2027O1N091",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31112PT53717",
@@ -63241,10 +63241,10 @@
       "uid": "RUANR5L17S2027IDS31113",
       "date": "2026-12-08",
       "debut": "2026-12-08T15:00:00.000+01:00",
-      "fin": null,
+      "fin": "2026-12-08T16:45:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": null,
+      "compte_rendu_ref": "CRSANR5L17S2027O1N092",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31113PT53718",
@@ -63339,7 +63339,7 @@
       "date": "2026-12-08",
       "debut": "2026-12-08T21:30:00.000+01:00",
       "fin": null,
-      "etat": "Confirmé",
+      "etat": "Supprimé",
       "session_ref": "SCR5A2027O1",
       "compte_rendu_ref": null,
       "points": [
@@ -63382,7 +63382,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N54951",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31114PT53893"
+            "point_source": "RUANR5L17S2027IDS31113PT53892"
           },
           "dossier_non_resolu": null
         },
@@ -63390,13 +63390,15 @@
           "uid": "RUANR5L17S2027IDS31114PT53893",
           "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54951"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31113PT53892"
+          },
           "dossier_non_resolu": null
         },
         {
@@ -63451,7 +63453,7 @@
       "fin": null,
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": null,
+      "compte_rendu_ref": "CRSANR5L17S2027O1N093",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31115PT53723",
@@ -63561,13 +63563,15 @@
           "uid": "RUANR5L17S2027IDS31115PT53871",
           "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54951"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31113PT53892"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -63676,13 +63680,15 @@
           "uid": "RUANR5L17S2027IDS31116PT53872",
           "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54951"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31113PT53892"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -64118,6 +64124,21 @@
       "compte_rendu_ref": null,
       "points": [
         {
+          "uid": "RUANR5L17S2027IDS31121PT53971",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31120PT53873"
+          },
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31121PT53728",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
           "type": "Suite de la discussion",
@@ -64134,13 +64155,15 @@
           "uid": "RUANR5L17S2027IDS31121PT53874",
           "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54951"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31120PT53873"
+          },
           "dossier_non_resolu": null
         },
         {
@@ -64170,6 +64193,21 @@
       "compte_rendu_ref": null,
       "points": [
         {
+          "uid": "RUANR5L17S2027IDS31122PT53972",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31120PT53873"
+          },
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31122PT53729",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
           "type": "Suite de la discussion",
@@ -64186,20 +64224,22 @@
           "uid": "RUANR5L17S2027IDS31122PT53875",
           "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54951"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31120PT53873"
+          },
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31122PT53909",
-          "objet": "Suite de la discussion Éventuellement, CMP ou nouvelle lecture du projet de loi de finances pour 2027",
+          "uid": "RUANR5L17S2027IDS31122PT53910",
+          "objet": "Suite de la discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
           "type": "Suite de la discussion",
-          "etat": "Supprimé",
+          "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
@@ -64211,10 +64251,10 @@
           "dossier_non_resolu": null
         },
         {
-          "uid": "RUANR5L17S2027IDS31122PT53910",
-          "objet": "Suite de la discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
+          "uid": "RUANR5L17S2027IDS31122PT53909",
+          "objet": "Suite de la discussion Éventuellement, CMP ou nouvelle lecture du projet de loi de finances pour 2027",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
@@ -64260,7 +64300,132 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N54344",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31127PT53782"
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31150",
+      "date": "2026-12-14",
+      "debut": "2026-12-14T16:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31150PT53911",
+          "objet": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31150PT53912",
+          "objet": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54445",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30938PT53250"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31150PT53914",
+          "objet": "Éventuellement, discussion sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+          "type": "Discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53699",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31002PT53606"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31150PT53913",
+          "objet": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N50731",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31004PT53670"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31150PT53963",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53388"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31150PT53968",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53706"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31150PT53973",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31120PT53873"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31150PT53974",
+          "objet": "Éventuellement, suite de la nouvelle lecture du projet de loi de finances pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54629",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30980PT53575"
           },
           "dossier_non_resolu": null
         }
@@ -64299,7 +64464,132 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N54344",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31127PT53782"
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31151",
+      "date": "2026-12-14",
+      "debut": "2026-12-14T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31151PT53915",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31151PT53916",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54445",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30938PT53250"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31151PT53917",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N50731",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31004PT53670"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31151PT53918",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53699",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31002PT53606"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31151PT53919",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53388"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31151PT53920",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53706"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31151PT53975",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54951",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31120PT53873"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31151PT53976",
+          "objet": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54629",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30980PT53575"
           },
           "dossier_non_resolu": null
         }
@@ -64328,10 +64618,25 @@
           }
         },
         {
+          "uid": "RUANR5L17S2027IDS31127PT53977",
+          "objet": "Discussion sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53699",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31002PT53606"
+          },
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31127PT53781",
           "objet": "Discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
@@ -64353,15 +64658,28 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N54608",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31064PT53765"
+            "point_source": "RUANR5L17S2027IDS31127PT53921"
           },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31127PT53921",
+          "objet": "Nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54608"
+          ],
+          "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31127PT53795",
           "objet": "Discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
@@ -64374,13 +64692,15 @@
           "uid": "RUANR5L17S2027IDS31127PT53782",
           "objet": "Discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54344"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -64395,6 +64715,21 @@
       "compte_rendu_ref": null,
       "points": [
         {
+          "uid": "RUANR5L17S2027IDS31128PT53978",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53699",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31002PT53606"
+          },
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31128PT53783",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Suite de la discussion",
@@ -64405,7 +64740,7 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N54344",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31128PT53822"
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
           },
           "dossier_non_resolu": null
         },
@@ -64433,21 +64768,36 @@
           "dossier_retrouve": {
             "dossier_ref": "DLR5L17N54344",
             "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31128PT53822"
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
           },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31128PT53922",
+          "objet": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54608"
+          ],
+          "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31128PT53822",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54344"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -64475,14 +64825,44 @@
           }
         },
         {
+          "uid": "RUANR5L17S2027IDS31129PT53969",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53699",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31002PT53606"
+          },
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31129PT53796",
           "objet": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
           "type": "Discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53388",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31151PT53919"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31129PT53923",
+          "objet": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
-          "procedure": "procédure d'examen simplifiée-Article 103",
+          "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N53388"
+            "DLR5L17N54608"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64491,20 +64871,20 @@
           "uid": "RUANR5L17S2027IDS31129PT53797",
           "objet": "Discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": "procédure d'examen simplifiée-Article 103",
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53706"
-          ],
+          "dossiers": [],
           "dossier_retrouve": null,
-          "dossier_non_resolu": null
+          "dossier_non_resolu": {
+            "motif": "intitule_sans_dossier"
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS31129PT53788",
           "objet": "Éventuellement, discussion, sur le rapport de la CMP, de la proposition de loi visant au renforcement de l’attractivité de l’épargne salariale et à la mise en œuvre d’une procédure de déblocage exceptionnelle",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
@@ -64519,7 +64899,7 @@
           "uid": "RUANR5L17S2027IDS31129PT53786",
           "objet": "Éventuellement, discussion, sur le rapport de la CMP, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
           "type": "Discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
@@ -64534,13 +64914,15 @@
           "uid": "RUANR5L17S2027IDS31129PT53789",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54344"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
           "dossier_non_resolu": null
         }
       ]
@@ -64555,14 +64937,44 @@
       "compte_rendu_ref": null,
       "points": [
         {
+          "uid": "RUANR5L17S2027IDS31130PT53970",
+          "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53699",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31002PT53606"
+          },
+          "dossier_non_resolu": null
+        },
+        {
           "uid": "RUANR5L17S2027IDS31130PT53790",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31130PT53924",
+          "objet": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
           "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54344"
+            "DLR5L17N54608"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64582,11 +64994,26 @@
           "uid": "RUANR5L17S2027IDS31131PT53791",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31131PT53925",
+          "objet": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54344"
+            "DLR5L17N54608"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64606,11 +65033,26 @@
           "uid": "RUANR5L17S2027IDS31132PT53792",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31132PT53926",
+          "objet": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54344"
+            "DLR5L17N54608"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64630,11 +65072,26 @@
           "uid": "RUANR5L17S2027IDS31133PT53793",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31133PT53927",
+          "objet": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54344"
+            "DLR5L17N54608"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64654,11 +65111,26 @@
           "uid": "RUANR5L17S2027IDS31135PT53799",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31135PT53928",
+          "objet": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54344"
+            "DLR5L17N54608"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64678,11 +65150,26 @@
           "uid": "RUANR5L17S2027IDS31136PT53800",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31136PT53929",
+          "objet": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54344"
+            "DLR5L17N54608"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64702,11 +65189,26 @@
           "uid": "RUANR5L17S2027IDS31137PT53801",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
           "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54344",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31154PT53943"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31137PT53930",
+          "objet": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+          "type": "Suite de la discussion",
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [
-            "DLR5L17N54344"
+            "DLR5L17N54608"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null
@@ -64773,6 +65275,19 @@
       "compte_rendu_ref": null,
       "points": [
         {
+          "uid": "RUANR5L17S2027IDS31143PT53931",
+          "objet": "Suite du débat sur le thème : « Pour un emprunt citoyen national afin de desserrer l’étau de la dette » (salle Lamartine)",
+          "type": "Débat d'initiative parlementaire",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
           "uid": "RUANR5L17S2027IDS31143PT53827",
           "objet": "Débat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine)",
           "type": "Débat d'initiative parlementaire",
@@ -64811,7 +65326,7 @@
         },
         {
           "uid": "RUANR5L17S2027IDS31144PT53825",
-          "objet": "Débat sur le thème : « Cybersécurité et ingérences étrangères : protéger les Français dans un monde sous tension » (salle Lamartine)",
+          "objet": "Débat avec invités extérieurs sur le thème : « Cybersécurité et ingérences étrangères : protéger les Français dans un monde sous tension » (salle Lamartine)",
           "type": "Débat d'initiative parlementaire",
           "etat": "Confirmé",
           "procedure": null,
@@ -64849,6 +65364,19 @@
         {
           "uid": "RUANR5L17S2027IDS31145PT53831",
           "objet": "Débat sur la liberté d’expression, le pluralisme et la régulation des médias",
+          "type": "Débat d'initiative parlementaire",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31145PT53932",
+          "objet": "Questions sur le thème : « Santé et ruralité : comment garantir l’équité entre les territoires ? »",
           "type": "Débat d'initiative parlementaire",
           "etat": "Confirmé",
           "procedure": null,
@@ -65278,6 +65806,548 @@
           "nature": "ODJPR",
           "dossiers": [
             "DLR5L17N55306"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31152",
+      "date": "2027-01-11",
+      "debut": "2027-01-11T16:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31152PT53933",
+          "objet": "Discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53225"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31152PT53935",
+          "objet": "Discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54606"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31152PT53936",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54703"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31153",
+      "date": "2027-01-11",
+      "debut": "2027-01-11T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31153PT53934",
+          "objet": "Suite de la discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N53225"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31153PT53937",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54606"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31153PT53938",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54703"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31154",
+      "date": "2027-01-12",
+      "debut": "2027-01-12T15:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31154PT53939",
+          "objet": "Questions au Gouvernement",
+          "type": "Questions au Gouvernement",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31154PT53940",
+          "objet": "Suite de la discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53225",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31153PT53934"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31154PT53942",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54703"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31154PT53941",
+          "objet": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54606",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31153PT53937"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31154PT53943",
+          "objet": "Discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31155",
+      "date": "2027-01-12",
+      "debut": "2027-01-12T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31155PT53944",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54703"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31155PT53945",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31156",
+      "date": "2027-01-13",
+      "debut": "2027-01-13T14:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31156PT53946",
+          "objet": "Questions au Gouvernement",
+          "type": "Questions au Gouvernement",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31156PT53947",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54703",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31155PT53944"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31156PT53948",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31157",
+      "date": "2027-01-13",
+      "debut": "2027-01-13T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31157PT53949",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54703",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31155PT53944"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31157PT53950",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31158",
+      "date": "2027-01-14",
+      "debut": "2027-01-14T09:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31158PT53951",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54703",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31155PT53944"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31158PT53952",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31159",
+      "date": "2027-01-14",
+      "debut": "2027-01-14T15:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31159PT53953",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54703",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31155PT53944"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31159PT53954",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31160",
+      "date": "2027-01-14",
+      "debut": "2027-01-14T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31160PT53955",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54703",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31155PT53944"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31160PT53956",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31161",
+      "date": "2027-01-15",
+      "debut": "2027-01-15T09:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31161PT53957",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54703",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31155PT53944"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31161PT53958",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31162",
+      "date": "2027-01-15",
+      "debut": "2027-01-15T15:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31162PT53959",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54703",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31155PT53944"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31162PT53960",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31163",
+      "date": "2027-01-15",
+      "debut": "2027-01-15T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31163PT53961",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54703",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31155PT53944"
+          },
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31163PT53962",
+          "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54344"
           ],
           "dossier_retrouve": null,
           "dossier_non_resolu": null

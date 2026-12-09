@@ -976,7 +976,7 @@
     }
   ],
   "date_reference": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "origine": "generation"
   },
   "effectif": {
@@ -155858,7 +155858,7 @@
       "nb_membres_porteurs": 14,
       "poids_relatif": 0.1972,
       "nb_membres_porteurs_par_fenetre": {
-        "12_mois": 2,
+        "12_mois": 0,
         "6_mois": 0
       }
     },
@@ -159751,6 +159751,15 @@
       }
     },
     {
+      "tag": "caserne de gendarmerie de combourg",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0141,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
+      }
+    },
+    {
       "tag": "ccas",
       "nb_membres_porteurs": 1,
       "poids_relatif": 0.0141,
@@ -159775,6 +159784,15 @@
       "nb_membres_porteurs_par_fenetre": {
         "12_mois": 0,
         "6_mois": 0
+      }
+    },
+    {
+      "tag": "centre pénitentiaire de condé-sur-sarthe",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0141,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
       }
     },
     {
@@ -160147,6 +160165,15 @@
       }
     },
     {
+      "tag": "création et fonctionnement des communes nouvelles",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0141,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
+      }
+    },
+    {
       "tag": "cérémonies d’accueil dans la citoyenneté française",
       "nb_membres_porteurs": 1,
       "poids_relatif": 0.0141,
@@ -160372,6 +160399,15 @@
       }
     },
     {
+      "tag": "dégénérescence maculaire liée à l’âge",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0141,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
+      }
+    },
+    {
       "tag": "déprogrammation d’une pièce de théâtre par la municipalité de castres",
       "nb_membres_porteurs": 1,
       "poids_relatif": 0.0141,
@@ -160549,6 +160585,15 @@
       "nb_membres_porteurs_par_fenetre": {
         "12_mois": 1,
         "6_mois": 0
+      }
+    },
+    {
+      "tag": "fermeture de la maternité de landerneau",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0141,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
       }
     },
     {
@@ -160792,6 +160837,15 @@
       "nb_membres_porteurs_par_fenetre": {
         "12_mois": 1,
         "6_mois": 0
+      }
+    },
+    {
+      "tag": "incidents lors de la visite de jordan bardella en guadeloupe",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0141,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
       }
     },
     {
@@ -161749,6 +161803,15 @@
       }
     },
     {
+      "tag": "protection fonctionnelle de mme julie martinez",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0141,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
+      }
+    },
+    {
       "tag": "précarité alimentaire",
       "nb_membres_porteurs": 1,
       "poids_relatif": 0.0141,
@@ -162097,6 +162160,15 @@
       "nb_membres_porteurs_par_fenetre": {
         "12_mois": 0,
         "6_mois": 0
+      }
+    },
+    {
+      "tag": "retraite anticipée pour carrière longue",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0141,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
       }
     },
     {
@@ -162808,6 +162880,15 @@
       "nb_membres_porteurs_par_fenetre": {
         "12_mois": 1,
         "6_mois": 0
+      }
+    },
+    {
+      "tag": "violences politiques",
+      "nb_membres_porteurs": 1,
+      "poids_relatif": 0.0141,
+      "nb_membres_porteurs_par_fenetre": {
+        "12_mois": 1,
+        "6_mois": 1
       }
     },
     {
@@ -165108,9 +165189,9 @@
           "membre_id": "philippe-naillet",
           "nom": "Philippe Naillet",
           "fonction": "Membre",
-          "debut": "2026-11-13",
-          "fin": "2026-12-07",
-          "actif": false
+          "debut": "2026-12-09",
+          "fin": null,
+          "actif": true
         },
         {
           "membre_id": "chantal-jourdan",
@@ -165269,8 +165350,8 @@
           "nom": "Pierre Pribetich",
           "fonction": "Membre",
           "debut": "2026-12-08",
-          "fin": null,
-          "actif": true
+          "fin": "2026-12-08",
+          "actif": false
         },
         {
           "membre_id": "arnaud-simion",
@@ -167717,348 +167798,292 @@
     },
     {
       "categorie": "commission",
-      "label": "Commission de la défense nationale et des forces armées",
+      "label": "Commission des affaires étrangères",
       "nb_membres_a_la_date_de_reference": 8,
-      "nb_membres_cumul_historique": 42,
+      "nb_membres_cumul_historique": 35,
       "effectif_reference": 71,
       "par_fonction": {
-        "membre": 42
+        "membre": 35
       },
       "membres": [
         {
-          "membre_id": "jerome-guedj",
-          "nom": "Jérôme Guedj",
+          "membre_id": "alain-david",
+          "nom": "Alain David",
           "fonction": "Membre",
-          "debut": "2025-05-06",
-          "fin": "2025-05-09",
-          "actif": false
+          "debut": "2024-07-20",
+          "fin": null,
+          "actif": true
         },
         {
           "membre_id": "francois-hollande",
           "nom": "François Hollande",
-          "fonction": "Membre",
-          "debut": "2025-10-02",
-          "fin": "2025-10-03",
-          "actif": false
-        },
-        {
-          "membre_id": "guillaume-garot",
-          "nom": "Guillaume Garot",
-          "fonction": "Membre",
-          "debut": "2026-11-10",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "marie-recalde",
-          "nom": "Marie Récalde",
-          "fonction": "Membre",
-          "debut": "2026-11-05",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "claudia-rouaux",
-          "nom": "Claudia Rouaux",
-          "fonction": "Membre",
-          "debut": "2026-10-21",
-          "fin": "2026-10-21",
-          "actif": false
-        },
-        {
-          "membre_id": "marie-noelle-battistel",
-          "nom": "Marie-Noëlle Battistel",
-          "fonction": "Membre",
-          "debut": "2026-11-03",
-          "fin": "2026-11-04",
-          "actif": false
-        },
-        {
-          "membre_id": "fanny-dombre-coste",
-          "nom": "Fanny Dombre Coste",
-          "fonction": "Membre",
-          "debut": "2026-02-03",
-          "fin": "2026-02-05",
-          "actif": false
-        },
-        {
-          "membre_id": "christine-pires-beaune",
-          "nom": "Christine Pirès Beaune",
-          "fonction": "Membre",
-          "debut": "2025-12-23",
-          "fin": "2026-01-02",
-          "actif": false
-        },
-        {
-          "membre_id": "olivier-faure",
-          "nom": "Olivier Faure",
-          "fonction": "Membre",
-          "debut": "2025-05-31",
-          "fin": "2025-06-06",
-          "actif": false
-        },
-        {
-          "membre_id": "joel-aviragnet",
-          "nom": "Joël Aviragnet",
-          "fonction": "Membre",
-          "debut": "2026-01-21",
-          "fin": "2026-01-21",
-          "actif": false
-        },
-        {
-          "membre_id": "christian-baptiste",
-          "nom": "Christian Baptiste",
-          "fonction": "Membre",
-          "debut": "2026-01-08",
-          "fin": "2026-01-08",
-          "actif": false
-        },
-        {
-          "membre_id": "philippe-naillet",
-          "nom": "Philippe Naillet",
-          "fonction": "Membre",
-          "debut": "2026-12-08",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "boris-vallaud",
-          "nom": "Boris Vallaud",
           "fonction": "Membre",
           "debut": "2025-10-04",
           "fin": null,
           "actif": true
         },
         {
-          "membre_id": "jiovanny-william",
-          "nom": "Jiovanny William",
+          "membre_id": "pascale-got",
+          "nom": "Pascale Got",
           "fonction": "Membre",
-          "debut": "2025-06-18",
-          "fin": "2025-06-24",
-          "actif": false
-        },
-        {
-          "membre_id": "isabelle-santiago",
-          "nom": "Isabelle Santiago",
-          "fonction": "Membre",
-          "debut": "2026-01-22",
+          "debut": "2026-05-08",
           "fin": null,
           "actif": true
         },
         {
-          "membre_id": "arthur-delaporte",
-          "nom": "Arthur Delaporte",
+          "membre_id": "guillaume-garot",
+          "nom": "Guillaume Garot",
           "fonction": "Membre",
-          "debut": "2026-01-28",
-          "fin": "2026-01-30",
+          "debut": "2025-05-21",
+          "fin": "2025-05-28",
           "actif": false
         },
         {
-          "membre_id": "melanie-thomin",
-          "nom": "Mélanie Thomin",
+          "membre_id": "marietta-karamanli",
+          "nom": "Marietta Karamanli",
           "fonction": "Membre",
-          "debut": "2026-01-21",
-          "fin": "2026-01-21",
-          "actif": false
-        },
-        {
-          "membre_id": "mickael-bouloux",
-          "nom": "Mickaël Bouloux",
-          "fonction": "Membre",
-          "debut": "2025-12-20",
-          "fin": "2025-12-22",
-          "actif": false
-        },
-        {
-          "membre_id": "anna-pic",
-          "nom": "Anna Pic",
-          "fonction": "Membre",
-          "debut": "2026-10-23",
+          "debut": "2026-11-24",
           "fin": null,
           "actif": true
         },
         {
-          "membre_id": "inaki-echaniz",
-          "nom": "Iñaki Echaniz",
+          "membre_id": "marie-noelle-battistel",
+          "nom": "Marie-Noëlle Battistel",
           "fonction": "Membre",
-          "debut": "2026-10-21",
-          "fin": "2026-10-21",
-          "actif": false
-        },
-        {
-          "membre_id": "elie-califer",
-          "nom": "Elie Califer",
-          "fonction": "Membre",
-          "debut": "2025-12-03",
-          "fin": "2025-12-03",
-          "actif": false
-        },
-        {
-          "membre_id": "martine-froger",
-          "nom": "Martine Froger",
-          "fonction": "Membre",
-          "debut": "2026-11-10",
+          "debut": "2026-11-07",
           "fin": "2026-11-12",
           "actif": false
         },
         {
-          "membre_id": "aurelien-rousseau",
-          "nom": "Aurélien Rousseau",
-          "fonction": "Membre",
-          "debut": "2026-11-13",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "emmanuel-gregoire",
-          "nom": "Emmanuel Grégoire",
-          "fonction": "Membre",
-          "debut": "2024-11-20",
-          "fin": "2024-11-22",
-          "actif": false
-        },
-        {
-          "membre_id": "marie-jose-allemand",
-          "nom": "Marie-José Allemand",
+          "membre_id": "dominique-potier",
+          "nom": "Dominique Potier",
           "fonction": "Membre",
           "debut": "2026-11-07",
           "fin": "2026-11-09",
           "actif": false
         },
         {
-          "membre_id": "marc-pena",
-          "nom": "Marc Pena",
+          "membre_id": "christine-pires-beaune",
+          "nom": "Christine Pirès Beaune",
+          "fonction": "Membre",
+          "debut": "2026-01-09",
+          "fin": "2026-01-12",
+          "actif": false
+        },
+        {
+          "membre_id": "olivier-faure",
+          "nom": "Olivier Faure",
+          "fonction": "Membre",
+          "debut": "2026-11-24",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "christian-baptiste",
+          "nom": "Christian Baptiste",
+          "fonction": "Membre",
+          "debut": "2026-10-29",
+          "fin": "2026-10-29",
+          "actif": false
+        },
+        {
+          "membre_id": "philippe-naillet",
+          "nom": "Philippe Naillet",
+          "fonction": "Membre",
+          "debut": "2026-11-07",
+          "fin": "2026-11-12",
+          "actif": false
+        },
+        {
+          "membre_id": "boris-vallaud",
+          "nom": "Boris Vallaud",
           "fonction": "Membre",
           "debut": "2025-10-02",
           "fin": "2025-10-03",
           "actif": false
         },
         {
-          "membre_id": "paul-christophle",
-          "nom": "Paul Christophle",
+          "membre_id": "isabelle-santiago",
+          "nom": "Isabelle Santiago",
           "fonction": "Membre",
-          "debut": "2026-03-28",
-          "fin": "2026-03-31",
+          "debut": "2025-05-28",
+          "fin": "2025-05-28",
           "actif": false
         },
         {
-          "membre_id": "arnaud-simion",
-          "nom": "Arnaud Simion",
+          "membre_id": "arthur-delaporte",
+          "nom": "Arthur Delaporte",
           "fonction": "Membre",
-          "debut": "2026-10-28",
-          "fin": "2026-11-12",
-          "actif": false
-        },
-        {
-          "membre_id": "sebastien-saint-pasteur",
-          "nom": "Sébastien Saint-Pasteur",
-          "fonction": "Membre",
-          "debut": "2026-11-20",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "pierrick-courbon",
-          "nom": "Pierrick Courbon",
-          "fonction": "Membre",
-          "debut": "2026-11-03",
-          "fin": "2026-11-03",
-          "actif": false
-        },
-        {
-          "membre_id": "christophe-proenca",
-          "nom": "Christophe Proença",
-          "fonction": "Membre",
-          "debut": "2026-10-22",
-          "fin": "2026-10-22",
-          "actif": false
-        },
-        {
-          "membre_id": "sophie-pantel",
-          "nom": "Sophie Pantel",
-          "fonction": "Membre",
-          "debut": "2026-05-05",
+          "debut": "2026-05-02",
           "fin": "2026-05-07",
           "actif": false
         },
         {
-          "membre_id": "estelle-mercier",
-          "nom": "Estelle Mercier",
+          "membre_id": "mickael-bouloux",
+          "nom": "Mickaël Bouloux",
           "fonction": "Membre",
-          "debut": "2024-12-12",
-          "fin": "2024-12-12",
+          "debut": "2026-06-03",
+          "fin": "2026-06-03",
           "actif": false
         },
         {
-          "membre_id": "stephane-hablot",
-          "nom": "Stéphane Hablot",
-          "fonction": "Membre",
-          "debut": "2026-02-04",
-          "fin": "2026-02-05",
-          "actif": false
-        },
-        {
-          "membre_id": "julien-gokel",
-          "nom": "Julien Gokel",
-          "fonction": "Membre",
-          "debut": "2024-11-13",
-          "fin": "2024-11-13",
-          "actif": false
-        },
-        {
-          "membre_id": "peio-dufau",
-          "nom": "Peio Dufau",
-          "fonction": "Membre",
-          "debut": "2025-12-03",
-          "fin": "2025-12-03",
-          "actif": false
-        },
-        {
-          "membre_id": "denis-fegne",
-          "nom": "Denis Fégné",
-          "fonction": "Membre",
-          "debut": "2024-11-13",
-          "fin": "2024-11-13",
-          "actif": false
-        },
-        {
-          "membre_id": "thierry-sother",
-          "nom": "Thierry Sother",
-          "fonction": "Membre",
-          "debut": "2026-11-04",
-          "fin": "2026-11-16",
-          "actif": false
-        },
-        {
-          "membre_id": "sandrine-runel",
-          "nom": "Sandrine Runel",
+          "membre_id": "stephane-delautrette",
+          "nom": "Stéphane Delautrette",
           "fonction": "Membre",
           "debut": "2026-11-18",
-          "fin": "2026-11-19",
+          "fin": "2026-11-23",
           "actif": false
         },
         {
-          "membre_id": "florence-herouin-leautey",
-          "nom": "Florence Herouin-Léautey",
+          "membre_id": "elie-califer",
+          "nom": "Elie Califer",
+          "fonction": "Membre",
+          "debut": "2026-01-21",
+          "fin": "2026-01-21",
+          "actif": false
+        },
+        {
+          "membre_id": "martine-froger",
+          "nom": "Martine Froger",
+          "fonction": "Membre",
+          "debut": "2026-06-10",
+          "fin": "2026-06-11",
+          "actif": false
+        },
+        {
+          "membre_id": "emmanuel-gregoire",
+          "nom": "Emmanuel Grégoire",
           "fonction": "Membre",
           "debut": "2025-12-17",
           "fin": "2025-12-17",
           "actif": false
         },
         {
-          "membre_id": "romain-eskenazi",
-          "nom": "Romain Eskenazi",
+          "membre_id": "marie-jose-allemand",
+          "nom": "Marie-José Allemand",
           "fonction": "Membre",
-          "debut": "2025-05-27",
-          "fin": "2025-05-28",
+          "debut": "2026-11-21",
+          "fin": "2026-11-23",
           "actif": false
+        },
+        {
+          "membre_id": "valerie-rossi",
+          "nom": "Valérie Rossi",
+          "fonction": "Membre",
+          "debut": "2026-09-19",
+          "fin": "2026-09-23",
+          "actif": false
+        },
+        {
+          "membre_id": "laurent-lhardit",
+          "nom": "Laurent Lhardit",
+          "fonction": "Membre",
+          "debut": "2025-05-07",
+          "fin": "2025-05-07",
+          "actif": false
+        },
+        {
+          "membre_id": "paul-christophle",
+          "nom": "Paul Christophle",
+          "fonction": "Membre",
+          "debut": "2026-11-04",
+          "fin": "2026-11-04",
+          "actif": false
+        },
+        {
+          "membre_id": "pierre-pribetich",
+          "nom": "Pierre Pribetich",
+          "fonction": "Membre",
+          "debut": "2026-12-09",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "jacques-oberti",
+          "nom": "Jacques Oberti",
+          "fonction": "Membre",
+          "debut": "2024-10-31",
+          "fin": "2024-10-31",
+          "actif": false
+        },
+        {
+          "membre_id": "pierrick-courbon",
+          "nom": "Pierrick Courbon",
+          "fonction": "Membre",
+          "debut": "2026-10-27",
+          "fin": "2026-10-27",
+          "actif": false
+        },
+        {
+          "membre_id": "sophie-pantel",
+          "nom": "Sophie Pantel",
+          "fonction": "Membre",
+          "debut": "2025-12-20",
+          "fin": "2026-01-02",
+          "actif": false
+        },
+        {
+          "membre_id": "stephane-hablot",
+          "nom": "Stéphane Hablot",
+          "fonction": "Membre",
+          "debut": "2026-11-13",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "julien-gokel",
+          "nom": "Julien Gokel",
+          "fonction": "Membre",
+          "debut": "2026-03-26",
+          "fin": "2026-04-19",
+          "actif": false
+        },
+        {
+          "membre_id": "denis-fegne",
+          "nom": "Denis Fégné",
+          "fonction": "Membre",
+          "debut": "2026-09-30",
+          "fin": "2026-09-30",
+          "actif": false
+        },
+        {
+          "membre_id": "thierry-sother",
+          "nom": "Thierry Sother",
+          "fonction": "Membre",
+          "debut": "2026-02-05",
+          "fin": "2026-02-05",
+          "actif": false
+        },
+        {
+          "membre_id": "sandrine-runel",
+          "nom": "Sandrine Runel",
+          "fonction": "Membre",
+          "debut": "2025-04-11",
+          "fin": "2025-04-11",
+          "actif": false
+        },
+        {
+          "membre_id": "celine-hervieu",
+          "nom": "Céline Hervieu",
+          "fonction": "Membre",
+          "debut": "2025-06-04",
+          "fin": "2025-06-06",
+          "actif": false
+        },
+        {
+          "membre_id": "dieynaba-diop",
+          "nom": "Dieynaba Diop",
+          "fonction": "Membre",
+          "debut": "2026-10-01",
+          "fin": null,
+          "actif": true
         },
         {
           "membre_id": "beatrice-bellay",
           "nom": "Béatrice Bellay",
           "fonction": "Membre",
-          "debut": "2026-05-12",
-          "fin": "2026-05-13",
+          "debut": "2026-03-25",
+          "fin": "2026-03-25",
           "actif": false
         }
       ]
@@ -168977,292 +169002,348 @@
     },
     {
       "categorie": "commission",
-      "label": "Commission des affaires étrangères",
+      "label": "Commission de la défense nationale et des forces armées",
       "nb_membres_a_la_date_de_reference": 7,
-      "nb_membres_cumul_historique": 35,
+      "nb_membres_cumul_historique": 42,
       "effectif_reference": 71,
       "par_fonction": {
-        "membre": 35
+        "membre": 42
       },
       "membres": [
         {
-          "membre_id": "alain-david",
-          "nom": "Alain David",
+          "membre_id": "jerome-guedj",
+          "nom": "Jérôme Guedj",
           "fonction": "Membre",
-          "debut": "2024-07-20",
-          "fin": null,
-          "actif": true
+          "debut": "2025-05-06",
+          "fin": "2025-05-09",
+          "actif": false
         },
         {
           "membre_id": "francois-hollande",
           "nom": "François Hollande",
-          "fonction": "Membre",
-          "debut": "2025-10-04",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "pascale-got",
-          "nom": "Pascale Got",
-          "fonction": "Membre",
-          "debut": "2026-05-08",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "guillaume-garot",
-          "nom": "Guillaume Garot",
-          "fonction": "Membre",
-          "debut": "2025-05-21",
-          "fin": "2025-05-28",
-          "actif": false
-        },
-        {
-          "membre_id": "marietta-karamanli",
-          "nom": "Marietta Karamanli",
-          "fonction": "Membre",
-          "debut": "2026-11-24",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "marie-noelle-battistel",
-          "nom": "Marie-Noëlle Battistel",
-          "fonction": "Membre",
-          "debut": "2026-11-07",
-          "fin": "2026-11-12",
-          "actif": false
-        },
-        {
-          "membre_id": "dominique-potier",
-          "nom": "Dominique Potier",
-          "fonction": "Membre",
-          "debut": "2026-11-07",
-          "fin": "2026-11-09",
-          "actif": false
-        },
-        {
-          "membre_id": "christine-pires-beaune",
-          "nom": "Christine Pirès Beaune",
-          "fonction": "Membre",
-          "debut": "2026-01-09",
-          "fin": "2026-01-12",
-          "actif": false
-        },
-        {
-          "membre_id": "olivier-faure",
-          "nom": "Olivier Faure",
-          "fonction": "Membre",
-          "debut": "2026-11-24",
-          "fin": null,
-          "actif": true
-        },
-        {
-          "membre_id": "christian-baptiste",
-          "nom": "Christian Baptiste",
-          "fonction": "Membre",
-          "debut": "2026-10-29",
-          "fin": "2026-10-29",
-          "actif": false
-        },
-        {
-          "membre_id": "philippe-naillet",
-          "nom": "Philippe Naillet",
-          "fonction": "Membre",
-          "debut": "2026-11-07",
-          "fin": "2026-11-12",
-          "actif": false
-        },
-        {
-          "membre_id": "boris-vallaud",
-          "nom": "Boris Vallaud",
           "fonction": "Membre",
           "debut": "2025-10-02",
           "fin": "2025-10-03",
           "actif": false
         },
         {
-          "membre_id": "isabelle-santiago",
-          "nom": "Isabelle Santiago",
+          "membre_id": "guillaume-garot",
+          "nom": "Guillaume Garot",
           "fonction": "Membre",
-          "debut": "2025-05-28",
-          "fin": "2025-05-28",
+          "debut": "2026-11-10",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "marie-recalde",
+          "nom": "Marie Récalde",
+          "fonction": "Membre",
+          "debut": "2026-11-05",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "claudia-rouaux",
+          "nom": "Claudia Rouaux",
+          "fonction": "Membre",
+          "debut": "2026-10-21",
+          "fin": "2026-10-21",
           "actif": false
         },
         {
-          "membre_id": "arthur-delaporte",
-          "nom": "Arthur Delaporte",
+          "membre_id": "marie-noelle-battistel",
+          "nom": "Marie-Noëlle Battistel",
           "fonction": "Membre",
-          "debut": "2026-05-02",
-          "fin": "2026-05-07",
+          "debut": "2026-11-03",
+          "fin": "2026-11-04",
           "actif": false
         },
         {
-          "membre_id": "mickael-bouloux",
-          "nom": "Mickaël Bouloux",
+          "membre_id": "fanny-dombre-coste",
+          "nom": "Fanny Dombre Coste",
           "fonction": "Membre",
-          "debut": "2026-06-03",
-          "fin": "2026-06-03",
+          "debut": "2026-02-03",
+          "fin": "2026-02-05",
           "actif": false
         },
         {
-          "membre_id": "stephane-delautrette",
-          "nom": "Stéphane Delautrette",
+          "membre_id": "christine-pires-beaune",
+          "nom": "Christine Pirès Beaune",
           "fonction": "Membre",
-          "debut": "2026-11-18",
-          "fin": "2026-11-23",
+          "debut": "2025-12-23",
+          "fin": "2026-01-02",
           "actif": false
         },
         {
-          "membre_id": "elie-califer",
-          "nom": "Elie Califer",
+          "membre_id": "olivier-faure",
+          "nom": "Olivier Faure",
+          "fonction": "Membre",
+          "debut": "2025-05-31",
+          "fin": "2025-06-06",
+          "actif": false
+        },
+        {
+          "membre_id": "joel-aviragnet",
+          "nom": "Joël Aviragnet",
           "fonction": "Membre",
           "debut": "2026-01-21",
           "fin": "2026-01-21",
           "actif": false
         },
         {
+          "membre_id": "christian-baptiste",
+          "nom": "Christian Baptiste",
+          "fonction": "Membre",
+          "debut": "2026-01-08",
+          "fin": "2026-01-08",
+          "actif": false
+        },
+        {
+          "membre_id": "philippe-naillet",
+          "nom": "Philippe Naillet",
+          "fonction": "Membre",
+          "debut": "2026-12-08",
+          "fin": "2026-12-08",
+          "actif": false
+        },
+        {
+          "membre_id": "boris-vallaud",
+          "nom": "Boris Vallaud",
+          "fonction": "Membre",
+          "debut": "2025-10-04",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "jiovanny-william",
+          "nom": "Jiovanny William",
+          "fonction": "Membre",
+          "debut": "2025-06-18",
+          "fin": "2025-06-24",
+          "actif": false
+        },
+        {
+          "membre_id": "isabelle-santiago",
+          "nom": "Isabelle Santiago",
+          "fonction": "Membre",
+          "debut": "2026-01-22",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "arthur-delaporte",
+          "nom": "Arthur Delaporte",
+          "fonction": "Membre",
+          "debut": "2026-01-28",
+          "fin": "2026-01-30",
+          "actif": false
+        },
+        {
+          "membre_id": "melanie-thomin",
+          "nom": "Mélanie Thomin",
+          "fonction": "Membre",
+          "debut": "2026-01-21",
+          "fin": "2026-01-21",
+          "actif": false
+        },
+        {
+          "membre_id": "mickael-bouloux",
+          "nom": "Mickaël Bouloux",
+          "fonction": "Membre",
+          "debut": "2025-12-20",
+          "fin": "2025-12-22",
+          "actif": false
+        },
+        {
+          "membre_id": "anna-pic",
+          "nom": "Anna Pic",
+          "fonction": "Membre",
+          "debut": "2026-10-23",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "inaki-echaniz",
+          "nom": "Iñaki Echaniz",
+          "fonction": "Membre",
+          "debut": "2026-10-21",
+          "fin": "2026-10-21",
+          "actif": false
+        },
+        {
+          "membre_id": "elie-califer",
+          "nom": "Elie Califer",
+          "fonction": "Membre",
+          "debut": "2025-12-03",
+          "fin": "2025-12-03",
+          "actif": false
+        },
+        {
           "membre_id": "martine-froger",
           "nom": "Martine Froger",
           "fonction": "Membre",
-          "debut": "2026-06-10",
-          "fin": "2026-06-11",
-          "actif": false
-        },
-        {
-          "membre_id": "emmanuel-gregoire",
-          "nom": "Emmanuel Grégoire",
-          "fonction": "Membre",
-          "debut": "2025-12-17",
-          "fin": "2025-12-17",
-          "actif": false
-        },
-        {
-          "membre_id": "marie-jose-allemand",
-          "nom": "Marie-José Allemand",
-          "fonction": "Membre",
-          "debut": "2026-11-21",
-          "fin": "2026-11-23",
-          "actif": false
-        },
-        {
-          "membre_id": "valerie-rossi",
-          "nom": "Valérie Rossi",
-          "fonction": "Membre",
-          "debut": "2026-09-19",
-          "fin": "2026-09-23",
-          "actif": false
-        },
-        {
-          "membre_id": "laurent-lhardit",
-          "nom": "Laurent Lhardit",
-          "fonction": "Membre",
-          "debut": "2025-05-07",
-          "fin": "2025-05-07",
-          "actif": false
-        },
-        {
-          "membre_id": "paul-christophle",
-          "nom": "Paul Christophle",
-          "fonction": "Membre",
-          "debut": "2026-11-04",
-          "fin": "2026-11-04",
-          "actif": false
-        },
-        {
-          "membre_id": "pierre-pribetich",
-          "nom": "Pierre Pribetich",
-          "fonction": "Membre",
           "debut": "2026-11-10",
-          "fin": "2026-12-07",
+          "fin": "2026-11-12",
           "actif": false
         },
         {
-          "membre_id": "jacques-oberti",
-          "nom": "Jacques Oberti",
-          "fonction": "Membre",
-          "debut": "2024-10-31",
-          "fin": "2024-10-31",
-          "actif": false
-        },
-        {
-          "membre_id": "pierrick-courbon",
-          "nom": "Pierrick Courbon",
-          "fonction": "Membre",
-          "debut": "2026-10-27",
-          "fin": "2026-10-27",
-          "actif": false
-        },
-        {
-          "membre_id": "sophie-pantel",
-          "nom": "Sophie Pantel",
-          "fonction": "Membre",
-          "debut": "2025-12-20",
-          "fin": "2026-01-02",
-          "actif": false
-        },
-        {
-          "membre_id": "stephane-hablot",
-          "nom": "Stéphane Hablot",
+          "membre_id": "aurelien-rousseau",
+          "nom": "Aurélien Rousseau",
           "fonction": "Membre",
           "debut": "2026-11-13",
           "fin": null,
           "actif": true
         },
         {
+          "membre_id": "emmanuel-gregoire",
+          "nom": "Emmanuel Grégoire",
+          "fonction": "Membre",
+          "debut": "2024-11-20",
+          "fin": "2024-11-22",
+          "actif": false
+        },
+        {
+          "membre_id": "marie-jose-allemand",
+          "nom": "Marie-José Allemand",
+          "fonction": "Membre",
+          "debut": "2026-11-07",
+          "fin": "2026-11-09",
+          "actif": false
+        },
+        {
+          "membre_id": "marc-pena",
+          "nom": "Marc Pena",
+          "fonction": "Membre",
+          "debut": "2025-10-02",
+          "fin": "2025-10-03",
+          "actif": false
+        },
+        {
+          "membre_id": "paul-christophle",
+          "nom": "Paul Christophle",
+          "fonction": "Membre",
+          "debut": "2026-03-28",
+          "fin": "2026-03-31",
+          "actif": false
+        },
+        {
+          "membre_id": "arnaud-simion",
+          "nom": "Arnaud Simion",
+          "fonction": "Membre",
+          "debut": "2026-10-28",
+          "fin": "2026-11-12",
+          "actif": false
+        },
+        {
+          "membre_id": "sebastien-saint-pasteur",
+          "nom": "Sébastien Saint-Pasteur",
+          "fonction": "Membre",
+          "debut": "2026-11-20",
+          "fin": null,
+          "actif": true
+        },
+        {
+          "membre_id": "pierrick-courbon",
+          "nom": "Pierrick Courbon",
+          "fonction": "Membre",
+          "debut": "2026-11-03",
+          "fin": "2026-11-03",
+          "actif": false
+        },
+        {
+          "membre_id": "christophe-proenca",
+          "nom": "Christophe Proença",
+          "fonction": "Membre",
+          "debut": "2026-10-22",
+          "fin": "2026-10-22",
+          "actif": false
+        },
+        {
+          "membre_id": "sophie-pantel",
+          "nom": "Sophie Pantel",
+          "fonction": "Membre",
+          "debut": "2026-05-05",
+          "fin": "2026-05-07",
+          "actif": false
+        },
+        {
+          "membre_id": "estelle-mercier",
+          "nom": "Estelle Mercier",
+          "fonction": "Membre",
+          "debut": "2024-12-12",
+          "fin": "2024-12-12",
+          "actif": false
+        },
+        {
+          "membre_id": "stephane-hablot",
+          "nom": "Stéphane Hablot",
+          "fonction": "Membre",
+          "debut": "2026-02-04",
+          "fin": "2026-02-05",
+          "actif": false
+        },
+        {
           "membre_id": "julien-gokel",
           "nom": "Julien Gokel",
           "fonction": "Membre",
-          "debut": "2026-03-26",
-          "fin": "2026-04-19",
+          "debut": "2024-11-13",
+          "fin": "2024-11-13",
+          "actif": false
+        },
+        {
+          "membre_id": "peio-dufau",
+          "nom": "Peio Dufau",
+          "fonction": "Membre",
+          "debut": "2025-12-03",
+          "fin": "2025-12-03",
           "actif": false
         },
         {
           "membre_id": "denis-fegne",
           "nom": "Denis Fégné",
           "fonction": "Membre",
-          "debut": "2026-09-30",
-          "fin": "2026-09-30",
+          "debut": "2024-11-13",
+          "fin": "2024-11-13",
           "actif": false
         },
         {
           "membre_id": "thierry-sother",
           "nom": "Thierry Sother",
           "fonction": "Membre",
-          "debut": "2026-02-05",
-          "fin": "2026-02-05",
+          "debut": "2026-11-04",
+          "fin": "2026-11-16",
           "actif": false
         },
         {
           "membre_id": "sandrine-runel",
           "nom": "Sandrine Runel",
           "fonction": "Membre",
-          "debut": "2025-04-11",
-          "fin": "2025-04-11",
+          "debut": "2026-11-18",
+          "fin": "2026-11-19",
           "actif": false
         },
         {
-          "membre_id": "celine-hervieu",
-          "nom": "Céline Hervieu",
+          "membre_id": "florence-herouin-leautey",
+          "nom": "Florence Herouin-Léautey",
           "fonction": "Membre",
-          "debut": "2025-06-04",
-          "fin": "2025-06-06",
+          "debut": "2025-12-17",
+          "fin": "2025-12-17",
           "actif": false
         },
         {
-          "membre_id": "dieynaba-diop",
-          "nom": "Dieynaba Diop",
+          "membre_id": "romain-eskenazi",
+          "nom": "Romain Eskenazi",
           "fonction": "Membre",
-          "debut": "2026-10-01",
-          "fin": null,
-          "actif": true
+          "debut": "2025-05-27",
+          "fin": "2025-05-28",
+          "actif": false
         },
         {
           "membre_id": "beatrice-bellay",
           "nom": "Béatrice Bellay",
           "fonction": "Membre",
-          "debut": "2026-03-25",
-          "fin": "2026-03-25",
+          "debut": "2026-05-12",
+          "fin": "2026-05-13",
           "actif": false
         }
       ]
@@ -170118,8 +170199,8 @@
           "nom": "Colette Capdevielle",
           "fonction": "Membre",
           "debut": "2026-07-02",
-          "fin": null,
-          "actif": true
+          "fin": "2026-12-08",
+          "actif": false
         },
         {
           "membre_id": "chantal-jourdan",
@@ -170166,8 +170247,8 @@
           "nom": "Anna Pic",
           "fonction": "Membre",
           "debut": "2026-12-03",
-          "fin": null,
-          "actif": true
+          "fin": "2026-12-08",
+          "actif": false
         },
         {
           "membre_id": "stephane-delautrette",
@@ -170253,9 +170334,9 @@
           "membre_id": "stephane-hablot",
           "nom": "Stéphane Hablot",
           "fonction": "Membre",
-          "debut": "2026-10-14",
-          "fin": "2026-10-14",
-          "actif": false
+          "debut": "2026-12-09",
+          "fin": null,
+          "actif": true
         },
         {
           "membre_id": "peio-dufau",
@@ -170301,9 +170382,9 @@
           "membre_id": "dieynaba-diop",
           "nom": "Dieynaba Diop",
           "fonction": "Membre",
-          "debut": "2026-06-17",
-          "fin": "2026-06-17",
-          "actif": false
+          "debut": "2026-12-09",
+          "fin": null,
+          "actif": true
         },
         {
           "membre_id": "romain-eskenazi",
@@ -179725,377 +179806,377 @@
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA1008",
-      "synchro_le": "2026-12-08T18:05:55+0000"
+      "synchro_le": "2026-12-09T18:03:45+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA1567",
-      "synchro_le": "2026-12-08T18:00:50+0000"
+      "synchro_le": "2026-12-09T18:03:42+0000"
     },
     {
       "type": "rne",
       "url": "https://www.data.gouv.fr/datasets/repertoire-national-des-elus-1",
-      "synchro_le": "2026-12-08T17:22:48+0000"
+      "synchro_le": "2026-12-09T17:24:29+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA1654",
-      "synchro_le": "2026-12-08T17:56:24+0000"
+      "synchro_le": "2026-12-09T17:59:01+0000"
     },
     {
       "type": "europarl",
       "url": "https://www.europarl.europa.eu/meps/fr/4285",
-      "synchro_le": "2026-12-08T17:56:27+0000"
+      "synchro_le": "2026-12-09T17:59:04+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA331973",
-      "synchro_le": "2026-12-08T17:56:34+0000"
+      "synchro_le": "2026-12-09T17:59:08+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA333285",
-      "synchro_le": "2026-12-08T18:04:56+0000"
+      "synchro_le": "2026-12-09T18:03:30+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA335054",
-      "synchro_le": "2026-12-08T18:04:45+0000"
+      "synchro_le": "2026-12-09T18:09:45+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA340343",
-      "synchro_le": "2026-12-08T17:55:36+0000"
+      "synchro_le": "2026-12-09T17:58:11+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA341981",
-      "synchro_le": "2026-12-08T17:56:22+0000"
+      "synchro_le": "2026-12-09T17:58:50+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA342196",
-      "synchro_le": "2026-12-08T17:55:49+0000"
+      "synchro_le": "2026-12-09T17:58:14+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA342415",
-      "synchro_le": "2026-12-08T17:55:43+0000"
+      "synchro_le": "2026-12-09T17:58:07+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA606573",
-      "synchro_le": "2026-12-08T17:56:21+0000"
+      "synchro_le": "2026-12-09T17:58:41+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA606793",
-      "synchro_le": "2026-12-08T18:06:25+0000"
+      "synchro_le": "2026-12-09T18:04:15+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA607553",
-      "synchro_le": "2026-12-08T18:05:56+0000"
+      "synchro_le": "2026-12-09T18:03:46+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA608172",
-      "synchro_le": "2026-12-08T18:00:51+0000"
+      "synchro_le": "2026-12-09T18:03:43+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA608264",
-      "synchro_le": "2026-12-08T18:01:19+0000"
+      "synchro_le": "2026-12-09T18:04:18+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA609332",
-      "synchro_le": "2026-12-08T18:04:45+0000"
+      "synchro_le": "2026-12-09T18:09:46+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA642764",
-      "synchro_le": "2026-12-08T17:55:50+0000"
+      "synchro_le": "2026-12-09T17:58:15+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA643143",
-      "synchro_le": "2026-12-08T17:55:44+0000"
+      "synchro_le": "2026-12-09T17:58:08+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA643157",
-      "synchro_le": "2026-12-08T17:55:37+0000"
+      "synchro_le": "2026-12-09T17:58:00+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA643192",
-      "synchro_le": "2026-12-08T18:05:57+0000"
+      "synchro_le": "2026-12-09T18:03:47+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA719930",
-      "synchro_le": "2026-12-08T18:00:51+0000"
+      "synchro_le": "2026-12-09T18:03:43+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720362",
-      "synchro_le": "2026-12-08T17:55:31+0000"
+      "synchro_le": "2026-12-09T17:57:55+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA720992",
-      "synchro_le": "2026-12-08T18:05:47+0000"
+      "synchro_le": "2026-12-09T18:04:22+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA722150",
-      "synchro_le": "2026-12-08T17:55:33+0000"
+      "synchro_le": "2026-12-09T17:58:06+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA774958",
-      "synchro_le": "2026-12-08T18:04:57+0000"
+      "synchro_le": "2026-12-09T18:03:31+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA774960",
-      "synchro_le": "2026-12-08T18:04:46+0000"
+      "synchro_le": "2026-12-09T18:09:47+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793394",
-      "synchro_le": "2026-12-08T17:55:38+0000"
+      "synchro_le": "2026-12-09T17:58:13+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793624",
-      "synchro_le": "2026-12-08T17:55:50+0000"
+      "synchro_le": "2026-12-09T17:58:15+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA793816",
-      "synchro_le": "2026-12-08T17:55:44+0000"
+      "synchro_le": "2026-12-09T17:58:08+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794094",
-      "synchro_le": "2026-12-08T17:55:38+0000"
+      "synchro_le": "2026-12-09T17:58:01+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794270",
-      "synchro_le": "2026-12-08T18:05:58+0000"
+      "synchro_le": "2026-12-09T18:03:47+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794494",
-      "synchro_le": "2026-12-08T18:00:52+0000"
+      "synchro_le": "2026-12-09T18:03:44+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794854",
-      "synchro_le": "2026-12-08T18:04:58+0000"
+      "synchro_le": "2026-12-09T18:03:32+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA794910",
-      "synchro_le": "2026-12-08T18:05:09+0000"
+      "synchro_le": "2026-12-09T18:10:17+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795156",
-      "synchro_le": "2026-12-08T18:04:48+0000"
+      "synchro_le": "2026-12-09T18:09:49+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795430",
-      "synchro_le": "2026-12-08T17:55:38+0000"
+      "synchro_le": "2026-12-09T17:58:13+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA795762",
-      "synchro_le": "2026-12-08T17:55:51+0000"
+      "synchro_le": "2026-12-09T17:58:16+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA822617",
-      "synchro_le": "2026-12-08T17:56:27+0000"
+      "synchro_le": "2026-12-09T17:59:04+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA826635",
-      "synchro_le": "2026-12-08T17:56:34+0000"
+      "synchro_le": "2026-12-09T17:59:08+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840171",
-      "synchro_le": "2026-12-08T17:56:23+0000"
+      "synchro_le": "2026-12-09T17:58:50+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840175",
-      "synchro_le": "2026-12-08T17:56:22+0000"
+      "synchro_le": "2026-12-09T17:58:41+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840665",
-      "synchro_le": "2026-12-08T18:06:25+0000"
+      "synchro_le": "2026-12-09T18:04:15+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840673",
-      "synchro_le": "2026-12-08T18:01:19+0000"
+      "synchro_le": "2026-12-09T18:04:19+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840765",
-      "synchro_le": "2026-12-08T18:05:47+0000"
+      "synchro_le": "2026-12-09T18:04:22+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840793",
-      "synchro_le": "2026-12-08T18:05:09+0000"
+      "synchro_le": "2026-12-09T18:10:17+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840829",
-      "synchro_le": "2026-12-08T17:56:28+0000"
+      "synchro_le": "2026-12-09T17:59:05+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840903",
-      "synchro_le": "2026-12-08T17:56:35+0000"
+      "synchro_le": "2026-12-09T17:59:08+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840939",
-      "synchro_le": "2026-12-08T17:56:23+0000"
+      "synchro_le": "2026-12-09T17:58:50+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA840955",
-      "synchro_le": "2026-12-08T17:56:22+0000"
+      "synchro_le": "2026-12-09T17:58:42+0000"
     },
     {
       "type": "europarl",
       "url": "https://www.europarl.europa.eu/meps/fr/38845",
-      "synchro_le": "2026-12-08T17:56:25+0000"
+      "synchro_le": "2026-12-09T17:58:48+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841091",
-      "synchro_le": "2026-12-08T18:06:25+0000"
+      "synchro_le": "2026-12-09T18:04:16+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841107",
-      "synchro_le": "2026-12-08T18:01:19+0000"
+      "synchro_le": "2026-12-09T18:04:19+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841243",
-      "synchro_le": "2026-12-08T18:05:48+0000"
+      "synchro_le": "2026-12-09T18:04:23+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841295",
-      "synchro_le": "2026-12-08T18:05:09+0000"
+      "synchro_le": "2026-12-09T18:10:17+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841315",
-      "synchro_le": "2026-12-08T17:56:28+0000"
+      "synchro_le": "2026-12-09T17:59:05+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841327",
-      "synchro_le": "2026-12-08T17:56:37+0000"
+      "synchro_le": "2026-12-09T17:59:09+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841367",
-      "synchro_le": "2026-12-08T17:56:24+0000"
+      "synchro_le": "2026-12-09T17:58:51+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841381",
-      "synchro_le": "2026-12-08T17:56:26+0000"
+      "synchro_le": "2026-12-09T17:58:49+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841463",
-      "synchro_le": "2026-12-08T18:06:26+0000"
+      "synchro_le": "2026-12-09T18:04:16+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841471",
-      "synchro_le": "2026-12-08T18:01:20+0000"
+      "synchro_le": "2026-12-09T18:04:20+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841539",
-      "synchro_le": "2026-12-08T18:05:48+0000"
+      "synchro_le": "2026-12-09T18:04:23+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841633",
-      "synchro_le": "2026-12-08T18:05:10+0000"
+      "synchro_le": "2026-12-09T18:10:18+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841665",
-      "synchro_le": "2026-12-08T17:56:29+0000"
+      "synchro_le": "2026-12-09T17:59:06+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841681",
-      "synchro_le": "2026-12-08T17:56:38+0000"
+      "synchro_le": "2026-12-09T17:59:09+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841717",
-      "synchro_le": "2026-12-08T17:56:24+0000"
+      "synchro_le": "2026-12-09T17:58:51+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841813",
-      "synchro_le": "2026-12-08T17:56:27+0000"
+      "synchro_le": "2026-12-09T17:58:49+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841853",
-      "synchro_le": "2026-12-08T18:06:26+0000"
+      "synchro_le": "2026-12-09T18:04:17+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841893",
-      "synchro_le": "2026-12-08T18:01:20+0000"
+      "synchro_le": "2026-12-09T18:04:20+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA841919",
-      "synchro_le": "2026-12-08T18:05:48+0000"
+      "synchro_le": "2026-12-09T18:04:23+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA842195",
-      "synchro_le": "2026-12-08T18:05:10+0000"
+      "synchro_le": "2026-12-09T18:10:18+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA842211",
-      "synchro_le": "2026-12-08T17:56:29+0000"
+      "synchro_le": "2026-12-09T17:59:06+0000"
     },
     {
       "type": "assemblee_nationale",
       "url": "https://www2.assemblee-nationale.fr/deputes/fiche/OMC_PA842263",
-      "synchro_le": "2026-12-08T17:56:38+0000"
+      "synchro_le": "2026-12-09T17:59:10+0000"
     }
   ],
   "meta": {
     "schema_version": "1",
-    "genere_le": "2026-12-08T18:46:59+0000",
+    "genere_le": "2026-12-09T18:47:59+0000",
     "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr + Licence Ouverte 2.0 (Etalab) — data.gouv.fr (Répertoire national des élus) + CC BY 4.0 (Parlement européen, Open Data Portal - data.europarl.europa.eu)",
     "profils_sources": [
       "alain-david",
@@ -180172,8 +180253,8 @@
     ],
     "seuil_quorum": 0.5,
     "warnings": [
-      "date_reference : tous les comptes de cette fiche se rapportent au 2026-12-08, date de génération — au moins une appartenance au groupe est encore ouverte, la législature court. La valeur bougera au prochain run (#653).",
-      "effectif_sur_la_periode : entre 2024-07-19 et 2026-12-08, le groupe a compté au minimum 66 membres (2024-07-19) et au maximum 69 (2025-10-08) — première date à laquelle chaque borne est atteinte. L'effectif est réévalué à chaque entrée et à chaque lendemain de sortie, jamais hors de cette fenêtre. `membres[]` ne porte qu'un intervalle par membre (périodes recollées, #526) : un départ suivi d'un retour n'y apparaît pas, et aucune de ces deux bornes ne le voit (#702).",
+      "date_reference : tous les comptes de cette fiche se rapportent au 2026-12-09, date de génération — au moins une appartenance au groupe est encore ouverte, la législature court. La valeur bougera au prochain run (#653).",
+      "effectif_sur_la_periode : entre 2024-07-19 et 2026-12-09, le groupe a compté au minimum 66 membres (2024-07-19) et au maximum 69 (2025-10-08) — première date à laquelle chaque borne est atteinte. L'effectif est réévalué à chaque entrée et à chaque lendemain de sortie, jamais hors de cette fenêtre. `membres[]` ne porte qu'un intervalle par membre (périodes recollées, #526) : un départ suivi d'un retour n'y apparaît pas, et aucune de ces deux bornes ne le voit (#702).",
       "tags_thematiques_agreges : 151 intervention(s) tenue(s) hors des périodes d'appartenance de leur auteur au groupe n'ont pas nourri l'empreinte thématique — la parole d'un membre parti, ou pas encore arrivé, n'est pas celle du groupe (#1073).",
       "tags_thematiques_agreges : 29539 intervention(s) tenue(s) sous une autre législature que la 17e n'ont pas nourri l'empreinte thématique — elles appartiennent à la carrière de leurs auteurs, pas à l'activité de ce groupe (#825, même règle que les votes depuis #403 et que les amendements depuis #821).",
       "amendements_agreges : 441578 signature(s) portant sur des amendements déposés sous une autre législature que la 17e ont été écartées — ils appartiennent à la carrière de leurs auteurs, pas à l'activité de ce groupe (#821, même règle que les votes depuis #403).",
@@ -180189,13 +180270,13 @@
   },
   "fenetres_parole": {
     "12_mois": {
-      "debut": "2025-12-08",
-      "fin": "2026-12-08",
+      "debut": "2025-12-09",
+      "fin": "2026-12-09",
       "nb_membres": 71
     },
     "6_mois": {
-      "debut": "2026-06-08",
-      "fin": "2026-12-08",
+      "debut": "2026-06-09",
+      "fin": "2026-12-09",
       "nb_membres": 69
     }
   }

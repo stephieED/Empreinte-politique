@@ -1,6 +1,6 @@
 {
   "schema_version": "budgets-gouvernements-v1",
-  "genere_le": "2026-11-05T00:46:38Z",
+  "genere_le": "2026-12-09T18:45:29Z",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.economie.gouv.fr ; Licence Ouverte / Open Licence (Etalab) — data.drees.solidarites-sante.gouv.fr, data.unedic.org",
   "unites": {
     "budget_de_l_etat": "euros",
@@ -8528,52 +8528,52 @@
           "exercice": "2026",
           "loi_de_finances_promulguee_le": "2026-02-20",
           "budget_de_l_etat": {
-            "dernier_mois": "2026-09",
+            "dernier_mois": "2026-10",
             "exercice_complet": false,
             "recettes": [
               {
                 "ligne": "Impôt sur le revenu",
-                "montant": 55878489106.84
+                "montant": 69815489272.04
               },
               {
                 "ligne": "Impôt sur les sociétés",
-                "montant": 42281461135.13
+                "montant": 42137565053.62
               },
               {
                 "ligne": "Taxe sur la valeur ajoutée",
-                "montant": 78548498138.32
+                "montant": 87813117157.6
               },
               {
                 "ligne": "Taxe intérieure de consommation sur les produits énergétiques",
-                "montant": 11543421179.63
+                "montant": 12953834101.37
               },
               {
                 "ligne": "Autres recettes fiscales",
-                "montant": 62217200829.15
+                "montant": 72469253756.8099
               },
               {
                 "ligne": "Total recettes non fiscales",
-                "montant": 19528914988.11
+                "montant": 26285629973.09
               },
               {
                 "ligne": "Fonds de concours et attribution de produits",
-                "montant": 5000313304.37
+                "montant": 5316607488.38
               }
             ],
-            "recettes_nettes": 219136720375.64,
-            "depenses_nettes": 348194326537.91,
+            "recettes_nettes": 311474889314.53,
+            "depenses_nettes": 383853231576.66,
             "reverse": [
               {
                 "ligne": "PSR au profit des collectivités territoriales",
-                "montant": 35221814828.13
+                "montant": 38249770492.05
               },
               {
                 "ligne": "PSR au profit de l'Union européenne",
-                "montant": 20639763477.78
+                "montant": 23295191731.86
               }
             ],
-            "comptes_a_part": -30115369577.3,
-            "solde": -159172975739.57,
+            "comptes_a_part": -5564955251.53,
+            "solde": -134171652249.19,
             "missions": null,
             "missions_non_resolu": {
               "raison": "l'exercice n'est pas clos"

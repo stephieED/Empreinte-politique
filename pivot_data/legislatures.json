@@ -1,6 +1,6 @@
 {
   "schema_version": "legislatures-v1",
-  "genere_le": "2026-12-08T18:44:07+0000",
+  "genere_le": "2026-12-09T18:45:49+0000",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "legislatures": {
     "14": {
@@ -445,6 +445,17 @@
           "place_max": 400
         },
         {
+          "organe_ref": "PO840056",
+          "sigle": "NI",
+          "libelle_abrege": "NI",
+          "nom": "Non inscrit",
+          "membres_au_jour": 13,
+          "membres_avec_place": 13,
+          "place_mediane": 322,
+          "place_min": 20,
+          "place_max": 484
+        },
+        {
           "organe_ref": "PO845454",
           "sigle": "DEM",
           "libelle_abrege": "Dem",
@@ -454,17 +465,6 @@
           "place_mediane": 347,
           "place_min": 329,
           "place_max": 373
-        },
-        {
-          "organe_ref": "PO840056",
-          "sigle": "NI",
-          "libelle_abrege": "NI",
-          "nom": "Non inscrit",
-          "membres_au_jour": 13,
-          "membres_avec_place": 12,
-          "place_mediane": 357.0,
-          "place_min": 56,
-          "place_max": 484
         },
         {
           "organe_ref": "PO845419",
@@ -524,9 +524,9 @@
       ],
       "groupes_non_resolus": null,
       "places_non_resolues": null,
-      "groupes_jour_reference": "2026-12-08",
+      "groupes_jour_reference": "2026-12-09",
       "places_source_url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
-      "places_etat_au": "2026-12-08"
+      "places_etat_au": "2026-12-09"
     }
   }
 }
