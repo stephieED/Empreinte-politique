@@ -1,7 +1,7 @@
 {
   "schema_version": "ordre-du-jour-v1",
   "legislature": 17,
-  "genere_le": "2026-12-09",
+  "genere_le": "2026-12-10",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "source_url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
   "seances": [
@@ -56919,12 +56919,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -56945,12 +56947,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -56971,12 +56975,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -56997,12 +57003,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -57023,12 +57031,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -57049,12 +57059,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -57075,12 +57087,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -57101,12 +57115,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -57127,12 +57143,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -57153,12 +57171,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -57179,12 +57199,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -57218,12 +57240,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS30959PT53282"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS30964PT53435",
@@ -61823,12 +61847,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53892"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS31104PT53671",
@@ -63006,12 +63032,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53892"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS31110PT53888",
@@ -63146,12 +63174,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53892"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS31111PT53890",
@@ -63325,12 +63355,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53892"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -63379,12 +63411,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53892"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS31114PT53893",
@@ -63394,12 +63428,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53892"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS31114PT53722",
@@ -63450,7 +63486,7 @@
       "uid": "RUANR5L17S2027IDS31115",
       "date": "2026-12-09",
       "debut": "2026-12-09T14:00:00.000+01:00",
-      "fin": null,
+      "fin": "2026-12-09T19:55:00.000+01:00",
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
       "compte_rendu_ref": "CRSANR5L17S2027O1N093",
@@ -63567,12 +63603,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53892"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -63581,7 +63619,7 @@
       "date": "2026-12-09",
       "debut": "2026-12-09T21:30:00.000+01:00",
       "fin": null,
-      "etat": "Confirmé",
+      "etat": "Supprimé",
       "session_ref": "SCR5A2027O1",
       "compte_rendu_ref": null,
       "points": [
@@ -63589,78 +63627,90 @@
           "uid": "RUANR5L17S2027IDS31116PT53896",
           "objet": "Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54372"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54372",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31115PT53894"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31116PT53897",
           "objet": "Suite de la discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N53279"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N53279",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31115PT53895"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31116PT53964",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54567"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54567",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31115PT53724"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31116PT53965",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54767"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54767",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31115PT53769"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31116PT53966",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": "procédure d'examen simplifiée-Article 103",
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54762"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54762",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31115PT53870"
+          },
           "dossier_non_resolu": null
         },
         {
           "uid": "RUANR5L17S2027IDS31116PT53967",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
           "type": "Suite de la discussion",
-          "etat": "Confirmé",
+          "etat": "Supprimé",
           "procedure": "procédure d'examen simplifiée-Article 103",
           "nature": "ODJPR",
-          "dossiers": [
-            "DLR5L17N54923"
-          ],
-          "dossier_retrouve": null,
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54923",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS31115PT53869"
+          },
           "dossier_non_resolu": null
         },
         {
@@ -63684,12 +63734,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31113PT53892"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         }
       ]
     },
@@ -63700,7 +63752,7 @@
       "fin": null,
       "etat": "Confirmé",
       "session_ref": "SCR5A2027O1",
-      "compte_rendu_ref": null,
+      "compte_rendu_ref": "CRSANR5L17S2027O1N094",
       "points": [
         {
           "uid": "RUANR5L17S2027IDS31117PT53737",
@@ -64087,6 +64139,45 @@
       "compte_rendu_ref": null,
       "points": [
         {
+          "uid": "RUANR5L17S2027IDS31120PT53979",
+          "objet": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
+          "type": "Discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N55353"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31120PT53980",
+          "objet": "Vote sur la motion de censure déposée par Mme Panot, Mme Chatelain, M. Peu et 115 députés",
+          "type": "Vote solennel",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31120PT53981",
+          "objet": "Vote sur la motion de censure déposée par M. Vallaud et 59 députés",
+          "type": "Vote solennel",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "point_hors_texte"
+          }
+        },
+        {
           "uid": "RUANR5L17S2027IDS31120PT53727",
           "objet": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
           "type": "Suite de la discussion",
@@ -64130,12 +64221,10 @@
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31120PT53873"
-          },
+          "dossiers": [
+            "DLR5L17N54951"
+          ],
+          "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
@@ -64159,12 +64248,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31120PT53873"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS31121PT53908",
@@ -64199,12 +64290,10 @@
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31120PT53873"
-          },
+          "dossiers": [
+            "DLR5L17N54951"
+          ],
+          "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
@@ -64228,12 +64317,14 @@
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31120PT53873"
-          },
-          "dossier_non_resolu": null
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
         },
         {
           "uid": "RUANR5L17S2027IDS31122PT53910",
@@ -64255,6 +64346,131 @@
           "objet": "Suite de la discussion Éventuellement, CMP ou nouvelle lecture du projet de loi de finances pour 2027",
           "type": "Suite de la discussion",
           "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54629",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30980PT53575"
+          },
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31164",
+      "date": "2026-12-13",
+      "debut": "2026-12-13T16:00:00.000+01:00",
+      "fin": null,
+      "etat": "Supprimé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31164PT53982",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31164PT53983",
+          "objet": "Éventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54629",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30980PT53575"
+          },
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31166",
+      "date": "2026-12-13",
+      "debut": "2026-12-13T21:30:00.000+01:00",
+      "fin": null,
+      "etat": "Supprimé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31166PT53984",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": {
+            "motif": "intitule_a_plusieurs_dossiers",
+            "dossiers": [
+              "DLR5L17N54951",
+              "DLR5L17N55353"
+            ]
+          }
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31166PT53985",
+          "objet": "Éventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Supprimé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [],
+          "dossier_retrouve": {
+            "dossier_ref": "DLR5L17N54629",
+            "par": "meme_intitule_dans_la_legislature",
+            "point_source": "RUANR5L17S2027IDS30980PT53575"
+          },
+          "dossier_non_resolu": null
+        }
+      ]
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31165",
+      "date": "2026-12-14",
+      "debut": "2026-12-14T09:00:00.000+01:00",
+      "fin": null,
+      "etat": "Confirmé",
+      "session_ref": "SCR5A2027O1",
+      "compte_rendu_ref": null,
+      "points": [
+        {
+          "uid": "RUANR5L17S2027IDS31165PT53988",
+          "objet": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
+          "procedure": null,
+          "nature": "ODJPR",
+          "dossiers": [
+            "DLR5L17N54951"
+          ],
+          "dossier_retrouve": null,
+          "dossier_non_resolu": null
+        },
+        {
+          "uid": "RUANR5L17S2027IDS31165PT53989",
+          "objet": "Éventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027",
+          "type": "Suite de la discussion",
+          "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
           "dossiers": [],
@@ -64406,12 +64622,10 @@
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31120PT53873"
-          },
+          "dossiers": [
+            "DLR5L17N54951"
+          ],
+          "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {
@@ -64570,12 +64784,10 @@
           "etat": "Confirmé",
           "procedure": null,
           "nature": "ODJPR",
-          "dossiers": [],
-          "dossier_retrouve": {
-            "dossier_ref": "DLR5L17N54951",
-            "par": "meme_intitule_dans_la_legislature",
-            "point_source": "RUANR5L17S2027IDS31120PT53873"
-          },
+          "dossiers": [
+            "DLR5L17N54951"
+          ],
+          "dossier_retrouve": null,
           "dossier_non_resolu": null
         },
         {

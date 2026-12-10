@@ -1,6 +1,6 @@
 {
   "schema_version": "legislatures-v1",
-  "genere_le": "2026-12-09T18:45:49+0000",
+  "genere_le": "2026-12-10T18:44:58+0000",
   "licence_donnees": "Licence Ouverte / Open Licence (Etalab) — data.assemblee-nationale.fr",
   "legislatures": {
     "14": {
@@ -394,9 +394,9 @@
           "sigle": "RN",
           "libelle_abrege": "RN",
           "nom": "Rassemblement National",
-          "membres_au_jour": 119,
-          "membres_avec_place": 119,
-          "place_mediane": 72,
+          "membres_au_jour": 120,
+          "membres_avec_place": 120,
+          "place_mediane": 71.5,
           "place_min": 1,
           "place_max": 156
         },
@@ -416,9 +416,9 @@
           "sigle": "DR",
           "libelle_abrege": "DR",
           "nom": "Droite Républicaine",
-          "membres_au_jour": 46,
-          "membres_avec_place": 46,
-          "place_mediane": 184.5,
+          "membres_au_jour": 47,
+          "membres_avec_place": 47,
+          "place_mediane": 185,
           "place_min": 162,
           "place_max": 212
         },
@@ -438,22 +438,11 @@
           "sigle": "EPR",
           "libelle_abrege": "EPR",
           "nom": "Ensemble pour la République",
-          "membres_au_jour": 90,
-          "membres_avec_place": 90,
-          "place_mediane": 296.5,
+          "membres_au_jour": 89,
+          "membres_avec_place": 89,
+          "place_mediane": 297,
           "place_min": 248,
           "place_max": 400
-        },
-        {
-          "organe_ref": "PO840056",
-          "sigle": "NI",
-          "libelle_abrege": "NI",
-          "nom": "Non inscrit",
-          "membres_au_jour": 13,
-          "membres_avec_place": 13,
-          "place_mediane": 322,
-          "place_min": 20,
-          "place_max": 484
         },
         {
           "organe_ref": "PO845454",
@@ -465,6 +454,17 @@
           "place_mediane": 347,
           "place_min": 329,
           "place_max": 373
+        },
+        {
+          "organe_ref": "PO840056",
+          "sigle": "NI",
+          "libelle_abrege": "NI",
+          "nom": "Non inscrit",
+          "membres_au_jour": 12,
+          "membres_avec_place": 12,
+          "place_mediane": 357.0,
+          "place_min": 56,
+          "place_max": 484
         },
         {
           "organe_ref": "PO845419",
@@ -524,9 +524,9 @@
       ],
       "groupes_non_resolus": null,
       "places_non_resolues": null,
-      "groupes_jour_reference": "2026-12-09",
+      "groupes_jour_reference": "2026-12-10",
       "places_source_url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
-      "places_etat_au": "2026-12-09"
+      "places_etat_au": "2026-12-10"
     }
   }
 }
